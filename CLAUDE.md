@@ -23,7 +23,7 @@ Tell the owner the expected voice cost before every batch of recording.
 
 ## Hero: विपुल भैया (in every reel)
 - A cartoon of the owner. Late 20s to 30s, calm, witty, street-smart, warm. Explains business the way a friend does over chai.
-- **Messy, tousled hair with one loose lock on the forehead** (the owner asked for this; keep it when the face is redrawn from the photos). The fringe must stay above the eyebrows, because his dry looks depend on them. Keep it clearly different from चिंटू's upright spikes.
+- **Lightly ruffled hair: a few soft tufts and one loose lock on the forehead, no flyaway strands.** The owner asked for messy hair, then said the first messy version was too much, so stay at this level, also when the face is redrawn from the photos. The fringe must stay above the eyebrows, because his dry looks depend on them. Keep it clearly different from चिंटू's upright spikes.
 - Same face, hair, clothes, voice and size in every reel. Mustard jacket, glass of cutting chai (`withChai`).
 - Enters when the chaos is at its peak, with one dry line that stops everyone.
 - Catchphrase "धंधा सीधा है, हम टेढ़े हैं!" only when it fits. The picture can tilt with him on "टेढ़े".
@@ -90,7 +90,7 @@ Nothing extra unless asked. Do not commit MP4s.
 
 ## Engine notes
 - A `TICKS` function that moves a character (`c.S.x`, `c.S.y`) must set the value at every moment, also after the move ends. Four browser tabs draw the frames in turn, so a leftover value makes the character shake.
-- Size: hair top is at `y + 1120 - 1150*s` (the hero's messy hair: `1195*s`). The hero's usual shot is `s:.95, y:285`, which leaves room for captions at `top:1210`.
+- Size: hair top is at `y + 1120 - 1150*s` (the hero's hair: `1165*s`). The hero's usual shot is `s:.95, y:285`, which leaves room for captions at `top:1210`.
 - `Char` acting values: `tilt`, `by` both brows up, `eL`/`eR` one brow up, `ba` worried (+) or angry (-), `lid`, `lx`/`ly` eyes, `uL fL uR fR` arm angles. Moods are the names in `MOUTH`.
 - Things in a hand: `grip(c,'L',prop,uL+fL,dx,dy,FINGERS(skin))`; for the right hand mirror the fingers.
 - A laugh or breath inside a recording puts captions out of step. Mark it with `"skip"` in `lines.json`.
