@@ -17,7 +17,9 @@ This project makes funny, genuinely useful Hindi Instagram reels for **@vipulsin
 Tell the owner the expected voice cost before every batch of recording.
 
 ### Status
-- Step 1 shown. Waiting for: the owner's photos (none arrived with the first request, so the hero's face is a stand-in), the hero's voice (A adam, B charlie, C harry), approval of the cast and colours.
+- Step 1 shown. **Approved:** the hero sheet with neat, side-swept hair (`brand/hero.js`).
+- Waiting for: the hero's voice (A adam, B charlie, C harry), approval of the cast and colours, and the owner's photos (none arrived with the first request, so the hero's face is a stand-in unless the owner says to keep it).
+- The GitHub repository is public and the engine comes from a private one: do not push until the owner has made it private or said to push it as public.
 - Once chosen, put the voice in `shared/voices.json`, redraw the hero from the photos in `shared/cast.js` and `engine/wardrobe.js`, and update this list.
 - Never commit the owner's photos.
 
