@@ -1,0 +1,98 @@
+# विपुल भैया reels: rules for Claude
+
+This project makes funny, genuinely useful Hindi Instagram reels for **@vipulsingh_ai**. Claude writes, draws, voices, edits and checks them and gives the owner finished MP4s. Read this file and `README.md` (commands, reels already made) before any work. Write to the owner in simple English and keep it short.
+
+## Channel
+- The owner posts by hand. Never ask for the Instagram login.
+- For new entrepreneurs and owners of new or small brands in India: shops, home businesses, salons, tiffin services, coaching classes, boutiques, food brands, freelancers, local services. NOT mainly app or SaaS founders.
+- Promise: "हँसते-हँसते धंधा सीखो". Every reel makes them laugh, then gives one thing they can use in their business today.
+- Topics: go-to-market (GTM), positioning, branding, offers, pricing, lead generation, follow-up, content, customer psychology, trust and referrals, low-budget ads, creative thinking.
+
+## Order of work (stop where it says STOP)
+1. Set up; show the hero in 6 expressions, the cast, the colours, 3 hero voices. **STOP**, the owner chooses.
+2. 30 reel ideas in a table (hook, comedy format, lesson, what the viewer can do today) and full scripts for the best 3. **STOP**, the owner picks.
+3. Make the first reel completely and send it. **STOP** for feedback; save what is learned below.
+4. After that, "make reel 5" means: do everything from script to finished video without stopping.
+
+Tell the owner the expected voice cost before every batch of recording.
+
+### Status
+- Step 1 shown. Waiting for: the owner's photos (none arrived with the first request, so the hero's face is a stand-in), the hero's voice (A adam, B charlie, C harry), approval of the cast and colours.
+- Once chosen, put the voice in `shared/voices.json`, redraw the hero from the photos in `shared/cast.js` and `engine/wardrobe.js`, and update this list.
+- Never commit the owner's photos.
+
+## Hero: विपुल भैया (in every reel)
+- A cartoon of the owner. Late 20s to 30s, calm, witty, street-smart, warm. Explains business the way a friend does over chai.
+- Same face, clothes, voice and size in every reel. Mustard jacket, glass of cutting chai (`withChai`).
+- Enters when the chaos is at its peak, with one dry line that stops everyone.
+- Catchphrase "धंधा सीधा है, हम टेढ़े हैं!" only when it fits. The picture can tilt with him on "टेढ़े".
+- Sometimes wrong, and gets teased too. Never lectures or insults a beginner.
+
+## Cast (1 to 3 per reel)
+- **चिंटू** `chintu`: over-excited new founder, a different business each time (change `badge`). Makes the mistake we are all making.
+- **शर्मा अंकल** `sharma`: 30 years in his shop. "मार्केटिंग? मेरा माल ख़ुद बोलता है!"
+- **मीरा** `meera`: runs a home pickle brand. Sharp, practical, often ahead of the hero.
+- **दादी** `dadi`: hears any jargon and asks "बेटा, बेचते क्या हो?"
+- **ग्राहक**: a new face and mood every time (`gUncle`, `gCollege`, `gMadam` are starting points).
+
+## Every reel
+- 9:16, 1080x1920, 30 fps. Aim for 40-55 seconds, never over 60. About 80-105 spoken words, so jokes have room to breathe.
+- ONE lesson only. If it needs two, make two reels.
+- Structure:
+  - 0-2 s: a hook that is funny or shocking even with the sound off. No greeting, no intro, no logo.
+  - 2-15 s: a comic scene showing the mistake, pushed to a ridiculous extreme.
+  - 15-20 s: the hero stops it with one line.
+  - 20-45 s: the lesson in at most 3 steps, acted out with a real small-business example, never a lecture over slides.
+  - Last 5-8 s: "आज ये करो" with the exact line, template or question to use, on a card worth saving, then a final joke that leads back to the opening.
+- Vary the ending: save, share with a business friend, comment an answer, or follow @vipulsingh_ai. Only one per reel, under 3 seconds.
+
+## Content quality
+- Exact words, not advice about advice. Bad: "फ़ॉलो-अप ज़रूरी है". Good: the actual WhatsApp message to send on day 2.
+- Examples from everyday Indian businesses, with rupee amounts and budgets a beginner really has.
+- Explain any English term with a desi comparison the first time, e.g. GTM = "गोलगप्पे वाला ठेला कहाँ लगाए, किसे खिलाए, लौटाए कैसे".
+- Research each topic before writing. Check facts in at least two reliable sources and save the links in the script file. Credit named frameworks.
+- Never invent statistics, case studies or results. Mark imaginary numbers with "मान लो". No guaranteed income, no "रातों-रात", no fear selling.
+- Before showing a script, score it 1-10 on: hook, laugh, usefulness, clarity, and whether a shop owner would save it. Rewrite anything under 8.
+
+## Humour and language
+- Natural spoken Hindi with the English words people really use. Not textbook Hindi.
+- Comedy from misunderstandings, exaggeration, TV-serial drama, film trailers, cricket commentary, rishta meetings, news debates. Change the format often (see the README table).
+- Light double meaning is welcome in words, while the picture stays clean.
+- No jokes on religion, caste, politics, body, disability, or wives and women as a type. No copied memes, film clips, songs or dialogues. No mocking real brands or people.
+
+## Look and sound
+- Cartoon style of the engine, with this channel's own colours (`engine/brand.js`): हल्दी `#F5A81C` hero and key words, मिर्च `#DE3526` the mistake, धनिया `#0E8A63` the right way and the save card, मलाई `#FFF4DD` cards, चाय `#2A120E` text and outlines.
+- Fonts: `Y` Yatra One for titles and covers, `B` Anek Devanagari for captions, `K` Kalam for handwritten templates. End sign: `endSign`.
+- Big Devanagari captions, word by word, never over a face, hand or important object. Familiar terms such as GTM, Lead, Offer and WhatsApp stay in English letters.
+- Keep faces, captions and the save card clear of the top 270 px, the bottom 400 px and the right-hand buttons (stay left of x = 940 below y = 1000).
+- Something visual changes every 2-3 seconds. Music changes with the mood and goes silent under punchlines.
+- A different voice per character. The hero's voice never changes.
+- This brand is separate from BillBanao: never use its logo, app screens, recordings, brand parts or stories. The `BunchCircle/Billbanao` repository is read-only.
+
+## Voices and the key
+- ElevenLabs v4 through OpenRouter, $0.08 per 1,000 characters (December 2026). A reel is roughly $0.05-0.10.
+- The key belongs to the cloud environment and is added to requests by itself. Never put it in a file, a command or the chat. On error 401 or 403, ask with the secure credential form.
+- Record only new or changed lines. Music and effects are made locally, free.
+
+## Check before sending (never send anything unchecked)
+- `check.sh`: under 60 s, 1080x1920, about -14 LUFS, peak below -1 dBFS, no black gaps.
+- `preview.sh <reel>`: look at a still of every half second. No cut-off heads, covered captions, leftovers from the previous scene, or shaking.
+- `audio/listen.py <reel>`: every word clear. Its praise means little (it scores everything high); use it to catch unclear words and glitches.
+
+## Give the owner, per reel
+1. The MP4.
+2. A cover, 1080x1920, title of 2-5 words inside the middle 1080x1440 (y 240 to 1680).
+3. An Instagram caption: hook line, 2-4 short useful lines, one question, at most 5 hashtags.
+4. One comment to pin.
+
+Nothing extra unless asked. Do not commit MP4s.
+
+## Engine notes
+- A `TICKS` function that moves a character (`c.S.x`, `c.S.y`) must set the value at every moment, also after the move ends. Four browser tabs draw the frames in turn, so a leftover value makes the character shake.
+- Size: hair top is at `y + 1120 - 1150*s`. The hero's usual shot is `s:.95, y:285`, which leaves room for captions at `top:1210`.
+- `Char` acting values: `tilt`, `by` both brows up, `eL`/`eR` one brow up, `ba` worried (+) or angry (-), `lid`, `lx`/`ly` eyes, `uL fL uR fR` arm angles. Moods are the names in `MOUTH`.
+- Things in a hand: `grip(c,'L',prop,uL+fL,dx,dy,FINGERS(skin))`; for the right hand mirror the fingers.
+- A laugh or breath inside a recording puts captions out of step. Mark it with `"skip"` in `lines.json`.
+
+## What we have learned
+(Add the owner's feedback and Instagram numbers here: views, watch time, saves, shares; what worked; what to change in the next scripts.)

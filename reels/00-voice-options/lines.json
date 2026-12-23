@@ -1,0 +1,35 @@
+{
+ "a": {
+  "who": "vipul",
+  "voice": "adam",
+  "say": "[calm, dry, amused, warm] चिंटू... ये दुकान है, या मुफ़्त का मेला? [small chuckle] धंधा सीधा है... हम टेढ़े हैं!",
+  "skip": [
+   [
+    3.9,
+    4.42
+   ]
+  ]
+ },
+ "b": {
+  "who": "vipul",
+  "voice": "charlie",
+  "say": "[calm, dry, amused, warm] चिंटू... ये दुकान है, या मुफ़्त का मेला? [small chuckle] धंधा सीधा है... हम टेढ़े हैं!",
+  "skip": [
+   [
+    3.95,
+    4.62
+   ]
+  ]
+ },
+ "c": {
+  "who": "vipul",
+  "voice": "harry",
+  "say": "[calm, dry, amused, warm] चिंटू... ये दुकान है, या मुफ़्त का मेला? [small chuckle] धंधा सीधा है... हम टेढ़े हैं!",
+  "skip": [
+   [
+    3.6,
+    4.28
+   ]
+  ]
+ }
+}

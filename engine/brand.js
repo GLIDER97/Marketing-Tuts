@@ -1,0 +1,11 @@
+// Brand pieces: colours, the end sign, the chai glass, the save card.
+const BR={haldi:'#F5A81C',chai:'#2A120E',malai:'#FFF4DD',mirch:'#DE3526',dhaniya:'#0E8A63'};
+// cutting chai with steam; the hand is at 0,0
+const CHAI=`<g transform="translate(0,-8) scale(1.45)">${GLASS}</g>`;
+const steam=(s,x,y,z=6,k=1)=>{for(let i=0;i<3;i++){const p=mini(s,`<path d="M0 0Q-18 -22 0 -44T0 -88" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round" opacity=".7"/>`,z);TICKS.push(t=>{const u=(t*.55+i*.33)%1,q=typeof x=='function'?x():[x,y];p.style.transform=`translate(${q[0]+(i-1)*20*k}px,${q[1]-u*70*k}px) scale(${k})`;p.style.opacity=Math.sin(u*3.14)*.75})}};
+// fingers wrapped round the front of something held in the left hand (screen left)
+const FINGERS=(k,n=3,x=-56,w=64,y=2)=>`<g fill="${k}" stroke="${dk(k,.3)}" stroke-width="4">${[...Array(n)].map((_,i)=>`<rect x="${x+i*3}" y="${y+i*25}" width="${w-i*7}" height="27" rx="13"/>`).join('')}</g>`;
+const grip=(c,side,prop,tot,dx=0,dy=0,f='')=>{c.hand(side,'hold',upright(prop+f,tot,dx,dy));c.q(`.ar${side} .hd`).lastElementChild.remove();return c};
+// the hero stands with his glass of chai in his left hand (screen left): withChai(c) or withChai(c,upperArm,foreArm)
+const withChai=(c,u=14,f=-150)=>{grip(c,'L',CHAI,u+f,0,-6,FINGERS(c.o.skin));c.set(0,{uL:u,fL:f});return c};
+const endSign=(s,x,y,k=1,z=20)=>{const n=el(`<div class="abs" style="left:${x}px;top:${y}px;width:760px;height:330px;transform-origin:50% -60px;scale:${k};z-index:${z}"><svg viewBox="0 0 760 330" width="760" height="330" style="overflow:visible"><path d="M170 -60V34M590 -60V34" stroke="#7a4a22" stroke-width="10"/><rect x="0" y="20" width="760" height="300" rx="30" fill="#7a4a22"/><rect x="14" y="34" width="732" height="272" rx="20" fill="${BR.haldi}"/><rect x="28" y="48" width="704" height="244" rx="12" fill="none" stroke="${BR.chai}" stroke-width="5"/><g transform="translate(106,200) scale(1.32)">${GLASS}</g><path d="M90 104q-10 -12 0 -24t0 -24M122 104q-10 -12 0 -24t0 -24" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/><text x="444" y="150" font-family="Y" font-size="71" fill="${BR.chai}" text-anchor="middle">@vipulsingh_ai</text><text x="444" y="240" font-family="Y" font-size="60" fill="#B3211A" text-anchor="middle">हँसते-हँसते धंधा सीखो</text></svg></div>`,s);return n};
