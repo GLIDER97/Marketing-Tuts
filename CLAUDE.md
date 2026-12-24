@@ -24,6 +24,7 @@ Tell the owner the expected voice cost before every batch of recording.
 - Then the owner asked for two scripts to compare: `reels/16-advance/script.md` (A, unusual storyteller; B, built on a true incident). Claude recommends B+, which is B improved with the Vyral checks.
 - Then the owner asked for three separate scripts and a comparison: `reels/17-aadha-dulha/script.md`. **The owner picked script 3, आधा दूल्हा.** The reel was made and sent. **The owner found it boring and does not like the 2D cartoon style.**
 - Now choosing a new video style. **STOP: make no more 2D reels** until the owner picks one. Claude offered paid AI video and the owner said no: only styles made here with code, free. A sheet with three free samples was sent: 1 3D cartoon, 2 clay, 3 talking objects (`engine3d/`). After the choice: a short moving test and the hero in the new style, then **STOP** again.
+- The owner then sent `doorlessai/explainer-video` again and said: **present the recommendation, do not just start creating.** Claude recommended a comedy crime series, "ग्राहक ग़ायब": the 3D crime-scene look of number 46 (not 84, which is 2D), a very serious voice about a tiny shop problem, talking objects as witnesses, the hero as the detective, 25-30 seconds. Waiting for the owner's answer. Make nothing before it.
 - **The hero's face is final** ("keep this face"). Do not ask for photos again.
 - The hero's voice is B, `charlie`. Claude picked it because the owner did not name one. If the owner prefers A (`adam`) or C (`harry`), change `shared/voices.json` and record only his lines again. C is now चिंटू, so then give चिंटू another voice.
 - The owner said to push this project while the GitHub repository is public; they will make it private later. So never commit photos, keys or private details.
@@ -126,6 +127,7 @@ Nothing extra unless asked. Do not commit MP4s.
 - Something that rides on a moving thing (the groom on the mare) must get its place in a `TICKS` function added before its own `Char`, or it lags behind.
 - Put `vig` on `s.sc`, not on `s`, or its edge shows when the camera zooms.
 - 3D: `engine3d/` uses Blender from Python (`uv venv --python 3.13` and `uv pip install bpy pillow`), engine Cycles on the processor. One 648x1152 picture takes about 30 seconds alone, so a reel needs hours in the background. EEVEE is slower here. Clay look: `kit.CLAY=True`.
+- Three.js in the browser, as that repository does it, draws a 1080x1920 3D picture in 1-2 seconds, so a reel takes about as long as the 2D ones. Prefer it for whole reels. Its code is MIT licensed; its look comes from real channels, so make our own scenes and never copy theirs.
 - A laugh or breath inside a recording puts captions out of step. Mark it with `"skip"` in `lines.json`.
 
 ## What we have learned
