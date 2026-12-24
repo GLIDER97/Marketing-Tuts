@@ -1,6 +1,6 @@
 # Case 2: दाम किडनैप
 
-Series: ग्राहक ग़ायब. Type: lead generation. Style: heist (tiny 3D figures without faces, seen from above, red labels and arrows, one serious narrator). **Waiting for the owner's approval. No voices, no pictures yet.**
+Series: ग्राहक ग़ायब. Type: lead generation. Style: heist (tiny 3D figures without faces, seen from above, red labels and arrows, one serious narrator). **Approved by the owner. Made on 24 December 2026.** The finished reel is 35 seconds.
 
 **Story in one sentence:** A shop's price is kidnapped, and the kidnapper is the owner, who wrote "DM करो".
 **Voice:** only विपुल भैया, very serious. **Length:** about 29 seconds, 36 spoken words. The rest is silent comedy.
@@ -32,17 +32,4 @@ Weak spot: the figures have no faces, so every joke must be a movement or a labe
 - Hotel booking field experiment in China, 2025: showing the price late kept away people with smaller budgets, and did not change people with bigger budgets: https://papers.ssrn.com/abstract=5257317
 - Neither study tested "DM for price" in small Indian shops. So the reel is only about everyday goods, promises no sales, and the caption says premium goods are different.
 
-## Caption
-दाम पूछने निकला ग्राहक... भूलभुलैया में खो गया 😂
-
-पोस्ट पर "DM for price" लिखा है? दाम जानने के लिए भी मेहनत करनी पड़ रही है।
-दाम बदलता है, तो इतना लिखो:
-"कुर्ती शुरू ₹599 से। कपड़े और साइज़ से दाम बढ़ेगा।"
-(प्रीमियम माल की बात अलग है।)
-
-आपकी दुकान में "शुरू ₹___ से" में क्या आएगा?
-
-#SmallBusinessIndia #LeadGeneration #BusinessTips #HindiComedy #Entrepreneur
-
-## Comment to pin
-अपनी लाइन यहाँ लिखो: "____ शुरू ₹____ से" 👇
+Caption and pinned comment: `caption.md`.

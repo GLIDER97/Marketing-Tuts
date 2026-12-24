@@ -1,0 +1,9 @@
+{
+ "n1": {"who": "vipul", "say": "[deep, slow, deadly serious crime show narrator] दुकान का दाम... किडनैप हो गया।", "pause": 0.3, "speed": 1.05, "fx": "crime"},
+ "n2": {"who": "vipul", "say": "[deep, serious crime show narrator, suspicious] फिरौती? [flat, deadpan] डी एम करो।", "pause": 0.3, "speed": 1.05, "fx": "crime"},
+ "v1": {"who": "vipul", "say": "[calm, dry, amused] किडनैपर... मालिक ख़ुद है।", "pause": 0.35, "speed": 1.05},
+ "v2": {"who": "vipul", "say": "[dry, amused, warm] ग्राहक को दाम चाहिए... भूलभुलैया नहीं।", "pause": 0.3, "speed": 1.06},
+ "v3": {"who": "vipul", "say": "[warm, clear, confident] दाम बदलता है? लिखो: शुरू, पाँच सौ निन्यानवे से।", "pause": 0.25, "speed": 1.08},
+ "v4": {"who": "vipul", "say": "[deep, serious, closing a case] केस बंद।", "speed": 1.04},
+ "n3": {"who": "vipul", "say": "[deep, slow, deadly serious crime show narrator, shocked] दुकान का पता... किडनैप हो गया।", "pause": 0.3, "speed": 1.05, "fx": "crime"}
+}
