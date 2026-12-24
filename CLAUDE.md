@@ -20,7 +20,7 @@ Tell the owner the expected voice cost before every batch of recording.
 - Step 1 **approved:** the hero sheet with neat, side-swept hair (`brand/hero.js`), the cast and the colours.
 - Step 2 done: `ideas.md` (30 ideas) and scripts for reels 2, 3 and 4. The owner asked for a unique POV in every video "that makes the video interesting": ग्राहक का चश्मा (below, `brand/pov.js`).
 - Step 3: reel 4, भूत ग्राहक, is made and was sent for feedback. The owner has not commented on it yet.
-- Then the owner asked for a whole story and a unique POV in every reel (Story first, below). Reel 13, लटका हुआ कुर्ता, is the first one written this way: script and picture board sent. **STOP** until the owner approves, then make it.
+- Then the owner asked for a whole story and a unique POV in every reel (Story first, below). Reel 13, लटका हुआ कुर्ता, was the first one written this way. **The owner did not like the script. Do not make it.** They have not said why yet. **STOP** until they answer, then write a different story.
 - **The hero's face is final** ("keep this face"). Do not ask for photos again.
 - The hero's voice is B, `charlie`. Claude picked it because the owner did not name one. If the owner prefers A (`adam`) or C (`harry`), change `shared/voices.json` and record only his lines again. C is now चिंटू, so then give चिंटू another voice.
 - The owner said to push this project while the GitHub repository is public; they will make it private later. So never commit photos, keys or private details.
@@ -121,3 +121,5 @@ Nothing extra unless asked. Do not commit MP4s.
 
 ## What we have learned
 (Add the owner's feedback and Instagram numbers here: views, watch time, saves, shares; what worked; what to change in the next scripts.)
+- Reel 13, लटका हुआ कुर्ता (an unsold kurta tells its story): the owner did not like the script. Reason not known yet.
+- `Jakeschincariol/instagram-agent-skill` was read and tested, not installed. Its scoring scripts count only English letters, so they give Hindi hooks near-zero scores and a Hindi script "0 words". Useful idea: judge a reel by its views divided by that account's usual (median) views; above 3 times is worth studying.
