@@ -18,15 +18,16 @@ Tell the owner the expected voice cost before every batch of recording.
 
 ### Status
 - Step 1 **approved:** the hero sheet with neat, side-swept hair (`brand/hero.js`), the cast and the colours.
-- Step 2 shown: `ideas.md` (30 ideas) and scripts for reels 2, 3 and 4. The owner asked for a unique POV in every video "that makes the video interesting"; Claude proposed ग्राहक का चश्मा (below, `brand/pov.js`).
-- Waiting for: which script to make first, a yes to the चश्मा, the hero's voice (A adam, B charlie, C harry), and the owner's photos (none arrived with the first request, so the hero's face is a stand-in unless the owner says to keep it).
+- Step 2 done: `ideas.md` (30 ideas) and scripts for reels 2, 3 and 4. The owner asked for a unique POV in every video "that makes the video interesting": ग्राहक का चश्मा (below, `brand/pov.js`).
+- Step 3: reel 4, भूत ग्राहक, is made and was sent for feedback. **STOP** until the owner answers, then save what is learned at the end of this file.
+- **The hero's face is final** ("keep this face"). Do not ask for photos again.
+- The hero's voice is B, `charlie`. Claude picked it because the owner did not name one. If the owner prefers A (`adam`) or C (`harry`), change `shared/voices.json` and record only his lines again. C is now चिंटू, so then give चिंटू another voice.
 - The owner said to push this project while the GitHub repository is public; they will make it private later. So never commit photos, keys or private details.
-- Once chosen, put the voice in `shared/voices.json`, redraw the hero from the photos in `shared/cast.js` and `engine/wardrobe.js`, and update this list.
 - Never commit the owner's photos.
 
 ## Hero: विपुल भैया (in every reel)
 - A cartoon of the owner. Late 20s to 30s, calm, witty, street-smart, warm. Explains business the way a friend does over chai.
-- **Neat, side-swept hair with a little natural texture:** one small parting in the fringe, no loose locks, tufts or flyaways. The owner tried a very messy and a lightly ruffled version and asked for neater, so keep this level, also when the face is redrawn from the photos. The fringe must stay above the eyebrows, because his dry looks depend on them. Keep it clearly different from चिंटू's upright spikes.
+- **Neat, side-swept hair with a little natural texture:** one small parting in the fringe, no loose locks, tufts or flyaways. The owner tried a very messy and a lightly ruffled version and asked for neater, so keep this level. The fringe must stay above the eyebrows, because his dry looks depend on them. Keep it clearly different from चिंटू's upright spikes.
 - Same face, hair, clothes, voice and size in every reel. Mustard jacket, glass of cutting chai (`withChai`).
 - Enters when the chaos is at its peak, with one dry line that stops everyone.
 - Catchphrase "धंधा सीधा है, हम टेढ़े हैं!" only when it fits. The picture can tilt with him on "टेढ़े".
@@ -102,6 +103,8 @@ Nothing extra unless asked. Do not commit MP4s.
 - A `TICKS` function that moves a character (`c.S.x`, `c.S.y`) must set the value at every moment, also after the move ends. Four browser tabs draw the frames in turn, so a leftover value makes the character shake.
 - Size: hair top is at `y + 1120 - 1150*s` (the hero too). The hero's usual shot is `s:.95, y:285`, which leaves room for captions at `top:1210`.
 - `Char` acting values: `tilt`, `by` both brows up, `eL`/`eR` one brow up, `ba` worried (+) or angry (-), `lid`, `lx`/`ly` eyes, `uL fL uR fR` arm angles. Moods are the names in `MOUTH`.
+- Ghosts: `spook(c)` in `engine/comedy.js` gives `G.to(t,1)` (ghost) and `G.to(t,0)` (normal). A character with `badge:''` has no badge; use that when he holds a phone in front of it.
+- A line whose words are drawn in the picture instead of as a caption needs `c.says.push([id,t])` for the lips and `CUES.push([id,t,1])` for the sound.
 - Things in a hand: `grip(c,'L',prop,uL+fL,dx,dy,FINGERS(skin))`; for the right hand mirror the fingers.
 - A laugh or breath inside a recording puts captions out of step. Mark it with `"skip"` in `lines.json`.
 

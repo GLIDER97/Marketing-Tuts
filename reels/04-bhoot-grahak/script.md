@@ -13,7 +13,7 @@
 | 27-33 | Day 5. A steaming plate. His stomach comes back, growling | **विपुल:** "पाँचवें दिन, काम की चीज़।" **चिंटू:** "बुधवार को राजमा-चावल है!" **भूत:** "राजमा?!" |
 | 33-39 | Day 10. He is fully solid again, and offended | **विपुल:** "दसवें दिन, सीधा सवाल।" **चिंटू:** "टिफ़िन का प्लान छोड़ दिया क्या?" **ग्राहक:** "छोड़ा कहाँ? कल से भेजो!" |
 | 39-43 | चिंटू reaches for a fourth message. Hero lowers his phone | **विपुल:** "फिर भी चुप? तो रुक जाओ। पीछा करना भूत का काम है।" |
-| 43-49 | Save card (below) | **विपुल:** "आज तीन चुप ग्राहकों को पहला मैसेज भेजो। Save कर लो।" |
+| 43-49 | Save card (below) | **विपुल:** "आज अपने तीन भूत ग्राहकों को पहला मैसेज भेजो। Save कर लो।" |
 | 49-54 | Hero holds out his hand. चिंटू turns see-through and floats off, like the opening | **विपुल:** "चिंटू, चाय के पैसे?" **चिंटू:** "सोच के... बताता हूँ..." |
 
 **Save card:** आज ये करो

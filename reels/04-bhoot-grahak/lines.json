@@ -1,0 +1,20 @@
+{
+ "g1": {"who": "gRahul", "say": "[polite, dreamy, drifting away like a ghost] सोच के... बताता हूँ...", "fx": "big", "pause": 0.3},
+ "c1": {"who": "chintu", "say": "[scared whisper, trembling] Blue tick आ गया... [panicking] जवाब नहीं आया!"},
+ "c2": {"who": "chintu", "say": "[panicking, faster and faster] Hi! Hello! Sir? Sir जी? [shouting desperately] ज़िंदा हो?", "pause": 0.2},
+ "g2": {"who": "gRahul", "say": "[spooky ghost, slow, breathy] Last seen... आज सुबह...", "fx": "big"},
+ "v1": {"who": "vipul", "say": "[calm, dry, amused] ये पहन। ग्राहक का चश्मा।"},
+ "c3": {"who": "chintu", "say": "[shocked gasp] अरे! भूत तो मैं हूँ!", "skip": [[0, 0.4]]},
+ "v2": {"who": "vipul", "say": "[calm, warm, clear] दूसरे दिन, आसान सवाल।"},
+ "c4": {"who": "chintu", "say": "[polite, friendly, reading a message he is typing] सोमवार से शुरू करूँ, या पहले एक दिन चखेंगे?"},
+ "v3": {"who": "vipul", "say": "[calm, warm, clear] पाँचवें दिन, काम की चीज़।"},
+ "c5": {"who": "chintu", "say": "[tempting, cheerful] बुधवार को राजमा-चावल है!"},
+ "g3": {"who": "gRahul", "say": "[suddenly very hungry, surprised] राजमा?!"},
+ "v4": {"who": "vipul", "say": "[calm, warm, clear] दसवें दिन, सीधा सवाल।"},
+ "c6": {"who": "chintu", "say": "[polite, curious] टिफ़िन का प्लान छोड़ दिया क्या?"},
+ "g4": {"who": "gRahul", "say": "[offended, loud, funny] छोड़ा कहाँ? कल से भेजो!"},
+ "v5": {"who": "vipul", "say": "[calm] फिर भी चुप? तो रुक जाओ। [dry, amused] पीछा करना भूत का काम है।"},
+ "v6": {"who": "vipul", "say": "[warm, encouraging, clear] आज अपने तीन भूत ग्राहकों को... पहला मैसेज भेजो। Save कर लो।"},
+ "v7": {"who": "vipul", "say": "[casual, dry] चिंटू, चाय के पैसे?"},
+ "c7": {"who": "chintu", "say": "[dreamy, drifting away like a ghost, sneaky] सोच के... बताता हूँ...", "fx": "big", "pause": 0.3}
+}
