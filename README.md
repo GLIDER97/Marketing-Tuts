@@ -15,6 +15,7 @@ Open Claude Code on this repository and say, for example, **"make reel 5"**. Cla
 | 16 | एडवांस | Ask for an advance without shame | A: a word stuck in a throat. B: a cake with nobody to eat it | "आप पिंकी हैं?" | Save | Two scripts, owner to choose |
 | 17 | आधा दूल्हा | If the price goes down, say what comes out | A bridegroom gets half of everything | "मूँछ आधी है!" | Share | Made. Owner: boring, no more 2D |
 | g01 | ₹1 ग़ायब | ₹1 less helps when the first digit changes | 3D crime show about one missing rupee | A chalk outline of a coin | Save | Made, waiting for feedback |
+| g02 | दाम किडनैप | Write "शुरू ₹___ से", not "DM करो" | Kidnapping seen from above, tiny 3D figures | A price tag tied to a chair | Comment | Script, waiting for approval |
 
 Reels with a `g` belong to the 3D series **ग्राहक ग़ायब** (cases). The list of cases is in `ideas.md`.
 
