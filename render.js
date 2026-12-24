@@ -22,13 +22,14 @@ if (!D3) fs.writeFileSync(page, `<!DOCTYPE html><meta charset="utf-8"><link rel=
 let bad = 0;
 (async () => {
   if (D3) require('child_process').execFileSync('node', ['engine3d/web/bake.mjs'], { stdio: 'inherit' });
-  const b = await chromium.launch({ args: D3 ? ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] : ['--allow-file-access-from-files'] });
+  // 3D is drawn on the processor, one browser at a time per picture, so every tab gets a browser of its own
+  const launch = () => chromium.launch({ args: D3 ? ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] : ['--allow-file-access-from-files'] }), all = [await launch()]; let used = 0;
   const TYPE = { js: 'text/javascript', mjs: 'text/javascript', html: 'text/html', css: 'text/css', bin: 'application/octet-stream', json: 'application/json', woff2: 'font/woff2', woff: 'font/woff' };
   const web = D3 && require('http').createServer((q, s) => { const u = decodeURIComponent(q.url.split('?')[0]), f = u == '/' ? 'engine3d/web/page.html' : u == '/__scene__' ? file : u == '/__timing__' ? timing : u.slice(1), ok = !u.includes('..') && fs.existsSync(f); if (!ok && u != '/__timing__') { if (u != '/favicon.ico') { bad++; console.error('MISSING', u); } s.writeHead(404); return s.end(); } s.writeHead(200, { 'Content-Type': TYPE[u.startsWith('/__') ? 'js' : f.split('.').pop()] || 'application/octet-stream' }); s.end(ok ? fs.readFileSync(f) : ''); });
   if (web) await new Promise(k => web.listen(0, '127.0.0.1', k));
   const open = async (scale = 1) => {
     const size = D3 && (fs.readFileSync(file, 'utf8').match(/window\.SIZE=\[(\d+),(\d+)\]/)?.slice(1).map(Number)) || [1080, 1920];
-    const p = await b.newPage({ viewport: { width: size[0], height: size[1] }, deviceScaleFactor: scale }); p.setDefaultTimeout(180000);
+    const b = D3 && used++ ? all[all.push(await launch()) - 1] : all[0], p = await b.newPage({ viewport: { width: size[0], height: size[1] }, deviceScaleFactor: scale }); p.setDefaultTimeout(180000);
     p.on('pageerror', e => { bad++; console.error('ERROR', e.message); });
     p.on('requestfailed', r => { bad++; console.error('MISSING', r.url()); });
     if (D3) { p.on('console', m => m.type() == 'error' && console.error('PAGE', m.text())); await p.goto(`http://127.0.0.1:${web.address().port}/?scale=${scale}&w=${size[0]}&h=${size[1]}`); await p.waitForFunction(() => window.READY || window.FAILED); const e = await p.evaluate(() => window.FAILED); if (e) { console.error(e); process.exit(1); } return p; }
@@ -62,5 +63,5 @@ let bad = 0;
       for (let i = w; i < list.length; i += TABS) await shoot(p, list[i] / FPS, `${out}/${String(list[i]).padStart(4, '0')}.jpg`, { type: 'jpeg', quality: 95 });
     }));
   } else { bad++; console.error('Say cues, frames, sheet, cover or still.'); }
-  await b.close(); web && web.close(); fs.rmSync(page, { force: true }); process.exit(bad ? 1 : 0);
+  await Promise.all(all.map(b => b.close())); web && web.close(); fs.rmSync(page, { force: true }); process.exit(bad ? 1 : 0);
 })();
