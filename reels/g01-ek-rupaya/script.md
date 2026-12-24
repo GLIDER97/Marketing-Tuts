@@ -31,7 +31,8 @@ Weak spot: many owners know ₹499 already. The new part is the first-digit rule
 - India: shoppers read prices like 999 as a low price or an offer (Kumar and Pandey): https://ceeol.com/search/article-detail?id=729093 ; IIM Bangalore: https://repository.iimb.ac.in/handle/123456789/9578
 - Against: a small 2026 report found that price endings did not reliably change the wish to buy: https://www.frontiersin.org/journals/behavioral-economics/articles/10.3389/frbhe.2026.1828446/full
 - So never promise more sales. The empty shop is an obvious joke, and the caption tells people to test for a week.
-- These were read as search summaries, not as full papers. Read the abstracts again before recording.
+- 69 studies put together (40,541 people): prices just below a round number raise buying only a little (g = 0.13), and some studies find nothing. Troll and others, Journal of Consumer Psychology, 2023: https://universaar.uni-saarland.de/bitstream/20.500.11880/37531/2/
+- Checked again on 24 December 2026, as search summaries and not as full papers: the sites are blocked from here. The summary of Thomas and Morwitz says the effect comes only when the first digit differs; their press release says "more likely". So the card says ✓ and ✗ for the first digit, never a promise about sales, and ends with a one-week test.
 
 ## Caption
 ₹1 ग़ायब हुआ... और पूरी दुकान बिक गई! 😂

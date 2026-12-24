@@ -13,5 +13,5 @@ ffmpeg -nostdin -y -v error -framerate 30 -i "work/$r/%04d.jpg" -i "work/$r.wav"
   -af "loudnorm=I=-14.5:TP=-2:LRA=9,aresample=48000,alimiter=limit=0.75:attack=3:release=60:level=false" \
   -c:v libx264 -preset medium -crf 17 -pix_fmt yuv420p -profile:v high -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
   -c:a aac -b:a 192k -t "$dur" -movflags +faststart "finished/$r.mp4"
-if [ -f "reels/$r/cover.js" ]; then node render.js "$r" cover "finished/$r-cover.png"; fi
+if [ -f "reels/$r/cover.js" ] || [ -f "reels/$r/cover3d.js" ]; then node render.js "$r" cover "finished/$r-cover.png"; fi
 ./check.sh "finished/$r.mp4"

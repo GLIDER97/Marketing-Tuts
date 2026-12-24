@@ -1,0 +1,13 @@
+{
+ "n1": {"who": "vipul", "say": "[deep, slow, deadly serious crime show narrator] चिंटू की दुकान से... एक रुपया... ग़ायब।", "pause": 0.3, "speed": 1.06, "fx": "crime"},
+ "c1": {"who": "chintu", "say": "[offended, crying] एक रुपया? [panicking, shouting] पूरा माल ग़ायब है!", "pause": 0.2},
+ "c2": {"who": "chintu", "say": "[stunned whisper] चोर... [baffled, shouting] पैसे रख गया?!", "pause": 0.35},
+ "v1": {"who": "vipul", "say": "[calm, dry, amused] इसे... ग्राहक कहते हैं।", "pause": 0.3, "speed": 1.05},
+ "s1": {"who": "sikka", "say": "[terrified, pleading, talking fast] मैंने कुछ नहीं किया! [sheepish] बस... हट गया!", "pause": 0.25, "pitch": 1.3, "speed": 1.04},
+ "k1": {"who": "gBhaisahab", "say": "[boasting proudly on the phone, delighted] चार सौ का मिल गया!", "pause": 0.2},
+ "v2": {"who": "vipul", "say": "[warm, clear, confident] ग्राहक, पहला अंक देखता है। बस... वही बदलो।", "pause": 0.3, "speed": 1.09},
+ "v3": {"who": "vipul", "say": "[deep, serious, closing a case] केस बंद। [cheerful, bright] दुकान चालू।", "pause": 0.35, "speed": 1.04},
+ "s2": {"who": "sikka", "say": "[small, hopeful, cute] मेरा इनाम?", "pitch": 1.3},
+ "v4": {"who": "vipul", "say": "[dry, deadpan] निन्यानवे पैसे।"},
+ "c3": {"who": "chintu", "say": "[horrified gasp, then shouting] एक पैसा ग़ायब!", "pause": 0.2}
+}

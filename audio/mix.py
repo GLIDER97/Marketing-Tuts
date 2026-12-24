@@ -90,7 +90,37 @@ def flap():
     return o
 def ghost(d=1.7): t=T(d); f=520+190*np.sin(2*np.pi*.55*t-.6)+16*np.sin(2*np.pi*6*t); ph=2*np.pi*np.cumsum(f)/R; return (np.sin(ph)+.25*np.sin(2*ph)+lp(nz(d),900)*.25)*np.sin(np.pi*t/d)**1.2*.5
 def growl(d=.95): t=T(d); f=62+22*np.sin(2*np.pi*2.6*t)+9*np.sin(2*np.pi*9*t); x=np.tanh(3*np.sin(2*np.pi*np.cumsum(f)/R))*(.55+.45*np.sin(2*np.pi*17*t)); return lp(x,700)*np.sin(np.pi*t/d)**.7*1.1
-FX=dict(ghost=(ghost,.4),growl=(growl,.8),glass=(glass,.6),knock=(knock,.8),steam=(steam,.4),flap=(flap,.5),thud=(thud,.6),poof=(poof,.4),busy=(busy,.3),dhoom=(dhoom,.8),tear=(tear,.75),wah=(wah,.55),boing=(boing,.4),pop=(popf,.33),scrib=(scrib,.42),swish=(swish,.42),boom=(boom,.85),ding=(ding,.2),crumple=(crumple,.6),click=(click,.5),success=(success,.28),whoosh=(whoosh,.48),heart=(heart,.8),braam=(braam,.75),thunder=(thunder,.7),scratch=(scratch,.45),buzz=(buzz,.4),sniff=(sniff,.4),rustle=(rustle,.4),leaves=(rustle,.45),birds=(birds,.4),zoom=(zoom,.5),crickets=(crickets,.6),crowd=(crowd,.17),roar=(roar,.36),bat=(bat,.6),umb=(umb,.5),tick=(tick,.4),buzzer=(buzzer,.4),quack=(quack,.45),riser=(riser,.35),fire=(fire,.25),kaching=(kaching,.32),tickt=(tickt,.25),callend=(callend,.32),ticks=(tickroll,.22),shutter=(shutter,.8),chime=(chime,.13))
+# ---- effects for the crime series ----
+def at(o,x,s,g=1): j=int(s*R); x=x[:max(0,len(o)-j)]; o[j:j+len(x)]+=x*g; return o
+def camera(): o=np.zeros(int(.75*R)); at(o,hp(nz(.03),2200)*np.exp(-T(.03)*90),0,1.1); at(o,click(),.0,1); at(o,hp(nz(.04),1500)*np.exp(-T(.04)*70),.07,.8); t=T(.62); return at(o,np.sin(2*np.pi*(5200*t+3600*t*t))*np.exp(-t*7)*.07,.1)
+def siren(d=2.6): t=T(d); f=760+230*np.sin(2*np.pi*.95*t-1.2); ph=2*np.pi*np.cumsum(f)/R; x=lp(np.sin(ph)+.35*np.sin(2*ph)+.2*np.sin(3*ph),1500); return x*np.minimum(1,t*6)*np.clip((d-t)/1.2,0,1)*.45
+def tubelight():
+    o=np.zeros(int(.95*R))
+    for s,d in((0,.05),(.13,.04),(.3,.07),(.5,.42)): t=T(d); at(o,(np.tanh(3*np.sin(2*np.pi*100*t))*.35+hp(nz(d),4000)*.12)*np.minimum(1,t*300)*np.minimum(1,(d-t)*30),s); at(o,click(),s,.6)
+    return o
+def squeak(): t=T(.3); f=950+700*np.sin(np.pi*t/.3)+60*np.sin(2*np.pi*38*t); return np.sin(2*np.pi*np.cumsum(f)/R)*np.sin(np.pi*t/.3)*.4
+def step(): t=T(.2); return (np.sin(2*np.pi*(95*t-90*t*t))*np.exp(-t*30)+lp(nz(.2),1100)*.7*np.exp(-t*60)+hp(nz(.2),2500)*.12*np.exp(-t*90))
+def slurp(): d=.62; t=T(d); return hp(lp(nz(d),3600),700)*(.35+.65*np.abs(np.sin(2*np.pi*(17*t+16*t*t))))*np.sin(np.pi*np.clip(t/d,0,1))**.7*(1+.6*t/d)*.9
+def static(): d=.4; t=T(d); return hp(nz(d),1800)*(np.random.default_rng(6).random(len(t)//960+1).repeat(960)[:len(t)]*.8+.2)*np.exp(-t*6)*.6
+def snore():
+    o=np.zeros(int(2.9*R)); d=1.0; t=T(d); f=70+26*t; ph=np.cumsum(f)/R; x=np.tanh(4*np.sin(2*np.pi*ph))*(.5+.5*np.sin(2*np.pi*23*t)); x=lp(x,620)*np.sin(np.pi*t/d)**1.2*.75+hp(lp(nz(d),2400),500)*np.sin(np.pi*t/d)**2*.22; w=.55; q=T(w); v=np.sin(2*np.pi*(980*q-430*q*q))*np.sin(np.pi*q/w)**1.5*.16
+    for s in(0,1.6): at(o,x,s); at(o,v,s+1.02)
+    return o
+def tiptoe():
+    o=np.zeros(int(1.0*R))
+    for i in range(9): t=T(.05); at(o,(np.sin(2*np.pi*(1700+230*(i%2))*t)+.5*np.sin(2*np.pi*3100*t))*np.exp(-t*90)*.6,i*.095)
+    return o
+def zipp(): d=.2; t=T(d); return hp(lp(nz(d),7500),1300)*(.4+.6*np.abs(np.sin(2*np.pi*(60*t+260*t*t))))*np.minimum(1,t*50)*np.exp(-t*7)
+def lampclick(): o=np.zeros(int(.7*R)); at(o,click(),0,1.4); at(o,thud(),.0,.55); t=T(.6); return at(o,np.tanh(2*np.sin(2*np.pi*100*t))*np.exp(-t*5)*.12,.03)
+def gulp(): t=T(.24); f=210+330*np.clip((t-.07)/.1,0,1)**2; return np.sin(2*np.pi*np.cumsum(f)/R)*np.sin(np.pi*t/.24)**1.4*.9
+def giggle():
+    o=np.zeros(int(.8*R))
+    for i in range(5): t=T(.1); f=(1150+90*(i%2)-45*i)*(1+.12*np.sin(np.pi*t/.1)); at(o,(np.sin(2*np.pi*np.cumsum(f)/R)+.3*np.sin(4*np.pi*np.cumsum(f)/R))*np.sin(np.pi*t/.1)**1.3*.34,i*.13)
+    return o
+def stamp(): o=np.zeros(int(.8*R)); at(o,thud(),0,1.5); at(o,knock(),0,1.0); return at(o,lp(nz(.12),2600)*np.exp(-T(.12)*45),0,.9)
+def shutterup(): d=1.15; t=T(d); r=hp(lp(nz(d),5200),420)*(.45+.55*np.sign(np.sin(2*np.pi*(20*t+14*t*t))))*np.sin(np.pi*np.clip(t/d,0,1))**.5*.6; o=np.concatenate([r,np.zeros(int(.4*R))]); return at(o,thud(),d-.1,.9)
+def coin(): d=.55; t=T(d); return sum(a*np.sin(2*np.pi*f*t)*np.exp(-t*q) for f,a,q in((3150,.5,13),(4720,.4,17),(6900,.25,24),(2210,.25,12)))*.8+click()[:1].sum()*0
+FX=dict(ghost=(ghost,.4),growl=(growl,.8),glass=(glass,.6),knock=(knock,.8),steam=(steam,.4),flap=(flap,.5),thud=(thud,.6),poof=(poof,.4),busy=(busy,.3),dhoom=(dhoom,.8),tear=(tear,.75),wah=(wah,.55),boing=(boing,.4),pop=(popf,.33),scrib=(scrib,.42),swish=(swish,.42),boom=(boom,.85),ding=(ding,.2),crumple=(crumple,.6),click=(click,.5),success=(success,.28),whoosh=(whoosh,.48),heart=(heart,.8),braam=(braam,.75),thunder=(thunder,.7),scratch=(scratch,.45),buzz=(buzz,.4),sniff=(sniff,.4),rustle=(rustle,.4),leaves=(rustle,.45),birds=(birds,.4),zoom=(zoom,.5),crickets=(crickets,.6),crowd=(crowd,.17),roar=(roar,.36),bat=(bat,.6),umb=(umb,.5),tick=(tick,.4),buzzer=(buzzer,.4),quack=(quack,.45),riser=(riser,.35),fire=(fire,.25),kaching=(kaching,.32),tickt=(tickt,.25),callend=(callend,.32),ticks=(tickroll,.22),shutter=(shutter,.8),chime=(chime,.13),camera=(camera,.55),siren=(siren,.3),tubelight=(tubelight,.5),squeak=(squeak,.32),step=(step,.55),slurp=(slurp,.5),static=(static,.4),snore=(snore,.7),tiptoe=(tiptoe,.35),zip=(zipp,.35),lampclick=(lampclick,.7),gulp=(gulp,.6),giggle=(giggle,.35),stamp=(stamp,.9),shutterup=(shutterup,.6),coin=(coin,.25))
 # ---- music through real instrument samples ----
 class Song:
     def __init__(s): s.ev=[];s.ch={};s.pc=[];s.end={}
@@ -184,7 +214,7 @@ def love(s,a,b,key=60,v=1.0):
     s.n(STR,a,b-a,[key,key+4,key+7,key+12],78*v); s.n(GLK,a+.1,.8,key+24,56*v); s.n(PNO,a,1.4,[key-12,key,key+4,key+7],70*v)
     for d,p,l in((.08,19,.42),(.5,21,.3),(.8,24,.7),(1.5,23,.35),(1.85,21,.35),(2.2,19,.8)):
         if a+d<b-.12: s.n(VIO,a+d,min(l,b-a-d),key+p,68*v)
-AF={'trailer':'bass=g=5:f=110,aecho=0.85:0.75:70|130:0.16|0.10','stadium':'aecho=0.9:0.7:85:0.12','phone':'highpass=f=300,lowpass=f=3400,volume=1.3','big':'aecho=0.85:0.8:120|260:0.35|0.22'}  # voice effects: "fx" in lines.json
+AF={'trailer':'bass=g=5:f=110,aecho=0.85:0.75:70|130:0.16|0.10','stadium':'aecho=0.9:0.7:85:0.12','phone':'highpass=f=300,lowpass=f=3400,volume=1.3','big':'aecho=0.85:0.8:120|260:0.35|0.22','crime':'acompressor=threshold=0.05:ratio=5:attack=4:release=90:makeup=3,bass=g=4:f=110,aecho=0.85:0.7:60|120:0.13|0.08'}  # voice effects: "fx" in lines.json
 def build(a):
     q=json.load(open(f'work/cues-{a}.json')); LN=json.load(open(f'reels/{a}/lines.json')); L=int(q['dur']*R); vo=np.zeros((L,2)); fx=np.zeros((L,2)); last=[]
     def put(m,x,t,g=1,pan=0):
