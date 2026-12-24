@@ -17,8 +17,9 @@ This project makes funny, genuinely useful Hindi Instagram reels for **@vipulsin
 Tell the owner the expected voice cost before every batch of recording.
 
 ### Status
-- Step 1 shown. **Approved:** the hero sheet with neat, side-swept hair (`brand/hero.js`).
-- Waiting for: the hero's voice (A adam, B charlie, C harry), approval of the cast and colours, and the owner's photos (none arrived with the first request, so the hero's face is a stand-in unless the owner says to keep it).
+- Step 1 **approved:** the hero sheet with neat, side-swept hair (`brand/hero.js`), the cast and the colours.
+- Step 2 shown: `ideas.md` (30 ideas) and scripts for reels 2, 3 and 4. The owner asked for a unique POV in every video "that makes the video interesting"; Claude proposed ग्राहक का चश्मा (below, `brand/pov.js`).
+- Waiting for: which script to make first, a yes to the चश्मा, the hero's voice (A adam, B charlie, C harry), and the owner's photos (none arrived with the first request, so the hero's face is a stand-in unless the owner says to keep it).
 - The owner said to push this project while the GitHub repository is public; they will make it private later. So never commit photos, keys or private details.
 - Once chosen, put the voice in `shared/voices.json`, redraw the hero from the photos in `shared/cast.js` and `engine/wardrobe.js`, and update this list.
 - Never commit the owner's photos.
@@ -44,10 +45,17 @@ Tell the owner the expected voice cost before every batch of recording.
 - Structure:
   - 0-2 s: a hook that is funny or shocking even with the sound off. No greeting, no intro, no logo.
   - 2-15 s: a comic scene showing the mistake, pushed to a ridiculous extreme.
-  - 15-20 s: the hero stops it with one line.
+  - 15-20 s: the hero stops it with one line, and the चश्मा flips the scene.
   - 20-45 s: the lesson in at most 3 steps, acted out with a real small-business example, never a lecture over slides.
   - Last 5-8 s: "आज ये करो" with the exact line, template or question to use, on a card worth saving, then a final joke that leads back to the opening.
 - Vary the ending: save, share with a business friend, comment an answer, or follow @vipulsingh_ai. Only one per reel, under 3 seconds.
+
+## Our POV: ग्राहक का चश्मा (in every reel)
+- We look at every business problem through the customer's eyes. The hero carries a pair of हल्दी-yellow glasses. Someone puts them on and the picture flips: the same moment, as the customer sees it (`specs()` in `engine/brand.js`).
+- It is a **twist, not an explanation**: a surprise that turns the joke around and gives the lesson. Example: चिंटू fears the ghost customer; through the चश्मा, चिंटू is the ghost.
+- Once per reel, 3-6 seconds, around second 15-35, when the hero stops the chaos. Hide a clue earlier (the flapping sleeve in reel 3).
+- Vary it: sometimes the hero wears it and is the one who is wrong. दादी never needs it, she already sees like a customer.
+- Never let it be a guess about customers. Research found that marketers who only imagine the customer's view project their own taste (Hattula and others, Journal of Marketing Research, 2015). So show what a customer really sees or says, and end with a check the viewer can do: read your own messages, ask one customer, look at your board from the road.
 
 ## Content quality
 - Exact words, not advice about advice. Bad: "फ़ॉलो-अप ज़रूरी है". Good: the actual WhatsApp message to send on day 2.
