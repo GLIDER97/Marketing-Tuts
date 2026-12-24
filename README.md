@@ -28,7 +28,7 @@ All 30 are in [`ideas.md`](ideas.md). The numbers there are the reel numbers. Th
 ./preview.sh 01-name 1.5,7,15                       # quick stills -> work/preview.png
 ./make.sh 01-name                                   # finished/01-name.mp4 and the cover
 ./preview.sh 01-name                                # a still of every half second
-.venv/bin/python audio/listen.py 01-name            # AI listening check, costs very little
+.venv/bin/python audio/clear.py 01-name             # voice against music, word by word, free
 node render.js brand/hero.js still hero.png 2       # the brand sheets: hero, cast, colours, pov
 ```
 
@@ -38,7 +38,8 @@ node render.js brand/hero.js still hero.png 2       # the brand sheets: hero, ca
 | `reels/<number-name>/` | `script.md` (script, scores, sources), `lines.json` (spoken lines), `voices/`, `scene.js`, `music.py`, `cover.js`, `caption.md` (caption and pinned comment) |
 | `shared/` | The cast, and which voice each character has |
 | `engine/` | Animation engine, clothes and hair, sets, props, brand pieces |
-| `audio/` | Recording, trimming, music blocks, effects, mixing, listening check |
+| `audio/` | Recording, trimming, music blocks, effects, mixing, voice clarity check |
+| `engine3d/` | 3D style in Blender: tools (`kit.py`), characters (`people.py`), two samples |
 | `brand/` | Hero, cast, colour and चश्मा (POV) sheets |
 
 Finished videos go to `finished/` and are not stored in the repository.
