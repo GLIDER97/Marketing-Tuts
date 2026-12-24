@@ -88,7 +88,7 @@ A good case passes three tests: the camera can replay it without words, everybod
 ## First 10 reels (mix approved 4-3-2-1, topics proposed)
 | No. | Case | Main lesson | The funny problem | What to do |
 |---|---|---|---|---|
-| 1 | ₹1 ग़ायब | Why people buy | A ₹500 thing sells for ₹499. Who stole the ₹1? The coin is questioned | End the price of a new product in 9 |
+| 1 | ₹1 ग़ायब | Why people buy | A ₹500 thing sells for ₹499. Who stole the ₹1? The coin is questioned | Take ₹1 off only where the first digit changes: ₹500 to ₹499, not ₹450 to ₹449. Script: `reels/g01-ek-rupaya/script.md` |
 | 2 | DM करो | Leads | The price is kidnapped, tape on its mouth | Write "शुरू ₹___ से" |
 | 3 | फ़ोटो वाला केक | Marketing | Identity parade: photo cake and real cake | One honest photo near a window |
 | 4 | पीछा | Why people buy | A salesman follows the customer, horror film | Be near, don't follow: "मैं यहीं हूँ" |
