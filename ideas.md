@@ -84,3 +84,23 @@ A good case passes three tests: the camera can replay it without words, everybod
 | मम्मी के रिव्यू | 12 five-star reviews, all with one surname | The QR code | Ask real customers at the happy moment |
 | 40 चीज़ों वाला बोर्ड | Mobile repair, अचार and tuition on one board | The board | One thing, in big letters |
 | आख़िरी सेल | A cold case, 1,825 days old | The faded banner | Honest urgency: a real reason and a real date |
+
+## First 10 reels (mix approved 4-3-2-1, topics proposed)
+| No. | Case | Main lesson | The funny problem | What to do |
+|---|---|---|---|---|
+| 1 | ₹1 ग़ायब | Why people buy | A ₹500 thing sells for ₹499. Who stole the ₹1? The coin is questioned | End the price of a new product in 9 |
+| 2 | DM करो | Leads | The price is kidnapped, tape on its mouth | Write "शुरू ₹___ से" |
+| 3 | फ़ोटो वाला केक | Marketing | Identity parade: photo cake and real cake | One honest photo near a window |
+| 4 | पीछा | Why people buy | A salesman follows the customer, horror film | Be near, don't follow: "मैं यहीं हूँ" |
+| 5 | Gym के बाहर जलेबी | Go-to-market | A जलेबी stall outside a gym waits for customers | Choose whom and where before what |
+| 6 | दो चाय वाले, एक भीड़ | Why people buy | Same chai, one long line, one empty stall | Show what is most ordered: "सबसे ज़्यादा बिकने वाला" |
+| 7 | 40 चीज़ों वाला बोर्ड | Marketing | The owner cannot find his own shop's name | One thing in big letters |
+| 8 | 300 ने पूछा, 0 ने ख़रीदा | Leads | Police line-up of everyone who asked "Price?" | Three questions that find the serious buyer |
+| 9 | सोच के बताता हूँ | Why people buy | A customer who has been thinking since 2019 | Ask what he is thinking about: price, time or trust |
+| 10 | नमस्ते दोस्तों | Marketing | The viewer disappears in one second. The thumb confesses | Start with the customer's problem |
+
+Facts checked so far (December 2026), read the papers again before each script:
+- 1: price endings in 9 raised demand in three field tests, more for new items, less next to "Sale" signs (Anderson and Simester 2003): https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/
+- 6: naming the five most popular dishes raised their demand by 13-20% (Cai, Chen, Fang 2009): https://www.nber.org/papers/w13516
+- 4: MIXED. A salesperson standing close lowered spending in one study (https://phys.org/news/2021-08-proximity-salespeople-consumers-behavior.html). A larger one found it raised sales for clothes and beauty, lowered them for furniture and books, and had the opposite effect on loyalty (https://www.emerald.com/insight/content/doi/10.1108/EJM-04-2022-0250). So set it in a furniture shop and never say "pressure always loses the sale".
+- 2: MIXED. Hiding a price can help when people expect a high price and hurt when they expect a low one (https://www.news.iastate.edu/news/researchers-find-when-retailers-wait-reveal-prices-shoppers-fill-blanks). Speak only about everyday small shops.
