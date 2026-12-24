@@ -33,19 +33,31 @@ The owner asked for two scripts to compare: A in our earlier way (an unusual sto
 | 39-45 | Save card: एडवांस ₹___, तारीख़ ___, कैंसल का नियम ___ | **विपुल:** "यही लाइन आज भेजो। कैंसल का नियम पहले बताओ।" |
 | 45-52 | चिंटू gives up and offers it free. The uncle runs back, then दादी pushes through the crowd | **चिंटू:** "चलो, मुफ़्त में खा लो।" **अंकल:** "मैं ही पिंकी हूँ!" **दादी:** "हटो! असली पिंकी मैं हूँ।" |
 
+## Script B+: आप पिंकी हैं? (B after the hook and share checks)
+Script B with four changes, made after checking it with the written guides in `vyralcontent/content-skills`:
+
+| Where | Change | Why |
+|---|---|---|
+| 0-3 s | Big text on the first frame: **"₹1,800 का केक। पिंकी लापता।"** | With the sound off, the viewer sees the loss at once. The text adds to the spoken line, it does not repeat it |
+| 4-9 s | Shorter call. **ग्राहक:** "भैया, केक कैंसल।" **चिंटू:** "पर नाम लिख दिया!" | The story reaches the funny street sale sooner |
+| 38-44 s | The lesson gets a name people can repeat. **विपुल:** "पिंकी नियम: पहले एडवांस, फिर नाम। यही लाइन आज भेजो।" The card also shows the exact line, the date and the cancellation rule | A lesson with a name is easier to remember and pass on |
+| Last 3 s | Text under दादी's joke: **"उस दोस्त को भेजो, जो एडवांस माँगने में शरमाता है"** | It names the exact friend. The ending is now share, not save |
+
+Not used from the guides: odd-looking numbers that sound more measured. Our amounts are invented, so they stay round.
+
 ## Scores
 Claude's own scores, not a test with viewers.
 
-| | A: गले में अटका | B: आप पिंकी हैं? |
-|---|---|---|
-| Hook | 8 | 9 |
-| Laugh | 8 | 9 |
-| Usefulness | 8 | 9 |
-| Clarity | 8 | 9 |
-| Would a shop owner save it | 8 | 8 |
-| **Total** | **40** | **44** |
+| | A: गले में अटका | B: आप पिंकी हैं? | B+ |
+|---|---|---|---|
+| Hook | 8 | 9 | 9 |
+| Laugh | 8 | 9 | 9 |
+| Usefulness | 8 | 9 | 9 |
+| Clarity | 8 | 9 | 9 |
+| Would a shop owner save or send it | 8 | 8 | 9 |
+| **Total** | **40** | **44** | **45** |
 
-**Pick: B.** Anyone understands it with the sound off, the pain is real, and the best joke ("और अब नहीं आ रही?") is also the lesson. A is more unusual to look at, and its last joke is strong, but the viewer first has to understand that a word lives in a throat.
+**Pick: B+.** Anyone understands it with the sound off, the pain is real, and the best joke ("और अब नहीं आ रही?") is also the lesson. A is more unusual to look at, and its last joke is strong, but the viewer first has to understand that a word lives in a throat.
 
 ## Honest limits
 - Pinky, ₹1,800, ₹900 and ₹500 are invented for the story. Neither script promises that an advance stops cancellations.
