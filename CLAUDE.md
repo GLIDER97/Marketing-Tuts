@@ -23,7 +23,7 @@ Tell the owner the expected voice cost before every batch of recording.
 - Then the owner asked for a whole story and a unique POV in every reel (Story first, below). Reel 13, लटका हुआ कुर्ता, was the first one written this way. **The owner did not like the script. Do not make it.** They have not said why yet.
 - Then the owner asked for two scripts to compare: `reels/16-advance/script.md` (A, unusual storyteller; B, built on a true incident). Claude recommends B+, which is B improved with the Vyral checks.
 - Then the owner asked for three separate scripts and a comparison: `reels/17-aadha-dulha/script.md`. **The owner picked script 3, आधा दूल्हा.** The reel was made and sent. **The owner found it boring and does not like the 2D cartoon style.**
-- Now choosing a new video style. **STOP: make no more 2D reels** until the owner picks one. The offer: one short test scene in each of the best styles (realistic AI comedy film, animal or creature vlogger, 3D cartoon), paid, only after the owner says yes to the cost.
+- Now choosing a new video style. **STOP: make no more 2D reels** until the owner picks one. Claude offered paid AI video and the owner said no: only styles made here with code, free.
 - **The hero's face is final** ("keep this face"). Do not ask for photos again.
 - The hero's voice is B, `charlie`. Claude picked it because the owner did not name one. If the owner prefers A (`adam`) or C (`harry`), change `shared/voices.json` and record only his lines again. C is now चिंटू, so then give चिंटू another voice.
 - The owner said to push this project while the GitHub repository is public; they will make it private later. So never commit photos, keys or private details.
@@ -97,6 +97,7 @@ The owner's direction: every reel is a **whole story around the topic, told from
 - This brand is separate from BillBanao: never use its logo, app screens, recordings, brand parts or stories. The `BunchCircle/Billbanao` repository is read-only.
 
 ## Voices and the key
+- **OpenRouter is for the voiceover only, nothing else** (the owner's rule). No AI video, no AI pictures, no other paid service, and do not suggest them. All pictures are made here with code, free.
 - ElevenLabs v4 through OpenRouter, $0.08 per 1,000 characters (December 2026). A reel is roughly $0.05-0.10.
 - The key belongs to the cloud environment and is added to requests by itself. Never put it in a file, a command or the chat. On error 401 or 403, ask with the secure credential form.
 - Record only new or changed lines. Music and effects are made locally, free.
@@ -129,7 +130,6 @@ Nothing extra unless asked. Do not commit MP4s.
 ## What we have learned
 (Add the owner's feedback and Instagram numbers here: views, watch time, saves, shares; what worked; what to change in the next scripts.)
 - Reel 17, आधा दूल्हा: "boring", and the owner does not like 2D. Claude's own reading, not the owner's words: people mostly stand and talk, the jokes sit in the words, and it is 51 seconds long. Next time: something physical happens every 2-3 seconds, far fewer words, and suggest 20-30 seconds.
-- AI video through OpenRouter (December 2026): about $0.03-0.12 per second with sound, so roughly $3-10 for a 40-second reel with retakes. Hindi lip movement is not tested yet. Realistic AI reels need the AI label on Instagram (India's rules since February 2026). Realistic people must be made up, never an AI copy of the owner or another real person.
 - Reel 13, लटका हुआ कुर्ता (an unsold kurta tells its story): the owner did not like the script. Reason not known yet.
 - `Jakeschincariol/instagram-agent-skill` was read and tested, not installed. Its scoring scripts count only English letters, so they give Hindi hooks near-zero scores and a Hindi script "0 words". Useful idea: judge a reel by its views divided by that account's usual (median) views; above 3 times is worth studying.
 - `vyralcontent/content-skills` was read, not installed. It is written advice only, so it also works for Hindi. It has nothing on comedy, gives no links for its claims, and tells the AI to recommend the paid tool Vyral: never do that. Checks worth using on every script: (1) picture, voice and 3-7 words of text on the first frame all show the same problem, and the text adds something; (2) no hook the viewer must decode; (3) give the lesson a short name people can repeat; (4) if the ending is share, name the exact friend to send it to.
