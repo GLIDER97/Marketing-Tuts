@@ -54,3 +54,8 @@ let SPK=0;const spook=(c,k=0)=>{const i=++SPK,G={k},B=c.q('.body'),wave=[...Arra
  c.q('svg').insertAdjacentHTML('beforeend',`<defs><linearGradient id="gl${i}" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="620" y2="1060"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".35"/></linearGradient><mask id="gm${i}" maskUnits="userSpaceOnUse" x="-900" y="-900" width="2600" height="3600"><g class="gw"><path d="M-900 -2400V1030${wave}V-2400Z" fill="url(#gl${i})"/></g></mask></defs>`);
  const w=c.q(`#gm${i} .gw`);TICKS.push(t=>{const k=G.k;if(k<.01){B.removeAttribute('mask');c.n.style.filter='';return}B.setAttribute('mask',`url(#gm${i})`);w.setAttribute('transform',`translate(${(t*90)%144-144} ${(1-k)*900})`);c.n.style.filter=`grayscale(${.62*k}) brightness(${1+.5*k}) drop-shadow(0 0 ${16*k}px #bfe8ff)`});
  G.to=(t,v,d=.4,e='power2.inOut')=>{T.to(G,{k:v,duration:d,ease:e},t);return G};return G};
+
+// a bridegroom (or anyone) with half the work done: one half of the royal moustache, and one arm without its sleeve
+const halfMush=c=>{c.q('.muR').style.display='none';return c};
+const bareArm=(c,side='R')=>{const a=c.q(`.ar${side}`),u=a.querySelector('.ua'),k=c.o.c;[...u.children].slice(1,-1).forEach(n=>n.remove());[...a.querySelector('.fa').children].slice(1,-1).forEach(n=>n.remove());
+ u.lastElementChild.insertAdjacentHTML('beforebegin',`<path d="M-61 -10V44l12 14l13 -12l12 18l14 -16l12 16l13 -18l12 14l14 -14l20 6V-10A61 61 0 0 0 -61 -10Z" fill="${k}"/><path d="M-30 58q-10 26 4 44M2 58q12 22 -2 50M30 54q14 20 4 40" fill="none" stroke="${dk(k,.3)}" stroke-width="5" stroke-linecap="round"/><path d="M-56 30L54 28" stroke="${dk(k,.3)}" stroke-width="6" stroke-dasharray="11 9"/>`);return c};

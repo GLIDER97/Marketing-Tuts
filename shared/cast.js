@@ -11,4 +11,5 @@ gUncle:{id:'gUncle',skin:'#B97845',hs:'side',hair:'#1d1a22',mush:'thin',wear:'fl
 gCollege:{id:'gCollege',skin:'#CF9565',hs:'curly',hair:'#241a1c',wear:'plain',c:'#7C5BD6',fem:1,blush:.26},
 gMadam:{id:'gMadam',skin:'#E0AE84',hs:'long',hair:'#4a2418',wear:'saree',c:'#1F6FB5',blouse:'#0d3558',border:'#F5A81C',fem:1,bindi:1,blush:.3,lid:.22},
 gKurta:{id:'gKurta',skin:'#C48D5E',hs:'side',hair:'#2a1c18',wear:'kurta',c:'#7C5BD6',long:1,glass:'#2b2230',lid:.14,blush:.2},
-gRahul:{id:'gRahul',skin:'#DBA878',hs:'quiff',hair:'#3a2318',wear:'check',c:'#E8743B',long:1,mush:'thin',lid:.16}};
+gRahul:{id:'gRahul',skin:'#DBA878',hs:'quiff',hair:'#3a2318',wear:'check',c:'#E8743B',long:1,mush:'thin',lid:.16},
+gDulha:{id:'gDulha',skin:'#CB9263',hs:'safa',hair:'#D4245C',brow:'#1f1719',wear:'sherwani',c:'#FBEFD2',stole:'#C2185B',long:1,mush:'royal',lid:.2,blush:.24}};

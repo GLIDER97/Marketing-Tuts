@@ -1,0 +1,17 @@
+{
+ "g1": {"who": "gDulha", "say": "[deep, royal, deeply shocked, trying to stay dignified] भैया... मूँछ आधी है!", "pause": 0.2},
+ "c1": {"who": "chintu", "say": "[cheerful, matter of fact] पैसे भी आधे हैं!"},
+ "g2": {"who": "gDulha", "say": "[royal, suspicious] और... दूसरी बाज़ू?", "pause": 0.25},
+ "c2": {"who": "chintu", "say": "[casual, busy, matter of fact] वो बीस हज़ार वाले पैकेज में थी।"},
+ "g3": {"who": "gDulha", "say": "[royal, alarmed] घोड़ी रुक क्यों गई?!"},
+ "c3": {"who": "chintu", "say": "[proud, like a taxi driver] दस हज़ार में यहीं तक आती है!"},
+ "v1": {"who": "vipul", "say": "[calm, dry, amused] बताया था? आधे में... क्या-क्या हटेगा?", "pause": 0.3},
+ "c4": {"who": "chintu", "say": "[small guilty voice] नहीं... मैंने बस, हाँ जी बोल दिया।", "pause": 0.4},
+ "g4": {"who": "gDulha", "say": "[dreamy, royal, happy] मुझे लगा... दाम आधा, काम पूरा!", "pause": 0.3},
+ "g5": {"who": "gDulha", "say": "[clever, bargaining, smug] लास्ट प्राइस? दस हज़ार?", "pause": 0.3},
+ "c5": {"who": "chintu", "say": "[friendly, relaxed, confident] हो जाएगा! बस... घोड़ी और फ़ोटो हटेगी।", "pause": 0.35},
+ "g6": {"who": "gDulha", "say": "[horrified] घोड़ी नहीं! [quickly giving in] बीस हज़ार ठीक है।", "pause": 0.35},
+ "v2": {"who": "vipul", "say": "[warm, clear, confident] आधे दाम का नियम! दाम घटाओ... तो पहले बताओ, क्या हटेगा।", "pause": 0.35},
+ "g7": {"who": "gDulha", "say": "[royal, puzzled] फ़ोटो में... मेरा चेहरा कहाँ है?", "pause": 0.25},
+ "c6": {"who": "chintu", "say": "[cheerful, proud] चेहरा, अगले पैकेज में!", "pause": 0.2}
+}

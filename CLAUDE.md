@@ -22,7 +22,7 @@ Tell the owner the expected voice cost before every batch of recording.
 - Step 3: reel 4, भूत ग्राहक, is made and was sent for feedback. The owner has not commented on it yet.
 - Then the owner asked for a whole story and a unique POV in every reel (Story first, below). Reel 13, लटका हुआ कुर्ता, was the first one written this way. **The owner did not like the script. Do not make it.** They have not said why yet.
 - Then the owner asked for two scripts to compare: `reels/16-advance/script.md` (A, unusual storyteller; B, built on a true incident). Claude recommends B+, which is B improved with the Vyral checks.
-- Then the owner asked for three separate scripts and a comparison, nothing paid: `reels/17-last-price/script.md`. Claude recommends 3, आधा दूल्हा. **STOP** until the owner picks. Record no voices before that.
+- Then the owner asked for three separate scripts and a comparison: `reels/17-aadha-dulha/script.md`. **The owner picked script 3, आधा दूल्हा.** The reel is made and sent. **STOP** for feedback.
 - **The hero's face is final** ("keep this face"). Do not ask for photos again.
 - The hero's voice is B, `charlie`. Claude picked it because the owner did not name one. If the owner prefers A (`adam`) or C (`harry`), change `shared/voices.json` and record only his lines again. C is now चिंटू, so then give चिंटू another voice.
 - The owner said to push this project while the GitHub repository is public; they will make it private later. So never commit photos, keys or private details.
@@ -42,6 +42,7 @@ Tell the owner the expected voice cost before every batch of recording.
 - **मीरा** `meera`: runs a home pickle brand. Sharp, practical, often ahead of the hero.
 - **दादी** `dadi`: hears any jargon and asks "बेटा, बेचते क्या हो?"
 - **ग्राहक**: a new face and mood every time (`gUncle`, `gCollege`, `gMadam` are starting points).
+- **दूल्हा** `gDulha` (reel 17): pompous, dignified, pink safa, big moustache. Voice `brian`.
 
 ## Story first (in every reel)
 The owner's direction: every reel is a **whole story around the topic, told from a unique POV**, that is entertaining and teaches something really useful. Not a lesson with jokes on top.
@@ -102,7 +103,7 @@ The owner's direction: every reel is a **whole story around the topic, told from
 ## Check before sending (never send anything unchecked)
 - `check.sh`: under 60 s, 1080x1920, about -14 LUFS, peak below -1 dBFS, no black gaps.
 - `preview.sh <reel>`: look at a still of every half second. No cut-off heads, covered captions, leftovers from the previous scene, or shaking.
-- `audio/listen.py <reel>`: every word clear. Its praise means little (it scores everything high); use it to catch unclear words and glitches.
+- `audio/listen.py <reel>`: every word clear. It needs at least $0.50 on the OpenRouter balance. Its praise means little (it scores everything high); use it to catch unclear words and glitches.
 
 ## Give the owner, per reel
 1. The MP4.
@@ -119,6 +120,9 @@ Nothing extra unless asked. Do not commit MP4s.
 - Ghosts: `spook(c)` in `engine/comedy.js` gives `G.to(t,1)` (ghost) and `G.to(t,0)` (normal). A character with `badge:''` has no badge; use that when he holds a phone in front of it.
 - A line whose words are drawn in the picture instead of as a caption needs `c.says.push([id,t])` for the lips and `CUES.push([id,t,1])` for the sound.
 - Things in a hand: `grip(c,'L',prop,uL+fL,dx,dy,FINGERS(skin))`; for the right hand mirror the fingers.
+- Wedding pieces are in `engine/wedding.js`: `mare` (st.sit, st.walk), `meter`, `tent`, `baraat`, `bandman`, scissors, tape, camera. `halfMush` and `bareArm` in `engine/comedy.js` give half a bridegroom.
+- Something that rides on a moving thing (the groom on the mare) must get its place in a `TICKS` function added before its own `Char`, or it lags behind.
+- Put `vig` on `s.sc`, not on `s`, or its edge shows when the camera zooms.
 - A laugh or breath inside a recording puts captions out of step. Mark it with `"skip"` in `lines.json`.
 
 ## What we have learned

@@ -1,4 +1,6 @@
-# Reel 17: लास्ट प्राइस? (three scripts to choose from)
+# Reel 17: आधा दूल्हा
+
+**The owner picked script 3.** Changes while making it: the horse carries a taxi meter that stops at ₹10,000, the चश्मा scene lists "पूरी मूँछ, पूरी शेरवानी, पूरी घोड़ी", and the card has three examples (केक, सैलून, सिलाई). The amounts are made up. Scripts 1 and 2 can still be made later.
 
 **Same lesson in all three:** don't just cut the price. If the price goes down, something comes out of the work, and you say so first. **The line to use:** "₹___ में हो जाएगा, बस ___ हटेगा।"
 

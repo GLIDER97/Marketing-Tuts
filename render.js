@@ -15,7 +15,7 @@ if (!fs.existsSync(file)) { console.error(`No such file: ${file}`); process.exit
 const timing = `work/timing-${reel}.js`, out = `work/${reel}`, tag = f => `<script src="${f}"></script>`;
 const page = path.join(__dirname, `_page-${process.pid}.html`);
 fs.writeFileSync(page, `<!DOCTYPE html><meta charset="utf-8"><link rel="stylesheet" href="engine/base.css"><div id="st"></div><script>window.ENV={}</script>`
-  + ['node_modules/gsap/dist/gsap.min.js', 'engine/engine.js', ...(fs.existsSync(timing) ? [timing] : []), 'engine/wardrobe.js', 'engine/art.js', 'shared/cast.js', 'engine/sets.js', 'engine/comedy.js', 'engine/brand.js'].map(tag).join('')
+  + ['node_modules/gsap/dist/gsap.min.js', 'engine/engine.js', ...(fs.existsSync(timing) ? [timing] : []), 'engine/wardrobe.js', 'engine/art.js', 'shared/cast.js', 'engine/sets.js', 'engine/comedy.js', 'engine/brand.js', 'engine/wedding.js'].map(tag).join('')
   + `<script>${fs.readFileSync(file, 'utf8')}\n</script>`);
 let bad = 0;
 (async () => {

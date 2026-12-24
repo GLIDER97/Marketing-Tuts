@@ -20,7 +20,7 @@
 | 14 | रिव्यू दे दो ना! | चिंटू chases a customer on a scooter, holding up a QR code | Chase film | He loved the food. The review page is ten taps away | Ask at the happy moment. Never pay for reviews, Google bans it | Send your review link to 3 happy customers |
 | 15 | बोर्ड पढ़कर बताओ | Board: "श्री एंटरप्राइज़ेज़". Three contestants, three wrong guesses | Quiz show | He passes on a bike and has 3 seconds to read the board | A board or bio must say what, for whom and how to buy | Rewrite your Instagram bio in 3 lines |
 | 16 | एडवांस की हिम्मत | "मैं... एडवांस... नहीं माँग सकता!" Thunder, three zooms | TV serial | He isn't angry about the advance. He wants a date and a receipt | Ask for an advance without shame | Use: "₹500 एडवांस से तारीख़ पक्की हो जाएगी" |
-| 17 | लास्ट प्राइस? | Bell rings. The customer punches: "लास्ट प्राइस?" | Boxing match | He sees a number, not the work behind it | If the price goes down, the work goes down too | Say: "₹2,000 में हो जाएगा, बस ___ हटाना पड़ेगा" |
+| 17 | आधा दूल्हा ⭐ | A bridegroom with half a moustache: "भैया, मूँछ आधी है!" | Wedding gone half | He thought: half the price, the whole work | If the price goes down, the work goes down too | Say: "₹2,000 में हो जाएगा, बस ___ हटाना पड़ेगा" |
 | 18 | पुराना ग्राहक, अधूरा प्यार | An old customer in the rain looks at the "नए ग्राहक के लिए" offer | Old love story | He is outside the glass, watching new customers get the party | Past customers already trust you | Send one personal message to 10 old customers |
 | 19 | कानाफूसी | "अचार अच्छा है" reaches the fifth person as "आचार्य आया है" | Whisper game | He would love to help, but no name comes to mind | Tell people exactly whom to refer | Ask: "ऑफ़िस में कोई है, जो रोज़ बाहर खाता है?" |
 | 20 | फ़ोटो का पोस्टमॉर्टम | Police tape around a dark, blurry photo of a cake | Crime scene | Is that a cake or a brick? | A clear photo sells: window light, clean background, one item | Shoot your best product again near a window |
@@ -56,7 +56,7 @@ Every reel is one full story, told by someone (or something) nobody has heard fr
 | 14 | A QR code | Stands by the till all day. Nobody looks it in the eye |
 | 15 | The shop's board | Everyone reads it, nobody understands it |
 | 16 | The word "एडवांस" | Stuck in चिंटू's throat since 2019 |
-| 17 | The calculator | Its minus button has had enough |
+| 17 | A bridegroom | He bargained his wedding package down to half, and got half of everything |
 | 18 | "Contact नंबर 43" | An old customer's number, waiting for one message in a year |
 | 19 | The sentence "अचार अच्छा है" | Travels through five people and arrives unrecognisable |
 | 20 | A beautiful cake | Sees its own photo and faints |
