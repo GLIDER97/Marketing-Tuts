@@ -13,6 +13,7 @@ Open Claude Code on this repository and say, for example, **"make reel 5"**. Cla
 | 4 | भूत ग्राहक | Three follow-ups, then stop | Horror film | A customer turns into a ghost | Save | Made, waiting for feedback |
 | 13 | लटका हुआ कुर्ता | Three prices, not one | Autobiography of an unsold kurta | "दो साल से... लटका हुआ।" | Save | Script rejected by the owner |
 | 16 | एडवांस | Ask for an advance without shame | A: a word stuck in a throat. B: a cake with nobody to eat it | "आप पिंकी हैं?" | Save | Two scripts, owner to choose |
+| 17 | लास्ट प्राइस? | If the price goes down, say what comes out | 1: cricket commentary. 2: ₹700 coffee. 3: half a bridegroom | "मूँछ आधी है!" | Share | Three scripts, owner to choose |
 
 `reels/00-voice-options` is not a reel. It is the clip for choosing the hero's voice.
 
