@@ -70,3 +70,17 @@ Every reel is one full story, told by someone (or something) nobody has heard fr
 | 28 | A carry bag with no name | Lost in the fair, cannot tell anyone which shop it came from |
 | 29 | A new customer's wallet | Trembles in front of a shop it has never tried |
 | 30 | A diary | Written in only once a year, on 1 January |
+
+## ग्राहक ग़ायब cases (proposed, the owner chooses)
+A good case passes three tests: the camera can replay it without words, everybody in India has lived it, and one silly object saw everything. About 30 seconds, 50-60 spoken words. Research the facts before each script.
+
+| Case | What the camera shows | Witness | Truth and lesson |
+|---|---|---|---|
+| पीछा | A salesman one step behind the customer in every aisle, filmed like a horror chase | The mannequin | Pressure drives people out. Step back: "आराम से देखिए, मैं यहीं हूँ" |
+| बस निकल गया हूँ | The message says "निकल गया हूँ", the camera shows him in bed | The scooter, never started | Give a true time, and tell them before you are late |
+| DM करो | The price is kidnapped, tape on its mouth | The price tag | Hidden prices lose buyers. Write "शुरू ₹___ से" |
+| फ़ोटो वाला केक | Identity parade: the photo cake and the real cake | The candle | Show the real product, by a window |
+| उधार | This time the money is missing: "कल दे दूँगा", for 200 days | The उधार notebook | The exact polite message to ask for money |
+| मम्मी के रिव्यू | 12 five-star reviews, all with one surname | The QR code | Ask real customers at the happy moment |
+| 40 चीज़ों वाला बोर्ड | Mobile repair, अचार and tuition on one board | The board | One thing, in big letters |
+| आख़िरी सेल | A cold case, 1,825 days old | The faded banner | Honest urgency: a real reason and a real date |
