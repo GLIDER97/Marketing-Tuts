@@ -19,7 +19,8 @@ Tell the owner the expected voice cost before every batch of recording.
 ### Status
 - Step 1 **approved:** the hero sheet with neat, side-swept hair (`brand/hero.js`), the cast and the colours.
 - Step 2 done: `ideas.md` (30 ideas) and scripts for reels 2, 3 and 4. The owner asked for a unique POV in every video "that makes the video interesting": ग्राहक का चश्मा (below, `brand/pov.js`).
-- Step 3: reel 4, भूत ग्राहक, is made and was sent for feedback. **STOP** until the owner answers, then save what is learned at the end of this file.
+- Step 3: reel 4, भूत ग्राहक, is made and was sent for feedback. The owner has not commented on it yet.
+- Then the owner asked for a whole story and a unique POV in every reel (Story first, below). Reel 13, लटका हुआ कुर्ता, is the first one written this way: script and picture board sent. **STOP** until the owner approves, then make it.
 - **The hero's face is final** ("keep this face"). Do not ask for photos again.
 - The hero's voice is B, `charlie`. Claude picked it because the owner did not name one. If the owner prefers A (`adam`) or C (`harry`), change `shared/voices.json` and record only his lines again. C is now चिंटू, so then give चिंटू another voice.
 - The owner said to push this project while the GitHub repository is public; they will make it private later. So never commit photos, keys or private details.
@@ -40,6 +41,15 @@ Tell the owner the expected voice cost before every batch of recording.
 - **दादी** `dadi`: hears any jargon and asks "बेटा, बेचते क्या हो?"
 - **ग्राहक**: a new face and mood every time (`gUncle`, `gCollege`, `gMadam` are starting points).
 
+## Story first (in every reel)
+The owner's direction: every reel is a **whole story around the topic, told from a unique POV**, that is entertaining and teaches something really useful. Not a lesson with jokes on top.
+- **Storyteller:** someone or something nobody has heard from before: the unsold kurta, the price tag, the viewer's thumb. All 30 are in `ideas.md`. Never the same kind twice in a row.
+- **Story:** the storyteller wants something, a common business mistake makes it worse, the hero gives one line, and **the lesson is what solves the story**.
+- The last line repeats or flips the first, so the reel loops.
+- Three tests before showing a script: is it still funny without the lesson? Is the lesson still useful without the jokes? Can a viewer retell the story in one sentence?
+- Look: the acting style of number 84 in `doorlessai/explainer-video`: simple faces, straight-faced reactions, few words, jokes that work with the sound off. Only the method, never that channel's characters. Objects are simple with big eyes; the hero and the cast keep their approved faces.
+- With a new storyteller, show the owner a picture board (`storyboard.js`, see reel 13) with the script.
+
 ## Every reel
 - 9:16, 1080x1920, 30 fps. Aim for 40-55 seconds, never over 60. About 80-105 spoken words, so jokes have room to breathe.
 - ONE lesson only. If it needs two, make two reels.
@@ -53,6 +63,7 @@ Tell the owner the expected voice cost before every batch of recording.
 
 ## Our POV: ग्राहक का चश्मा (in every reel)
 - We look at every business problem through the customer's eyes. The hero carries a pair of हल्दी-yellow glasses. Someone puts them on and the picture flips: the same moment, as the customer sees it (`specs()` in `engine/brand.js`).
+- The storyteller leads the reel; the चश्मा is the moment inside the story when they understand the customer.
 - It is a **twist, not an explanation**: a surprise that turns the joke around and gives the lesson. Example: चिंटू fears the ghost customer; through the चश्मा, चिंटू is the ghost.
 - Once per reel, 3-6 seconds, around second 15-35, when the hero stops the chaos. Hide a clue earlier (the flapping sleeve in reel 3).
 - Vary it: sometimes the hero wears it and is the one who is wrong. दादी never needs it, she already sees like a customer.

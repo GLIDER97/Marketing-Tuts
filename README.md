@@ -11,11 +11,12 @@ Open Claude Code on this repository and say, for example, **"make reel 5"**. Cla
 | 2 | दादी का टेस्ट | Say what you sell in one line | Oral exam | 360° SOLUTIONS, stamped फ़ेल | Comment | Script |
 | 3 | छूट की बीमारी | Add value, don't cut the price | Reverse auction | "किसी ने साठ बोला?" | Share | Script |
 | 4 | भूत ग्राहक | Three follow-ups, then stop | Horror film | A customer turns into a ghost | Save | Made, waiting for feedback |
+| 13 | लटका हुआ कुर्ता | Three prices, not one | Autobiography of an unsold kurta | "दो साल से... लटका हुआ।" | Save | Script and picture board |
 
 `reels/00-voice-options` is not a reel. It is the clip for choosing the hero's voice.
 
 ## Ideas
-All 30 are in [`ideas.md`](ideas.md). The numbers there are the reel numbers.
+All 30 are in [`ideas.md`](ideas.md). The numbers there are the reel numbers. The second table says who tells each story.
 
 ## Commands
 ```bash

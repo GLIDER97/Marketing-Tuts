@@ -16,7 +16,7 @@
 | 10 | Lead है या टाइमपास? | A customer under a police lamp: "सच बता, लेना है या देखना है?" | Police interrogation | The ready buyer is stuck in line behind a time-passer | Three questions sort buyers from browsers | Ask: कब चाहिए? बजट कितना? फ़ैसला कौन करेगा? |
 | 11 | जासूस अंकल | शर्मा अंकल reads bad reviews with a magnifying glass at midnight | Detective story | He wanted to buy. Nobody picked up the phone | Other shops' bad reviews show what buyers miss | Read 10 bad reviews nearby and fix the most common complaint |
 | 12 | Boost बटन का नशा | चिंटू pulls the Boost button like a slot machine | Casino | The ad reaches him. He lives 900 km away | Test small: one offer, one audience | Run one small test and write down cost per enquiry |
-| 13 | तीन थाली का जादू | One thali on the menu, the customer vanishes. Three thalis, he returns | Magic show | One price feels like an order. Three feel like a choice | Three options are easier to choose from than one | Make small, medium and large packs with prices |
+| 13 | लटका हुआ कुर्ता ⭐ | A dusty kurta: "मैं कुर्ता हूँ। दो साल से... लटका हुआ।" | Autobiography, TV melodrama | Alone, the question is "लूँ या नहीं?" In a row of three, it is "कौन सा लूँ?" | Three options are easier to choose from than one | Write three real prices for your best seller |
 | 14 | रिव्यू दे दो ना! | चिंटू chases a customer on a scooter, holding up a QR code | Chase film | He loved the food. The review page is ten taps away | Ask at the happy moment. Never pay for reviews, Google bans it | Send your review link to 3 happy customers |
 | 15 | बोर्ड पढ़कर बताओ | Board: "श्री एंटरप्राइज़ेज़". Three contestants, three wrong guesses | Quiz show | He passes on a bike and has 3 seconds to read the board | A board or bio must say what, for whom and how to buy | Rewrite your Instagram bio in 3 lines |
 | 16 | एडवांस की हिम्मत | "मैं... एडवांस... नहीं माँग सकता!" Thunder, three zooms | TV serial | He isn't angry about the advance. He wants a date and a receipt | Ask for an advance without shame | Use: "₹500 एडवांस से तारीख़ पक्की हो जाएगी" |
@@ -34,3 +34,39 @@
 | 28 | मेले में बिछड़ी दुकानें | Two identical shops hug: "भाई!" The customer walks into the wrong one | Film trailer | The two shops melt into one | Own one thing people recognise you by | Choose one colour, line or habit and repeat it |
 | 29 | गारंटी की पेटी | "कृपया अपनी गारंटी की पेटी बाँध लें" | Flight announcement | "₹2,500 for food I have never tasted?" The floor shakes | Take away the buyer's risk | Write one clear promise: "पहला टिफ़िन पसंद न आए, तो पैसे वापस" |
 | 30 | नए साल का संकल्प | "इस साल एक करोड़!" Out first ball on 2 January | Cricket commentary | He doesn't care about one crore. He cares about Tuesday's tiffin | A small weekly habit beats a giant target | Talk to 5 customers every week. Start today |
+
+## Who tells the story
+Every reel is one full story, told by someone (or something) nobody has heard from before. The storyteller wants something, gets into trouble, and the lesson is what saves them.
+
+| No. | Storyteller | The story in one line |
+|---|---|---|
+| 1 | The comb चिंटू sells to everyone | "मुझे कोई ऐसा ग्राहक दे दो, जिसे मेरी ज़रूरत हो!" |
+| 2 | The banner | It has hung outside for a year and still doesn't know what is written on it |
+| 3 | The price tag | It gets thinner with every discount and begs for its health back |
+| 4 | The ghost customer | Made. The ghost turns out to be the seller |
+| 5 | The empty cash box | Waits three months for its first note while चिंटू picks a shade of blue |
+| 6 | The shop's doorbell | Has practised its "टिंग टॉन्ग" for weeks. Nobody has ever pressed it |
+| 7 | The shop, as a shy groom | Rejected at every rishta, because its biodata sounds like all the others |
+| 8 | The reel with 12 views | Dreams of fame. 11 of its fans are the same मम्मी |
+| 9 | A गोलगप्पा | A secret agent sent to find one hungry person |
+| 10 | The shop's visitor chair | Has heard "बस देख रहे हैं" ten thousand times and can now spot a buyer |
+| 11 | A one-star review | Everyone hates it. It only wanted to help |
+| 12 | A ₹500 note | Goes into the Boost button, wakes up 900 km from the shop |
+| 13 | A kurta ⭐ | Unsold for two years, until it gets two friends |
+| 14 | A QR code | Stands by the till all day. Nobody looks it in the eye |
+| 15 | The shop's board | Everyone reads it, nobody understands it |
+| 16 | The word "एडवांस" | Stuck in चिंटू's throat since 2019 |
+| 17 | The calculator | Its minus button has had enough |
+| 18 | "Contact नंबर 43" | An old customer's number, waiting for one message in a year |
+| 19 | The sentence "अचार अच्छा है" | Travels through five people and arrives unrecognisable |
+| 20 | A beautiful cake | Sees its own photo and faints |
+| 21 | The price | Kidnapped and hidden. It wants to be free: "मुझे सबको बताओ!" |
+| 22 | The good-morning rose | Works every day, no holiday, and nobody has ever opened it |
+| 23 | A tiffin box | Its twin next door is ₹20 cheaper. It must prove it is different |
+| 24 | A lost parcel | Tells the court where it really was |
+| 25 | The "आख़िरी दिन" banner | Has been promised retirement for five years |
+| 26 | The piggy bank | Hears the influencer's fee and hides |
+| 27 | The viewer's thumb | "मेरे पास एक सेकंड है। बोलो।" |
+| 28 | A carry bag with no name | Lost in the fair, cannot tell anyone which shop it came from |
+| 29 | A new customer's wallet | Trembles in front of a shop it has never tried |
+| 30 | A diary | Written in only once a year, on 1 January |
