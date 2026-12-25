@@ -1,0 +1,8 @@
+{
+ "ask": { "url": "https://github.com/ComposioHQ/awesome-claude-skills/blob/master/lead-research-assistant/SKILL.md", "width": 330, "from": "Example 2: Local Business", "to": "Are hiring distributed teams", "mark": ["Find me 10 companies in the Bay Area"] },
+ "first": { "url": "https://github.com/ComposioHQ/awesome-claude-skills/blob/master/lead-research-assistant/SKILL.md", "width": 330, "from": "Prioritizes Leads", "to": "decision-makers and company context", "mark": ["Suggests how to approach each lead with personalized messaging"] },
+ "hotel": { "url": "https://traveltradejournal.com/accor-announces-tribes-india-debut-with-70-key-hotel-in-jaipur/", "width": 420, "skip": 1, "from": "Accor announces TRIBE’s India debut with signing", "to": "December 23, 2026", "hide": ["Accor", "TRIBE’s", "TTJ"], "mark": ["70-key hotel in Jaipur"] },
+ "hotel2": { "url": "https://traveltradejournal.com/accor-announces-tribes-india-debut-with-70-key-hotel-in-jaipur/", "width": 300, "from": "Scheduled to open in 2027", "to": "Scheduled to open in 2027", "mark": ["Scheduled to open in 2027"] },
+ "hall": { "url": "https://allevents.in/jaipur/jhalak-exhibition-jaipur/200031125109740", "width": 400, "from": "JHALAK EXHIBITION: JAIPUR", "to": "9:00PM", "hide": ["JHALAK", "Jhalak"], "mark": ["8 Jan • 11:00AM to 9 Jan • 9:00PM"] },
+ "shop": { "url": "https://www.diamondworld.net/news/zen-diamond-opens-jaipur-store-targets-100-outlets-across-india-in-five-years", "width": 420, "from": "Zen Diamond Opens Jaipur Store, Targets", "to": "Pacific Mall, Jaipur", "hide": ["Zen Diamond"], "mark": ["Opens Jaipur Store", "jewellery brand has opened"] }
+}

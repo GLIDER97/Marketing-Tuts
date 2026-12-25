@@ -52,17 +52,17 @@
     {
       "id": "b6",
       "say": "उसने Claude AI में एक free *skill* डाली, और पूछा, Jaipur में किसे photographer चाहिए?",
-      "scene": "She opens the laptop on the empty stool, its light on both faces. Real screen: the skill goes in, the question is typed. A small text explains: skill = काम सिखाने वाली file. The skill's name is covered."
+      "scene": "She opens the laptop on the empty stool, its light on both faces. Then a screenshot of the skill's own page, the example for a local business, marked in yellow. Small texts: skill = AI को काम सिखाने वाली file, and बस लिखिए: अपना काम + अपना शहर. The skill's name is covered."
     },
     {
       "id": "b7",
       "say": "जवाब में एक hotel था, जो *खुलने* वाला है, एक fashion exhibition, और एक jewellery company।",
-      "scene": "Three fast proof shots of the real answer, zoomed, business names covered. After each one a window lights up in the dark city outside: hotel, exhibition, jewellery shop."
+      "scene": "The dark pink city. A building lights up for each answer, with a screenshot of the real web page above it, business names covered, the proof marked in yellow: hotel, exhibition, jewellery company."
     },
     {
       "id": "b8",
       "say": "और ये भी, कि उनसे *पहली* बात क्या कहनी है।",
-      "scene": "Real screen: the opening line for the hotel, marked in yellow. Small text on screen: नाम और तारीख़ खुद check करें, AI ग़लती भी करता है।"
+      "scene": "Screenshot of the skill's page: it suggests how to approach each one with a personal message, marked in yellow. Small text on screen: नाम और तारीख़ खुद check करें, AI ग़लती भी करता है।"
     },
     {
       "id": "b9",
@@ -85,16 +85,16 @@
       "where": "https://support.claude.com/en/articles/12512180-use-skills-in-claude, search result read 2026-12-25"
     },
     {
-      "claim": "A hotel in Jaipur that is about to open: 83 rooms, planned for January to March 2027 (plan from September 2025, no newer update found)",
-      "where": "https://www.hospitalitynet.org/announcement/41013316.html, search result read 2026-12-25"
+      "claim": "A hotel in Jaipur that is going to open: 70 rooms, announced on 23 December 2026, planned to open in 2027 (no month given)",
+      "where": "https://traveltradejournal.com/accor-announces-tribes-india-debut-with-70-key-hotel-in-jaipur/, page opened 2026-12-25"
     },
     {
       "claim": "A fashion exhibition in Jaipur on 8 and 9 January 2027",
-      "where": "https://allevents.in/jaipur/jhalak-exhibition-jaipur/200031125109740 and https://www.eventsgram.in/event/luxury-fashion--lifestyle-exhibition-70/, search results read 2026-12-25"
+      "where": "https://allevents.in/jaipur/jhalak-exhibition-jaipur/200031125109740, page opened 2026-12-25"
     },
     {
-      "claim": "A jewellery company in Jaipur looking for a photographer (the listing shows no date)",
-      "where": "https://in.indeed.com/q-photographer-l-jaipur,-rajasthan-jobs.html, search result read 2026-12-25"
+      "claim": "A jewellery company that opened a new store in Jaipur on 28 October 2026",
+      "where": "https://www.diamondworld.net/news/zen-diamond-opens-jaipur-store-targets-100-outlets-across-india-in-five-years, page opened 2026-12-25"
     },
     {
       "claim": "The photographer and the student are made up. Never call it a true story.",
