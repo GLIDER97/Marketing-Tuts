@@ -13,6 +13,7 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 - **AI is the main angle:** "specially our content should be more around how AI can help in lead generation and sales".
 - For young and budding entrepreneurs. The old topic (why people buy), its mix and its 10 topics are cancelled.
 - **Who it is for, approved by the owner ("Service first"):** service businesses first (freelancers, small agencies, consultants, coaches, agents), about 7 of 10 reels; 2 for product sellers; 1 on a GitHub repo or Claude skill that needs no coding.
+- First 10 topics are proposed in `topics.md`, not approved yet.
 - Claude's proposed rules for this topic, not yet approved: one reel gives one result, not a list of tools; try every tool before showing it and show the real result; say when it is free, when it costs money and what can go wrong.
 - Careful with scrapers: many sites forbid them and can block accounts, and India has privacy rules. Check the tool's rules and the law before each such reel. Never teach bulk spam or collecting private people's data.
 
@@ -34,7 +35,7 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 ## Installed skills
 - `find-skills` (`.claude/skills/`, from `vercel-labs/skills`, the owner asked for it): searches https://skills.sh for other skills. The owner allowed the site in this environment. In this container it only works like this: `NODE_USE_ENV_PROXY=1 DO_NOT_TRACK=1 npx --yes skills find <words>`. Show the owner what was found, and install a skill only after they say yes.
 
-Step 1 search, 25 December 2026. Nothing installed yet. The owner did not answer about it and changed the topic, so ask again once the audience is decided:
+Step 1 search, 25 December 2026. Nothing installed yet. The owner did not answer about it and changed the topic. The audience is decided now, so ask again:
 - **Recommended: `outlier-pulse` from `mohcen56/ytb-research-skills`** (free, MIT, about 840 installs) with its tool `tools/yt.py`, which `skills add` does not copy. It finds YouTube Shorts that beat their own channel's normal views. It needs a free YouTube Data API key: ask for it with the secure form, never in the chat (the skill's own `.env` file is not needed). The host `www.googleapis.com` works from here. Watching the videos (`youtube.com`) is blocked here.
 - The skills we read that search Instagram itself all need a paid service (Apify, ScrapeCreators, Treg), so do not suggest them.
 
