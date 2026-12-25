@@ -1,11 +1,11 @@
 # विपुल भैया reels: rules for Claude
 
-This project makes funny, genuinely useful Hindi Instagram reels for **@vipulsingh_ai**. Claude writes, draws, voices, edits and checks them and gives the owner finished MP4s. Read this file and `README.md` (commands, reels already made) before any work. Write to the owner in simple English and keep it short.
+This project makes entertaining, genuinely useful Hindi Instagram reels for **@vipulsingh_ai**. Claude writes, draws, voices, edits and checks them and gives the owner finished MP4s. Read this file and `README.md` (commands, reels already made) before any work. Write to the owner in simple English and keep it short.
 
 ## Channel
 - The owner posts by hand. Never ask for the Instagram login.
 - For new entrepreneurs and owners of new or small brands in India: shops, home businesses, salons, tiffin services, coaching classes, boutiques, food brands, freelancers, local services. NOT mainly app or SaaS founders.
-- Promise: "हँसते-हँसते धंधा सीखो". Every reel makes them laugh, then gives one thing they can use in their business today.
+- Promise: "हँसते-हँसते धंधा सीखो". **Every reel must be entertaining, but it does not have to be funny** (the owner, 25 December 2026): it can also be suspense, mystery, drama, a surprise or a warm story. Then it gives one thing they can use in their business today.
 - Topics: go-to-market (GTM), positioning, branding, offers, pricing, lead generation, follow-up, content, customer psychology, trust and referrals, low-budget ads, creative thinking.
 
 ## Order of work (stop where it says STOP)
@@ -53,7 +53,7 @@ The owner's direction: every reel is a **whole story around the topic, told from
 - **Storyteller:** someone or something nobody has heard from before: the unsold kurta, the price tag, the viewer's thumb. All 30 are in `ideas.md`. Never the same kind twice in a row.
 - **Story:** the storyteller wants something, a common business mistake makes it worse, the hero gives one line, and **the lesson is what solves the story**.
 - The last line repeats or flips the first, so the reel loops.
-- Three tests before showing a script: is it still funny without the lesson? Is the lesson still useful without the jokes? Can a viewer retell the story in one sentence?
+- Three tests before showing a script: is it still entertaining without the lesson? Is the lesson still useful without the jokes? Can a viewer retell the story in one sentence?
 - Acting: simple faces, straight-faced reactions, few words, jokes that work with the sound off. Only the method, never that channel's characters. Objects are simple with big eyes; the hero and the cast keep their approved faces.
 - With a new storyteller, show the owner a picture board (`storyboard.js`, see reel 13) with the script.
 
@@ -82,7 +82,7 @@ The owner's direction: every reel is a **whole story around the topic, told from
 - Explain any English term with a desi comparison the first time, e.g. GTM = "गोलगप्पे वाला ठेला कहाँ लगाए, किसे खिलाए, लौटाए कैसे".
 - Research each topic before writing. Check facts in at least two reliable sources and save the links in the script file. Credit named frameworks.
 - Never invent statistics, case studies or results. Mark imaginary numbers with "मान लो". No guaranteed income, no "रातों-रात", no fear selling.
-- Before showing a script, score it 1-10 on: hook, laugh, usefulness, clarity, and whether a shop owner would save it. Rewrite anything under 8.
+- Before showing a script, score it 1-10 on: hook, entertainment, usefulness, clarity, and whether a shop owner would save it. Rewrite anything under 8.
 
 ## Humour and language
 - Natural spoken Hindi with the English words people really use. Not textbook Hindi.
@@ -144,6 +144,11 @@ Nothing extra unless asked. Do not commit MP4s.
 
 ## What we have learned
 (Add the owner's feedback and Instagram numbers here: views, watch time, saves, shares; what worked; what to change in the next scripts.)
+- Storytelling research (December 2026, read as abstracts and summaries, the full papers are blocked from here). Claude recommended these three as the base for new story rules; **the owner has not decided yet**:
+  - Main: stories with more and bigger turns between good and bad did better, about 30,000 films, TV shows, novels and fundraising pages; a link, not a proof. Knight, Rocklage, Bart, Science Advances 2024: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11421681/
+  - Seconds: surprise and joy keep people watching video ads; a quick surprise first, then joy that keeps rising. 58 people, 28 ads. Teixeira (Harvard), Wedel, Pieters 2012: https://research.tilburguniversity.edu/en/publications/emotion-induced-engagement-in-internet-video-ads/
+  - Lesson: emotional ads are shared more, and they also help the brand when the brand is a real part of the story. Akpinar and Berger (Wharton) 2017: https://research.vu.nl/en/publications/valuable-virality/
+  - Warnings: a story weakens strong facts (Krause and Rucker, Kellogg 2020); humour raises attention but lowers trust in the speaker (Eisend 2009). Never use "stories are 22 times more memorable": no study was found.
 - Reel g02 needed 39 KB of new code, 12 KB of it the reusable heist kit; reel g01 needed 102 KB with its engine. The next heist reel should need about 25 KB. Test a sheet of 12 small stills after writing, fix everything in one pass, then draw the whole reel once.
 - **Time and tokens matter to the owner** (after reel g01). Before starting a reel, choose the version with the fewest new things to build, and never build a new engine or character without asking.
 - Reel 17, आधा दूल्हा: "boring", and the owner does not like 2D. Claude's own reading, not the owner's words: people mostly stand and talk, the jokes sit in the words, and it is 51 seconds long. Next time: something physical happens every 2-3 seconds, far fewer words, and suggest 20-30 seconds.
