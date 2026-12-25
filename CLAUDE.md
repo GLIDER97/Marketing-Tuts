@@ -8,32 +8,12 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 - Claude recommended this order: 1 topic research (find reels that already won), 2 script, 3 visuals, 4 make and check, 5 learn from the numbers. The owner said yes to searching for a step 1 skill. **STOP: make no script, sample, style or video yet.** Present one recommendation for each step, then wait for their yes.
 - Do not bring back old work or old ideas on your own. It is in Git, commit `76efc3b`, if the owner asks for something from it.
 
-## Topic (the owner asked to remember this)
-**ग्राहक का दिमाग़: why people buy, and why they don't.** It also covers marketing, lead generation and go-to-market.
-- For solo and budding entrepreneurs and small brands in India: shops, home businesses, salons, tiffin services, coaching classes, food brands, freelancers. Not mainly app or SaaS founders.
-- Goals: many followers, and trust.
-- Mix approved by the owner, per 10 reels: 4 why people buy, 3 marketing, 2 lead generation, 1 go-to-market. Every reel opens with why people buy and ends with one thing to do.
-
-First 10 topics (proposed by Claude, not yet confirmed one by one; 1 to 3 were already made once as reels, now removed):
-
-| No. | Topic | Group | What the viewer can do |
-|---|---|---|---|
-| 1 | ₹499 or ₹500 | Why people buy | Take ₹1 off only where the first digit changes |
-| 2 | "DM for price" loses customers | Leads | Write "शुरू ₹___ से" |
-| 3 | A photo from the internet makes the real product look bad | Marketing | One honest photo near a window |
-| 4 | Following the customer around the shop | Why people buy | Be near, don't follow |
-| 5 | A जलेबी stall outside a gym | Go-to-market | Choose whom and where before what |
-| 6 | Two chai stalls, one crowd | Why people buy | Show what sells most |
-| 7 | A board with 40 things on it | Marketing | One thing in big letters |
-| 8 | 300 asked the price, 0 bought | Leads | Three questions that find the serious buyer |
-| 9 | "सोच के बताता हूँ" | Why people buy | Ask what they are thinking about: price, time or trust |
-| 10 | "नमस्ते दोस्तों" | Marketing | Start with the customer's problem |
-
-Facts found so far (read again before using):
-- 1: https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/
-- 2, mixed results: https://www.news.iastate.edu/news/researchers-find-when-retailers-wait-reveal-prices-shoppers-fill-blanks
-- 4, mixed results: https://phys.org/news/2021-08-proximity-salespeople-consumers-behavior.html and https://www.emerald.com/insight/content/doi/10.1108/EJM-04-2022-0250
-- 6: https://www.nber.org/papers/w13516
+## Topic (changed by the owner on 25 December 2026)
+**Lead generation and sales: practical things people can really do.** In the owner's words: "my topic is not why people buy my topic is lead generation related practical things that users can actually do for lead generation, for example telling about famous tools, github repo, claude skills, scrappers, softwares", and "practical things that someone can actually perform and can get real benefit quick".
+- For young and budding entrepreneurs. The old topic (why people buy), its mix and its 10 topics are cancelled.
+- **Still being discussed: who exactly it is for** (software and app developers, product businesses or service businesses). Claude's opinion, not yet approved: service businesses first (freelancers, small agencies, consultants, coaches, agents), about 7 of 10 reels; 2 for product sellers; 1 on a GitHub repo or Claude skill that needs no coding.
+- Claude's proposed rules for this topic, not yet approved: one reel gives one result, not a list of tools; try every tool before showing it and show the real result; say when it is free, when it costs money and what can go wrong.
+- Careful with scrapers: many sites forbid them and can block accounts, and India has privacy rules. Check the tool's rules and the law before each such reel. Never teach bulk spam or collecting private people's data.
 
 ## The owner's rules
 - **Every reel must be entertaining. It does not have to be funny.** World-class content that really helps, with a unique POV and a whole story.
@@ -53,7 +33,7 @@ Facts found so far (read again before using):
 ## Installed skills
 - `find-skills` (`.claude/skills/`, from `vercel-labs/skills`, the owner asked for it): searches https://skills.sh for other skills. The owner allowed the site in this environment. In this container it only works like this: `NODE_USE_ENV_PROXY=1 DO_NOT_TRACK=1 npx --yes skills find <words>`. Show the owner what was found, and install a skill only after they say yes.
 
-Step 1 search, 25 December 2026. Nothing installed yet, waiting for the owner's yes:
+Step 1 search, 25 December 2026. Nothing installed yet. The owner did not answer about it and changed the topic, so ask again once the audience is decided:
 - **Recommended: `outlier-pulse` from `mohcen56/ytb-research-skills`** (free, MIT, about 840 installs) with its tool `tools/yt.py`, which `skills add` does not copy. It finds YouTube Shorts that beat their own channel's normal views. It needs a free YouTube Data API key: ask for it with the secure form, never in the chat (the skill's own `.env` file is not needed). The host `www.googleapis.com` works from here. Watching the videos (`youtube.com`) is blocked here.
 - The skills we read that search Instagram itself all need a paid service (Apify, ScrapeCreators, Treg), so do not suggest them.
 
