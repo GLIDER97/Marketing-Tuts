@@ -5,7 +5,7 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 ## Status: fresh start (25 December 2026)
 - The owner was not happy with the videos (their words are at the end of this file) and said: "clean up everything we will start from fresh". All old scripts, videos, styles, story rules and tools were removed.
 - **The huge step, in the owner's words:** "i want you to help me find trending topics for insta reel, then do viral type of script writing, then creating amazing visuals, i mean everything from topic research to reel creating". The owner wants to decide the steps one by one, and then which skill to search for at each step.
-- Claude recommended this order: 1 topic research (find reels that already won), 2 script, 3 visuals, 4 make and check, 5 learn from the numbers. Step 1 is done: the topics were checked against real view counts, and the new list is in `topics.md`. Waiting for the owner's 3 favourites and their yes to the list. **STOP: make no script, sample, style or video yet.** Present one recommendation for each step, then wait for their yes.
+- Claude recommended this order: 1 topic research (find reels that already won), 2 script, 3 visuals, 4 make and check, 5 learn from the numbers. Step 1 is done: the topics were checked against real view counts, and the new list is in `topics.md`. **The owner approved the list.** Now waiting for the Shorts they like most and why: that decides the script and the visual style. **STOP: make no script, sample, style or video yet.** Present one recommendation for each step, then wait for their yes.
 - Do not bring back old work or old ideas on your own. It is in Git, commit `76efc3b`, if the owner asks for something from it.
 
 ## Topic (changed by the owner on 25 December 2026)
@@ -13,7 +13,7 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 - **AI is the main angle:** "specially our content should be more around how AI can help in lead generation and sales".
 - For young and budding entrepreneurs. The old topic (why people buy), its mix and its 10 topics are cancelled.
 - **Who it is for, approved by the owner ("Service first"):** service businesses first (freelancers, small agencies, consultants, coaches, agents), about 7 of 10 reels; 2 for product sellers; 1 on a GitHub repo or Claude skill that needs no coding.
-- First 10 topics are in `topics.md`, checked against real Shorts, not approved yet. Say "customer" or "client" in titles, not "lead".
+- First 10 topics are in `topics.md`, checked against real Shorts and approved by the owner. Say "customer" or "client" in titles, not "lead".
 - Claude's proposed rules for this topic, not yet approved: one reel gives one result, not a list of tools; try every tool before showing it and show the real result; say when it is free, when it costs money and what can go wrong.
 - Careful with scrapers: many sites forbid them and can block accounts, and India has privacy rules. Check the tool's rules and the law before each such reel. Never teach bulk spam or collecting private people's data.
 

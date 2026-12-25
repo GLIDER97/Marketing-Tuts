@@ -1,6 +1,6 @@
 # First 10 topics, checked against real Shorts (25 December 2026)
 
-Proposed, not approved yet. Checked with 40 searches and about 1,700 Shorts from the last 180 days (India, Hindi search). "x" is the views against that channel's own normal Short (middle value). YouTube Shorts are a clue for Instagram, not proof. Claude read titles, texts and numbers, but could not watch the videos.
+**Approved by the owner ("Approve the list").** Checked with 40 searches and about 1,700 Shorts from the last 180 days (India, Hindi search). "x" is the views against that channel's own normal Short (middle value). YouTube Shorts are a clue for Instagram, not proof. Claude read titles, texts and numbers, but could not watch the videos.
 
 | No. | Topic | For | Proof found | Strength |
 |---|---|---|---|---|
