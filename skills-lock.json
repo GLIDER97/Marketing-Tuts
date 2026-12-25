@@ -23,6 +23,14 @@
       "skillPath": "skills/viral-script/SKILL.md",
       "source": "hadi-a-azeez/viral-agent",
       "sourceType": "github"
+    },
+    "webreel": {
+      "commit": "1504682685514107e48a1696490666eb9ed7da14",
+      "computedHash": "134528f4235bf20a8ad1ecb13f13030589427f596884c0f55f635eaf5f2cf6dd",
+      "installMode": "copy",
+      "skillPath": "skills/webreel/SKILL.md",
+      "source": "vercel-labs/webreel",
+      "sourceType": "github"
     }
   },
   "version": 2

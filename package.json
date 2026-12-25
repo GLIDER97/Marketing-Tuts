@@ -1,0 +1,11 @@
+{
+  "name": "marketing-tuts",
+  "private": true,
+  "description": "webreel records real web pages for the reels. Run it with tools/record.sh",
+  "dependencies": {
+    "webreel": "0.1.4"
+  },
+  "overrides": {
+    "sharp": "0.35.6"
+  }
+}
