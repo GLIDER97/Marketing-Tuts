@@ -86,6 +86,7 @@ In their words: "i want my reel to be a ZelvaStudio/shorts style(the animation, 
 - BillBanao is a separate brand: never use its logo, screens, voices, parts or stories, and never change its repository.
 - Reels: under 60 seconds, 1080x1920, about -14 LUFS, no black gaps, no shaking, no cut-off heads, every word clear. Check before sending. Do not commit MP4s.
 - The GitHub repository is public for now, so no private details in it.
+- **All work goes to the `main` branch** (the owner, 25 December 2026: "put everything to main branch", "Make main default"). After every commit, push the working branch and also `git push origin HEAD:main`. Never force it: if `main` has something newer, fetch and merge first. Changing the default branch is not possible from a session (GitHub answers 403), the owner does it in the GitHub settings.
 
 ## Installed skills
 - `find-skills` (`.claude/skills/`, from `vercel-labs/skills`, the owner asked for it): searches https://skills.sh for other skills. The owner allowed the site in this environment. In this container it only works like this: `NODE_USE_ENV_PROXY=1 DO_NOT_TRACK=1 npx --yes skills find <words>`. Show the owner what was found, and install a skill only after they say yes.
