@@ -49,6 +49,9 @@ Facts found so far (read again before using):
 - Reels: under 60 seconds, 1080x1920, about -14 LUFS, no black gaps, no shaking, no cut-off heads, every word clear. Check before sending. Do not commit MP4s.
 - The GitHub repository is public for now, so no private details in it.
 
+## Installed skills
+- `find-skills` (`.claude/skills/`, from `vercel-labs/skills`, the owner asked for it): searches https://skills.sh for other skills. It needs the host `skills.sh` in the environment's allowed hosts. Run it with `DO_NOT_TRACK=1`. Show the owner what was found, and install a skill only after they say yes.
+
 ## What the owner said about the old work
 - आधा दूल्हा (2D cartoon, 51 seconds): "it is a boring video", and "i dont like this 2d style video".
 - लटका हुआ कुर्ता (script only): "i dont like the script".
