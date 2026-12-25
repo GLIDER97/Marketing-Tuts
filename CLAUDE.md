@@ -5,7 +5,7 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 ## Status: fresh start (25 December 2026)
 - The owner was not happy with the videos (their words are at the end of this file) and said: "clean up everything we will start from fresh". All old scripts, videos, styles, story rules and tools were removed.
 - **The huge step, in the owner's words:** "i want you to help me find trending topics for insta reel, then do viral type of script writing, then creating amazing visuals, i mean everything from topic research to reel creating". The owner wants to decide the steps one by one, and then which skill to search for at each step.
-- Claude recommended this order: 1 topic research (find reels that already won), 2 script, 3 visuals, 4 make and check, 5 learn from the numbers. Step 1 is done: the topics were checked against real view counts, and the new list is in `topics.md`. **The owner approved the list.** Now waiting for the Shorts they like most and why: that decides the script and the visual style. **STOP: make no script, sample, style or video yet.** Present one recommendation for each step, then wait for their yes.
+- Claude recommended this order: 1 topic research (find reels that already won), 2 script, 3 visuals, 4 make and check, 5 learn from the numbers. Step 1 is done: the topics were checked against real view counts, and the new list is in `topics.md`. **The owner approved the list.** Step 2, script: the skill `viral-script` is installed. Now waiting for the Shorts they like most and why, and for lines in their own way of talking (`voice.md`). **STOP: make no script, sample, style or video yet.** Present one recommendation for each step, then wait for their yes.
 - Do not bring back old work or old ideas on your own. It is in Git, commit `76efc3b`, if the owner asks for something from it.
 
 ## Topic (changed by the owner on 25 December 2026)
@@ -40,6 +40,10 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
   - Free limit per day: 100 searches, and 10,000 units for everything else. `tools/yt.py` stops by itself at 80 searches a day, because the owner wants to stay inside the free limit. Never ask them for more quota or a card.
   - `tools/topics.py collect|list|normal` saves many searches, lists titles and compares with the channel's normal. YouTube mixes in many unrelated videos, so always read the titles before trusting a number.
   - Watching the videos (`youtube.com`) is blocked here, so the owner watches them. YouTube Shorts are a clue for Instagram, not proof.
+- `viral-script` (from `hadi-a-azeez/viral-agent`, MIT, installed after the owner said yes): writes the script, with 3 openings and a picture for every line. **Use this one for every reel script.** Only this skill of its pack is installed, not the other four (their free voice is not for us: the voice is ElevenLabs through OpenRouter).
+  - Changed here: it reads `voice.md` in this project, uses lakh and crore, and `lint_script.py` also checks Hindi and Hinglish. So never run `skills update` on it, that would remove the changes.
+  - `voice.md` does not exist yet. It needs 3 or 4 lines typed by the owner the way they talk to a friend. The repository is public, so no private details in it.
+  - Its length in seconds is only a guess for Hindi: measure the real voice.
 - The skills we read that search Instagram itself all need a paid service (Apify, ScrapeCreators, Treg), so do not suggest them.
 
 ## What the owner said about the old work

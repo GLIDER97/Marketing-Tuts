@@ -15,6 +15,14 @@
       "skillPath": ".agents/skills/outlier-pulse/SKILL.md",
       "source": "mohcen56/ytb-research-skills",
       "sourceType": "github"
+    },
+    "viral-script": {
+      "commit": "2e550e60607dfb9f01e29ec3a389c18948ef4cd0",
+      "computedHash": "97fbecce4571f380ad3a4652ef4cc02569de024096068c2d92a3a9182c59a245",
+      "installMode": "copy",
+      "skillPath": "skills/viral-script/SKILL.md",
+      "source": "hadi-a-azeez/viral-agent",
+      "sourceType": "github"
     }
   },
   "version": 2
