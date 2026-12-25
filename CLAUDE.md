@@ -27,6 +27,7 @@ Tell the owner the expected voice cost before every batch of recording.
 - The owner then sent `doorlessai/explainer-video` again and said: **present the recommendation, do not just start creating.** Claude recommended a comedy crime series, "ग्राहक ग़ायब": the 3D crime-scene look of number 46 (not 84, which is 2D), a very serious voice about a tiny shop problem, talking objects as witnesses, the hero as the detective, 25-30 seconds. **The owner said: "i really like your recommended video style".** Now discussing topics and length (list in `ideas.md`, "ग्राहक ग़ायब cases"; Claude suggests 30 seconds). Still only talking: write no script and make no video until the owner says so.
 - **Niche, the owner likes it:** "why people buy, and why they don't" (ग्राहक का दिमाग़), told as comedy, and it must also cover go-to-market, marketing and lead generation, for solo and budding entrepreneurs. Goals: many followers and trust. The owner's firm rule: **every reel must be entertaining.** **Approved by the owner ("Use this mix"):** every reel opens with why people buy and ends with one thing to do; out of 10 reels, 4 why people buy, 3 marketing, 2 lead generation, 1 go-to-market. The first 10 topics are proposed in `ideas.md` ("First 10 reels"). The owner read the script of reel 1, ₹1 ग़ायब (`reels/g01-ek-rupaya/`), and said "go ahead and create the reel". It is made in 3D (`engine3d/web/`) and was sent on 24 December 2026. **STOP** for their feedback and save it below.
 - The owner then said it **took too much time**, and asked for another style from `doorlessai/explainer-video` that is quick and uses fewer Claude tokens. Claude recommended number 26, `split-timeline-heist`: tiny 3D figures without faces seen from above, big red labels and arrows, one serious narrator, the hero in 3D for his one line only. **The owner chose it: "Use heist style".** The script of reel 2, दाम किडनैप, is in `reels/g02-dm-karo/script.md`. The owner approved it ("Make reel 2"). It is made and was sent on 24 December 2026. **STOP** for their feedback and save it below. Show the script of the next reel before recording it.
+- The owner then asked for new story rules (below) and the script of reel 3: `reels/g03-photo-wala-cake/script.md`, a mystery. **STOP** until they approve it; record and build nothing before that.
 - **The hero's face is final** ("keep this face"). Do not ask for photos again.
 - The hero's voice is B, `charlie`. Claude picked it because the owner did not name one. If the owner prefers A (`adam`) or C (`harry`), change `shared/voices.json` and record only his lines again. C is now चिंटू, so then give चिंटू another voice.
 - The owner said to push this project while the GitHub repository is public; they will make it private later. So never commit photos, keys or private details.
@@ -48,24 +49,25 @@ Tell the owner the expected voice cost before every batch of recording.
 - **ग्राहक**: a new face and mood every time (`gUncle`, `gCollege`, `gMadam` are starting points).
 - **दूल्हा** `gDulha` (reel 17): pompous, dignified, pink safa, big moustache. Voice `brian`.
 
-## Story first (in every reel)
-The owner's direction: every reel is a **whole story around the topic, told from a unique POV**, that is entertaining and teaches something really useful. Not a lesson with jokes on top.
-- **Storyteller:** someone or something nobody has heard from before: the unsold kurta, the price tag, the viewer's thumb. All 30 are in `ideas.md`. Never the same kind twice in a row.
-- **Story:** the storyteller wants something, a common business mistake makes it worse, the hero gives one line, and **the lesson is what solves the story**.
-- The last line repeats or flips the first, so the reel loops.
-- Three tests before showing a script: is it still entertaining without the lesson? Is the lesson still useful without the jokes? Can a viewer retell the story in one sentence?
-- Acting: simple faces, straight-faced reactions, few words, jokes that work with the sound off. Only the method, never that channel's characters. Objects are simple with big eyes; the hero and the cast keep their approved faces.
-- With a new storyteller, show the owner a picture board (`storyboard.js`, see reel 13) with the script.
+## Story rules (in every reel; rewritten with the owner on 25 December 2026)
+Every reel is **one whole story** with a unique POV. Always entertaining, funny only when it fits. The lesson is inside the story, not after it.
+1. **Surprise first.** In the first 2 seconds something is clearly wrong, and it is understood with the sound off. Nothing the viewer must decode.
+2. **Someone wants something, and we care.** The storyteller is someone or something nobody has heard from before (a price tag, a cake, the viewer as witness). Never the same kind twice in a row.
+3. **One main feeling per reel:** suspense, mystery, drama, warmth, surprise or comedy. Write it at the top of the script. Never the same feeling twice in a row.
+4. **At least three turns** (good to bad, or bad to good), each bigger than the last, never more than about 7 seconds apart. List them in the script.
+5. **The biggest turn is ग्राहक का चश्मा** (below).
+6. **The lesson solves the story.** If the story works the same without it, rewrite. Say the lesson plainly, without a joke on top, and give it a short name people can repeat.
+7. **One last flip** that repeats or turns the first line, so the reel loops.
+8. **Let the viewer guess once**, if the story allows it, and let the obvious answer be wrong. Leave a fair clue.
+9. **Viewer check before showing a script:** write second by second what a viewer probably sees, thinks and feels, and where they would leave. Do it for someone in that trade, another shop owner, and someone without a business. Fix the weakest point first. Tell the owner it is a prediction, not a measurement.
+- Two last tests: can a viewer retell the story in one sentence? Is the lesson useful without the story?
+- Acting: straight-faced reactions, few words, a story that works with the sound off. Only the method, never another channel's characters. Objects are simple with big eyes; the hero and the cast keep their approved faces.
+- With a new look, show the owner a picture board with the script.
 
 ## Every reel
-- 9:16, 1080x1920, 30 fps. About 30 seconds and 50-60 spoken words for the ग्राहक ग़ायब series: about 20 s funny case (why people buy), 7 s one thing to do, 3 s last joke. The older 40-55 second plan and the timings below were for the 2D reels; keep the order, shorten the times. No jargon in the first 5 seconds.
+- 9:16, 1080x1920, 30 fps. About 30-35 seconds and 35-50 spoken words. No jargon in the first 5 seconds. No greeting, no intro, no logo.
 - ONE lesson only. If it needs two, make two reels.
-- Structure:
-  - 0-2 s: a hook that is funny or shocking even with the sound off. No greeting, no intro, no logo.
-  - 2-15 s: a comic scene showing the mistake, pushed to a ridiculous extreme.
-  - 15-20 s: the hero stops it with one line, and the चश्मा flips the scene.
-  - 20-45 s: the lesson in at most 3 steps, acted out with a real small-business example, never a lecture over slides.
-  - Last 5-8 s: "आज ये करो" with the exact line, template or question to use, on a card worth saving, then a final joke that leads back to the opening.
+- Usual timing: 0-3 s the surprise; 3-11 s it gets worse; 11-14 s the hero stops it with one line; 14-22 s the चश्मा, the biggest turn; 22-28 s one thing to do today, with the exact line or steps, acted out and on a card worth saving; then the good ending and the last flip.
 - Vary the ending: save, share with a business friend, comment an answer, or follow @vipulsingh_ai. Only one per reel, under 3 seconds.
 
 ## Our POV: ग्राहक का चश्मा (in every reel)
@@ -86,7 +88,7 @@ The owner's direction: every reel is a **whole story around the topic, told from
 
 ## Humour and language
 - Natural spoken Hindi with the English words people really use. Not textbook Hindi.
-- Comedy from misunderstandings, exaggeration, TV-serial drama, film trailers, cricket commentary, rishta meetings, news debates. Change the format often (see the README table).
+- When a reel is a comedy: misunderstandings, exaggeration, TV-serial drama, film trailers, cricket commentary, rishta meetings, news debates. Change the format often (see the README table).
 - Light double meaning is welcome in words, while the picture stays clean.
 - No jokes on religion, caste, politics, body, disability, or wives and women as a type. No copied memes, film clips, songs or dialogues. No mocking real brands or people.
 
@@ -144,10 +146,11 @@ Nothing extra unless asked. Do not commit MP4s.
 
 ## What we have learned
 (Add the owner's feedback and Instagram numbers here: views, watch time, saves, shares; what worked; what to change in the next scripts.)
-- Storytelling research (December 2026, read as abstracts and summaries, the full papers are blocked from here). Claude recommended these three as the base for new story rules; **the owner has not decided yet**:
+- Storytelling research (December 2026, read as abstracts and summaries, the full papers are blocked from here). the owner agreed to build the Story rules on these:
   - Main: stories with more and bigger turns between good and bad did better, about 30,000 films, TV shows, novels and fundraising pages; a link, not a proof. Knight, Rocklage, Bart, Science Advances 2024: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11421681/
   - Seconds: surprise and joy keep people watching video ads; a quick surprise first, then joy that keeps rising. 58 people, 28 ads. Teixeira (Harvard), Wedel, Pieters 2012: https://research.tilburguniversity.edu/en/publications/emotion-induced-engagement-in-internet-video-ads/
   - Lesson: emotional ads are shared more, and they also help the brand when the brand is a real part of the story. Akpinar and Berger (Wharton) 2017: https://research.vu.nl/en/publications/valuable-virality/
+  - Guessing: curious people who guessed wrong showed more activity in memory areas, and more curiosity went with better memory of surprising answers 1-2 weeks later. Kang and others, Caltech, 2009: https://pubmed.ncbi.nlm.nih.gov/19619181/
   - Warnings: a story weakens strong facts (Krause and Rucker, Kellogg 2020); humour raises attention but lowers trust in the speaker (Eisend 2009). Never use "stories are 22 times more memorable": no study was found.
 - Reel g02 needed 39 KB of new code, 12 KB of it the reusable heist kit; reel g01 needed 102 KB with its engine. The next heist reel should need about 25 KB. Test a sheet of 12 small stills after writing, fix everything in one pass, then draw the whole reel once.
 - **Time and tokens matter to the owner** (after reel g01). Before starting a reel, choose the version with the fewest new things to build, and never build a new engine or character without asking.

@@ -90,7 +90,7 @@ A good case passes three tests: the camera can replay it without words, everybod
 |---|---|---|---|---|
 | 1 | ₹1 ग़ायब | Why people buy | A ₹500 thing sells for ₹499. Who stole the ₹1? The coin is questioned | Take ₹1 off only where the first digit changes: ₹500 to ₹499, not ₹450 to ₹449. Script: `reels/g01-ek-rupaya/script.md` |
 | 2 | DM करो | Leads | The price is kidnapped, tape on its mouth | Write "शुरू ₹___ से". Script: `reels/g02-dm-karo/script.md` |
-| 3 | फ़ोटो वाला केक | Marketing | Identity parade: photo cake and real cake | One honest photo near a window |
+| 3 | फ़ोटो वाला केक | Marketing | Identity parade: photo cake and real cake | One honest photo near a window. Script: `reels/g03-photo-wala-cake/script.md` |
 | 4 | पीछा | Why people buy | A salesman follows the customer, horror film | Be near, don't follow: "मैं यहीं हूँ" |
 | 5 | Gym के बाहर जलेबी | Go-to-market | A जलेबी stall outside a gym waits for customers | Choose whom and where before what |
 | 6 | दो चाय वाले, एक भीड़ | Why people buy | Same chai, one long line, one empty stall | Show what is most ordered: "सबसे ज़्यादा बिकने वाला" |
