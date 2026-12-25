@@ -9,9 +9,10 @@
 #   python tools/yt.py transcript <url|id> [--lang en]       captions as timestamped text (whisper fallback)
 #   python tools/yt.py watch <url|id> [--every 2] [--lang en]  download <=480p, frames every N s + contact sheets + transcript
 # Add --json to video/channel/comments/search for raw JSON. Output files land in research/<id>/.
-import json, os, re, statistics, subprocess, sys, glob, urllib.error, urllib.parse, urllib.request
+import json, os, re, statistics, subprocess, sys, glob, threading, urllib.error, urllib.parse, urllib.request
 os.environ.setdefault('HF_HUB_DISABLE_SYMLINKS_WARNING', '1')
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REFS = os.path.join(ROOT, 'research')
@@ -26,10 +27,22 @@ class Res:
     def __init__(self, res): self.res = res
     def list(self, **q): self.q = {k: v for k, v in q.items() if v is not None}; return self
     def execute(self):
+        if self.res == 'search': count_search()
         try: return json.load(urllib.request.urlopen(HOST + self.res + '?' + urllib.parse.urlencode(self.q), timeout=30))
         except urllib.error.HTTPError as e:
             m = json.loads(e.read() or b'{}').get('error', {}).get('message', '')
             sys.exit(f'YouTube said {e.code}: {m}')
+
+MAX_SEARCHES = 80   # our own daily stop, below Google's free 100 a day
+LOCK = threading.Lock()
+
+def count_search():
+    """Counts today's searches (Google's day starts at midnight in California) and stops before the free limit."""
+    day, f = datetime.now(ZoneInfo('America/Los_Angeles')).strftime('%Y-%m-%d'), os.path.join(REFS, 'searches.json')
+    with LOCK:
+        d = json.load(open(f)) if os.path.exists(f) else {}
+        if d.get(day, 0) >= MAX_SEARCHES: sys.exit(f'Stopped: {MAX_SEARCHES} searches today. Go on tomorrow, to stay inside the free limit.')
+        os.makedirs(REFS, exist_ok=True); json.dump({day: d.get(day, 0) + 1}, open(f, 'w'))
 
 def api(): return Api()
 
