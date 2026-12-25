@@ -7,6 +7,14 @@
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github"
+    },
+    "outlier-pulse": {
+      "commit": "5eff6f2b9dfe09455c89cf42677b9f7473662240",
+      "computedHash": "242539e794f04c3e0c38cab300258a172e2d05ad5ee56196a7758e14f1895e34",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/outlier-pulse/SKILL.md",
+      "source": "mohcen56/ytb-research-skills",
+      "sourceType": "github"
     }
   },
   "version": 2
