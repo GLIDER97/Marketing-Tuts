@@ -5,7 +5,7 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 ## Status: fresh start (25 December 2026)
 - The owner was not happy with the videos (their words are at the end of this file) and said: "clean up everything we will start from fresh". All old scripts, videos, styles, story rules and tools were removed.
 - **The huge step, in the owner's words:** "i want you to help me find trending topics for insta reel, then do viral type of script writing, then creating amazing visuals, i mean everything from topic research to reel creating". The owner wants to decide the steps one by one, and then which skill to search for at each step.
-- Claude recommended this order: 1 topic research (find reels that already won), 2 script, 3 visuals, 4 make and check, 5 learn from the numbers. Step 1 is done: the topics were checked against real view counts, and the new list is in `topics.md`. **The owner approved the list.** Step 2, script: the skill `viral-script` is installed. Now waiting for the Shorts they like most and why, and for lines in their own way of talking (`voice.md`). **STOP: make no script, sample, style or video yet.** Present one recommendation for each step, then wait for their yes.
+- Claude recommended this order: 1 topic research (find reels that already won), 2 script, 3 visuals, 4 make and check, 5 learn from the numbers. Step 1 is done: the topics were checked against real view counts, and the new list is in `topics.md`. **The owner approved the list.** Step 2, script: the skill `viral-script` is installed. The owner has now named the style they want (see "The style the owner wants"). Still useful: lines in their own way of talking (`voice.md`). **STOP: make no script, sample, style or video yet.** Present one recommendation for each step, then wait for their yes.
 - Do not bring back old work or old ideas on your own. It is in Git, commit `76efc3b`, if the owner asks for something from it.
 
 ## Topic (changed by the owner on 25 December 2026)
@@ -17,12 +17,21 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 - Claude's proposed rules for this topic, not yet approved: one reel gives one result, not a list of tools; try every tool before showing it and show the real result; say when it is free, when it costs money and what can go wrong.
 - Careful with scrapers: many sites forbid them and can block accounts, and India has privacy rules. Check the tool's rules and the law before each such reel. Never teach bulk spam or collecting private people's data.
 
+## The style the owner wants (25 December 2026)
+In their words: "i want my reel to be a ZelvaStudio/shorts style(the animation, scripting, the fast visuals and video direction everything). whole story around a pain point that our hero product(github repo, software or any tool) is solving. The story starts (a very interesting and engaging story) then our hero product entry (explaining and showing our hero product) then name of our product. This is just a rough ideas what i want."
+- **The look** (YouTube channel `@ZelvaStudio`, seen in still pictures only, because `youtube.com` is blocked here): people drawn in 2D with black ink lines, flat colours and strong faces, inside deep painted places with real light, shadow and blur. One strong light, warm against blue. Yellow captions of 1 to 4 words at about 78% of the height.
+- **The pace,** measured by others: a new picture every 2 to 3 seconds. The camera holds, makes one fast move, holds again. It starts in the middle of the worst moment, and one last line turns the story around.
+- **What clashes with the owner's rules:** the free kits that copy this look use paid AI video (one says about $6.30 for 80 seconds). The owner's rule is no AI video, so do not suggest it. How Zelva itself makes the videos is not known. Zelva runs 77 to 119 seconds, ours stay under 60.
+- **Claude's recommendation, not yet approved:** draw it with code (Three.js, free): 2D ink people in a 3D world. Faces, hands and body movement will be simpler than Zelva's, say so. First only one test shot of about 5 seconds, without voice, to judge the look. Keep the tool's name covered on screen until the end. People in the story are made up, so never call it a true story, but the pain and the tool's result are real.
+- Take only the pace and the way of telling. Never copy Zelva's characters, stories, pictures or name.
+- Skills read, not installed: `hieudvu/beomap-lab@zelva-animated` (MIT, text only: pace, camera, story) and `mromidev/claude-animated-shorts@cartoon-3d-short` (MIT, code for ink lines, light and blur, no AI video; made for Windows, some of its files are missing, and it holds pictures from another channel that must never go into this public repository).
+
 ## The owner's rules
 - **Every reel must be entertaining. It does not have to be funny.** World-class content that really helps, with a unique POV and a whole story.
 - **Present a recommendation first. Do not just start creating.** Show each script before recording.
 - **OpenRouter is for the voiceover only.** No AI video, no AI pictures, no other paid service, and do not suggest them. Tell the owner the voice cost before each batch.
 - **Time and tokens matter.** One reel must not take long to make.
-- **No 2D cartoon style.**
+- **No 2D cartoon style.** Said about flat 2D without depth. The Zelva look the owner asked for later has 2D people in a deep world: get their yes on a test shot first.
 - The hero's face is final: `hero.png`. Do not ask for photos. Never commit photos of the owner.
 - Never ask for the Instagram login. The owner posts by hand.
 - Never write the key in a file, a command or the chat. On error 401 or 403, ask with the secure form.
