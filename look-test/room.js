@@ -4,13 +4,13 @@ import { LineSegments2 } from 'three/addons/lines/LineSegments2.js';
 import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js';
 import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
 import { rnd, ink, shape, flat, hatch, INK, S } from './ink.js';
-const V = (x, y, z) => new THREE.Vector3(x, y, z);
-const sheet = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d')); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
-const blots = (c, w, h, n, col, s, r = 60) => { for (let i = 0; i < n; i++) { const x = rnd(s + i) * w, y = rnd(s * 2 + i) * h, q = r * (.4 + rnd(s * 3 + i)); flat(c, [[x - q, y], [x - q * .3, y - q * .5], [x + q, y - q * .1], [x + q * .4, y + q * .5]], col); } };
+export const V = (x, y, z) => new THREE.Vector3(x, y, z);
+export const sheet = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d')); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
+export const blots = (c, w, h, n, col, s, r = 60) => { for (let i = 0; i < n; i++) { const x = rnd(s + i) * w, y = rnd(s * 2 + i) * h, q = r * (.4 + rnd(s * 3 + i)); flat(c, [[x - q, y], [x - q * .3, y - q * .5], [x + q, y - q * .1], [x + q * .4, y + q * .5]], col); } };
 const lineMat = w => new LineMaterial({ color: 0x17111c, linewidth: w, resolution: new THREE.Vector2(1080, 1920) });
-const LM = { thin: lineMat(3), mid: lineMat(4.5), fat: lineMat(6.5) };
+export const LM = { thin: lineMat(3), mid: lineMat(4.5), fat: lineMat(6.5) };
 
-function edges(geo, w = 'mid', angle = 25, wob = .005) {
+export function edges(geo, w = 'mid', angle = 25, wob = .005) {
   const e = new THREE.EdgesGeometry(geo, angle).attributes.position.array, out = [];
   for (let i = 0; i < e.length; i += 6) {
     const a = V(e[i], e[i + 1], e[i + 2]), b = V(e[i + 3], e[i + 4], e[i + 5]), L = a.distanceTo(b), n = Math.max(1, Math.min(9, Math.round(L / .22)));
@@ -20,8 +20,8 @@ function edges(geo, w = 'mid', angle = 25, wob = .005) {
   const g = new LineSegmentsGeometry(); g.setPositions(out); return new LineSegments2(g, LM[w]);
 }
 
-export function buildRoom() {
-  const scene = new THREE.Scene(); scene.background = new THREE.Color('#2a2350');
+// ink-lined 3D building blocks for any place
+export const kit = scene => {
   const mat = (col, o = {}) => new THREE.MeshLambertMaterial({ color: col, ...o });
   const add = (geo, m, x, y, z, o = {}) => {
     const g = new THREE.Group(), me = new THREE.Mesh(geo, m); me.castShadow = o.cast ?? true; me.receiveShadow = true; g.add(me);
@@ -31,6 +31,12 @@ export function buildRoom() {
   };
   const box = (w, h, d, col, x, y, z, o) => add(new THREE.BoxGeometry(w, h, d), typeof col === 'string' ? mat(col) : col, x, y, z, o);
   const rod = (r, h, col, x, y, z, o) => add(new THREE.CylinderGeometry(r, r, h, 10), mat(col), x, y, z, { line: null, hull: .0018, ...o });
+  return { mat, add, box, rod };
+};
+
+export function buildRoom() {
+  const scene = new THREE.Scene(); scene.background = new THREE.Color('#2a2350');
+  const { mat, add, box, rod } = kit(scene);
 
   // floor: old cement tiles
   const floorT = sheet(1536, 3072, c => { const n = 6, s = 256; for (let i = 0; i < n; i++) for (let j = 0; j < n * 2; j++) {
@@ -47,7 +53,9 @@ export function buildRoom() {
     for (let i = 0; i < 9; i++) { const x = rnd(seed * 5 + i) * 1960, y = 30 + rnd(seed * 7 + i) * 360; ink(c, [[x, y], [x + 24, y + 20], [x + 20, y + 52], [x + 50, y + 84]], 4, { seed: seed * 9 + i }); } });
   const plane = (w, h, t, x, y, z, ry) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshLambertMaterial({ map: t })); m.position.set(x, y, z); m.rotation.y = ry; m.receiveShadow = true; scene.add(m); return m; };
   plane(9.6, 3.2, wall(3), -2.4, 1.6, 1, Math.PI / 2); plane(4.8, 3.2, wall(8), 0, 1.6, -3.8, 0);
-  const rear = new THREE.Group(); scene.add(rear); const rw = plane(4.8, 3.2, wall(5), 0, 1.6, 5.2, Math.PI); rear.add(rw);
+  const rear = new THREE.Group(); scene.add(rear); const ws = new THREE.Shape([[-2.4, 0], [2.4, 0], [2.4, 3.2], [-2.4, 3.2]].map(p => new THREE.Vector2(...p))); ws.holes.push(new THREE.Path([[-.44, 0], [-.44, 2.03], [.54, 2.03], [.54, 0]].map(p => new THREE.Vector2(...p))));
+  const wg = new THREE.ShapeGeometry(ws), wu = wg.attributes.uv; for (let i = 0; i < wu.count; i++) wu.setXY(i, (wu.getX(i) + 2.4) / 4.8, wu.getY(i) / 3.2);
+  const rw = new THREE.Mesh(wg, new THREE.MeshLambertMaterial({ map: wall(5) })); rw.position.set(0, 0, 5.2); rw.rotation.y = Math.PI; rw.receiveShadow = true; rear.add(rw);
   const ceil = new THREE.Mesh(new THREE.PlaneGeometry(4.8, 9.6), mat('#8a6f9c')); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, 3.2, 1); scene.add(ceil);
   for (let z = -3; z < 5.5; z += 1.4) box(4.8, .14, .16, '#7a4a4a', 0, 3.12, z, { cast: false });
   // right wall with three real windows, so the light patches are real
@@ -105,7 +113,8 @@ export function buildRoom() {
   const frame = (i, w, h, x, y, z, ry, to = scene) => { const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.set(0, ry, (rnd(i * 7) - .5) * .07); to.add(g); box(w + .09, h + .09, .05, ['#e9b44a', '#6b3b34', '#2a2230'][i % 3], 0, 0, 0, { to: g }); const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshLambertMaterial({ map: face(i) })); m.position.z = .031; m.receiveShadow = true; g.add(m); g.add(Object.assign(edges(new THREE.PlaneGeometry(w, h), 'thin'), {})); g.children.at(-1).position.z = .034; };
   let n = 0; for (const [z, y, w] of [[-2.7, 2.0, .5], [-1.85, 2.15, .42], [-1.85, 1.5, .36], [-1.05, 1.95, .5], [-.1, 2.2, .4], [-.1, 1.62, .34], [.8, 1.98, .52], [1.8, 2.15, .42], [1.8, 1.5, .36], [2.7, 1.95, .5]]) frame(n++, w, w * 1.25, -2.36, y, z, Math.PI / 2);
   for (const [x, y, w] of [[-1.7, 2.1, .5], [-.95, 2.3, .4], [-.95, 1.65, .4], [.1, 2.35, .42], [.85, 2.0, .55], [1.7, 2.2, .45]]) frame(n++, w, w * 1.25, x, y, 5.16, Math.PI, rear);
-  box(1, 2.1, .06, '#8c4f3c', -.05, 1.0, 5.16, { to: rear }); box(1.3, .06, .3, '#8c4f3c', 1.55, 1.35, 5.0, { to: rear });
+  const door = new THREE.Group(); door.position.set(.45, 0, 5.16); rear.add(door); box(1, 2.1, .06, '#8c4f3c', -.5, 1.0, 0, { to: door });
+  const out = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 2.4), new THREE.MeshBasicMaterial({ color: '#ffe9bd' })); out.position.set(-.05, 1.1, 5.5); out.rotation.y = Math.PI; out.visible = false; rear.add(out); box(1.3, .06, .3, '#8c4f3c', 1.55, 1.35, 5.0, { to: rear });
   box(1.15, .8, .5, '#a8623f', -1.75, .4, 3.0, {}); box(.4, .3, .3, '#3a3648', -1.95, .95, 3.0, {}); box(.3, .2, .24, '#e9b44a', -1.5, .9, 3.05, {});
 
   // ceiling fan
@@ -122,5 +131,5 @@ export function buildRoom() {
   const mc = document.createElement('canvas'); mc.width = 760; mc.height = 1400; const mt = new THREE.CanvasTexture(mc); mt.colorSpace = THREE.SRGBColorSpace; mt.anisotropy = 8;
   const man = new THREE.Mesh(new THREE.PlaneGeometry(.98, 1.805), new THREE.MeshBasicMaterial({ map: mt, transparent: true, alphaTest: .4 })); man.position.set(0, .85, .75); scene.add(man);
   const sh = new THREE.Mesh(man.geometry, new THREE.MeshBasicMaterial({ map: mt, alphaTest: .4, colorWrite: false, depthWrite: false })); sh.castShadow = true; sh.rotation.y = 1.25; man.add(sh);
-  return { scene, man, mc, mt, rear, fan, flash, amb, sl, beams, stool: st };
+  return { scene, man, mc, mt, rear, fan, flash, amb, sl, beams, stool: st, door, out, mat, box, rod, add, glow };
 }

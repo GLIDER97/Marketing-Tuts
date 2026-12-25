@@ -4,7 +4,7 @@ import { ink, shape, flat, hatch, tube, limb, curve, trace, lerp, ease, seg, cla
 const SKIN = '#d9835a', SKIN_D = '#a5506a', LIT = '#ffb877', NOSE = '#d96c52', HAIR = '#2a2230', GREY = '#a7a3b5';
 const SHIRT = '#f3e3c3', SHIRT_D = '#a98fae', VEST = '#1f7a6c', VEST_D = '#17475f', STRAP = '#d8372f';
 
-function camera(c, fire) {
+export function camera(c, fire) {
   // body
   shape(c, [[-222, -96], [222, -96], [222, 140], [-222, 140]], '#2c2a38', 9, { sharp: true, inside: c => {
     flat(c, [[-230, -100], [230, -100], [230, -42], [-230, -42]], '#c9c5d2', true);
@@ -36,22 +36,24 @@ function hand(c, side) {            // side -1: left of the picture, 1: right
 }
 export function manClose(c, p) {
   // p: smile, talk, blink, raise (0 camera at chest, 1 at eye), press, tilt, brow, t
+  // also: sad (0-1), hair (0-1, one hand smooths the hair), look [x, y] (where the eyes go), nocam (no camera and no hands)
+  p = { smile: 0, talk: 0, blink: 0, brow: 0, tilt: 0, press: 0, fire: 0, ...p }; const sad = p.sad || 0, hr = p.hair || 0, [lx, ly] = p.look || [0, 0];
   const camY = lerp(585, 12, p.raise), camX = lerp(0, -6, p.raise), el = p.raise;
   // ---- body
   const br = Math.sin(p.t * 3) * 4;
   c.save(); c.translate(0, br);
-  shape(c, [[-150, 380], [-300, 430], [-430, 520], [-500, 760], [-520, 1300], [520, 1300], [500, 760], [430, 520], [300, 430], [150, 380], [0, 420]], SHIRT, 10, { inside: c => {
-    flat(c, [[60, 300], [600, 400], [600, 1400], [120, 1400], [170, 800]], SHIRT_D);
+  shape(c, [[-150, 380], [-300, 430], [-430, 520], [-500, 760], [-520, 1900], [520, 1900], [500, 760], [430, 520], [300, 430], [150, 380], [0, 420]], SHIRT, 10, { inside: c => {
+    flat(c, [[60, 300], [600, 400], [600, 2000], [120, 2000], [170, 800]], SHIRT_D);
     hatch(c, -480, 540, 140, 500, 26, { a: 1.35, len: 60, lw: 4, seed: 11 });
   } });
-  shape(c, [[-205, 402], [-330, 440], [-352, 640], [-372, 1000], [-390, 1300], [390, 1300], [372, 1000], [352, 640], [330, 440], [205, 402], [110, 560], [0, 730], [-110, 560]], VEST, 10, { inside: c => {
-    flat(c, [[40, 700], [120, 520], [240, 380], [600, 400], [600, 1400], [90, 1400], [130, 950]], VEST_D);
-    for (let y = 470; y < 1300; y += 54) hatch(c, -390, y, 780, 12, 34, { a: 1.2, len: 24, lw: 4, color: '#0e3440', seed: y });
-    for (const x of [-250, -170, 170, 250]) ink(c, [[x, 420], [x * 1.04, 800], [x * 1.1, 1300]], 7, { color: '#e9b44a', taper: 0 });
+  shape(c, [[-205, 402], [-330, 440], [-352, 640], [-372, 1000], [-390, 1900], [390, 1900], [372, 1000], [352, 640], [330, 440], [205, 402], [110, 560], [0, 730], [-110, 560]], VEST, 10, { inside: c => {
+    flat(c, [[40, 700], [120, 520], [240, 380], [600, 400], [600, 2000], [90, 2000], [130, 950]], VEST_D);
+    for (let y = 470; y < 1900; y += 54) hatch(c, -390, y, 780, 12, 34, { a: 1.2, len: 24, lw: 4, color: '#0e3440', seed: y });
+    for (const x of [-250, -170, 170, 250]) ink(c, [[x, 420], [x * 1.04, 800], [x * 1.1, 1900]], 7, { color: '#e9b44a', taper: 0 });
   } });
   for (const s of [-1, 1]) ink(c, [[s * 205, 402], [s * 110, 560], [0, 730]], 22, { color: '#e9b44a', taper: .1 });
   // strap
-  for (const s of [-1, 1]) { const q = [[s * 190, 385], [s * lerp(235, 300, el), lerp(560, 330, el)], [camX + s * 218, camY - 40]]; ink(c, q, 36, { taper: 0 }); ink(c, q, 23, { taper: 0, color: s < 0 ? STRAP : '#8e2440' }); }
+  if (!p.nocam) for (const s of [-1, 1]) { const q = [[s * 190, 385], [s * lerp(235, 300, el), lerp(560, 330, el)], [camX + s * 218, camY - 40]]; ink(c, q, 36, { taper: 0 }); ink(c, q, 23, { taper: 0, color: s < 0 ? STRAP : '#8e2440' }); }
   c.restore();
 
   // ---- neck and head
@@ -78,25 +80,25 @@ export function manClose(c, p) {
     const x = s * 96, sq = p.smile * 9, open = 1 - p.blink;
     if (open > .3) {
       shape(c, [[x - 54, 12], [x - 26, -20], [x + 14, -26], [x + 52, 6], [x + 22, 30 - sq], [x - 24, 32 - sq]], s < 0 ? '#fff6e4' : '#d9c6dd', 5, { inside: c => {
-        flat(c, Array.from({ length: 10 }, (_, i) => [x + 4 + 25 * Math.cos(i * .628), 2 + 25 * Math.sin(i * .628)]), '#3a1d1c');
-        flat(c, Array.from({ length: 8 }, (_, i) => [x - 6 + 7.5 * Math.cos(i * .785), -8 + 7.5 * Math.sin(i * .785)]), '#ffffff'); } });
+        flat(c, Array.from({ length: 10 }, (_, i) => [x + 4 + lx + 25 * Math.cos(i * .628), 2 + ly + 25 * Math.sin(i * .628)]), '#3a1d1c');
+        flat(c, Array.from({ length: 8 }, (_, i) => [x - 6 + lx + 7.5 * Math.cos(i * .785), -8 + ly + 7.5 * Math.sin(i * .785)]), '#ffffff'); } });
       ink(c, [[x - 60, 16], [x - 28, -22], [x + 14, -29], [x + 60, 10]], 13);
     } else ink(c, [[x - 58, 8], [x - 20, 24], [x + 18, 24], [x + 58, 6]], 12);
     ink(c, [[x - 40, 48], [x, 58 - sq * .5], [x + 42, 46]], 5);
     for (let k = 0; k < 3; k++) ink(c, [[s * 160, 4 + k * 14], [s * 178, -4 + k * 18], [s * 196, -8 + k * 24]], 4.5);
     const b = p.brow * -26;                                                                                    // eyebrows
-    shape(c, [[s * 40, -56 + b * 1.3], [s * 96, -98 + b], [s * 166, -72 + b * .7], [s * 160, -54 + b * .7], [s * 98, -70 + b], [s * 46, -32 + b * 1.3]], HAIR, 5);
+    const bi = b * 1.3 - sad * 30, bo = b * .7 + sad * 18; shape(c, [[s * 40, -56 + bi], [s * 96, -98 + b], [s * 166, -72 + bo], [s * 160, -54 + bo], [s * 98, -70 + b], [s * 46, -32 + bi]], HAIR, 5);
     for (let k = 0; k < 5; k++) ink(c, [[s * (62 + k * 20), -58 + b - (k % 3) * 6], [s * (74 + k * 20), -76 + b - (k % 2) * 6]], 4, { color: GREY });
   }
   ink(c, [[-90, -150 - p.brow * 12], [-20, -162 - p.brow * 12], [70, -148 - p.brow * 12]], 5); ink(c, [[-60, -178 - p.brow * 8], [0, -186 - p.brow * 8], [50, -178 - p.brow * 8]], 4);
   // smile creases, mouth
   const m = p.talk, sm = p.smile;
   ink(c, [[-62, 112], [-112, 160], [-128, 226]], 6); ink(c, [[62, 112], [112, 160], [128, 226]], 6);
-  shape(c, [[-86 - sm * 14, 214 - sm * 8], [0, 232], [86 + sm * 14, 214 - sm * 8], [66, 252 + m * 34], [0, 266 + m * 52], [-66, 252 + m * 34]], '#5a1428', 7, { inside: c => {
+  shape(c, [[-86 - sm * 14, 214 - sm * 8 + sad * 34], [0, 232], [86 + sm * 14, 214 - sm * 8 + sad * 34], [66, 252 + m * 34], [0, 266 + m * 52 - sad * 14], [-66, 252 + m * 34]], '#5a1428', 7, { inside: c => {
     flat(c, [[-110, 190], [110, 190], [90, 240 + sm * 4], [0, 254], [-90, 240 + sm * 4]], '#fff3df'); flat(c, [[-46, 282 + m * 30], [0, 262 + m * 34], [46, 282 + m * 30], [40, 340], [-40, 340]], '#e0605e'); } });
   ink(c, [[-30, 290 + m * 48], [0, 296 + m * 50], [30, 290 + m * 48]], 5);
   // moustache
-  shape(c, [[0, 158], [-34, 146], [-84, 160], [-132, 196 - sm * 10], [-150, 226 - sm * 16], [-96, 222], [-40, 216], [0, 206], [40, 216], [96, 222], [150, 226 - sm * 16], [132, 196 - sm * 10], [84, 160], [34, 146]], '#37303f', 7, { inside: c => {
+  shape(c, [[0, 158], [-34, 146], [-84, 160], [-132, 196 - sm * 10 + sad * 16], [-150, 226 - sm * 16 + sad * 30], [-96, 222], [-40, 216], [0, 206], [40, 216], [96, 222], [150, 226 - sm * 16 + sad * 30], [132, 196 - sm * 10 + sad * 16], [84, 160], [34, 146]], '#37303f', 7, { inside: c => {
     for (let k = 0; k < 13; k++) for (const s of [-1, 1]) ink(c, [[s * (6 + k * 10), 156 + k * .6], [s * (14 + k * 11.5), 186], [s * (24 + k * 12), 222]], 4.5, { color: k % 3 ? GREY : '#6d667c' }); } });
   // nose
   flat(c, [[-6, -20], [14, 0], [40, 84], [52, 124], [30, 154], [-6, 160], [-42, 150], [-46, 122], [-24, 92], [-14, 30]], NOSE); flat(c, [[10, 0], [42, 84], [54, 124], [30, 156], [10, 150], [22, 110]], '#a4405c');
@@ -114,9 +116,10 @@ export function manClose(c, p) {
   c.restore();
 
   // ---- arms, camera, hands (in front)
+  if (p.nocam) return;
   c.save(); c.translate(0, br);
   for (const s of [-1, 1]) {
-    const E = [s * lerp(452, 440, el), lerp(1010, 640, el)], H = [camX + s * 268, camY + 50];
+    const up = s < 0 ? hr : 0, sw = Math.sin((p.t || 0) * 13) * 16 * up, E = [s * lerp(lerp(452, 440, el), 610, up), lerp(lerp(1010, 640, el), 330, up)], H = [lerp(camX + s * 268, -262, up), lerp(camY + 50, -196 + sw, up)];
     const at = k => [lerp(E[0], H[0], k), lerp(E[1], H[1], k)], A = [s * 424, 596], col = s < 0 ? SHIRT : SHIRT_D, dk = s < 0 ? '#cbb09c' : '#7d6690';
     tube(c, at(.5), H, 50, 52, s < 0 ? SKIN : '#b9606a', 9, { cap: 1 });
     limb(c, [[A, E, 94, 92], [E, at(.62), 92, 70]], col, 9);
@@ -125,7 +128,8 @@ export function manClose(c, p) {
     const q = at(.64), r = at(.56), nx = -(H[1] - E[1]), ny = H[0] - E[0], m = Math.hypot(nx, ny), f = (p, w) => [[p[0] - nx / m * w, p[1] - ny / m * w], [p[0], p[1] + 8], [p[0] + nx / m * w, p[1] + ny / m * w]];
     ink(c, f(q, 72), 9, { taper: .1 }); ink(c, f(r, 74), 5, { color: dk, taper: .1 });
   }
-  c.translate(camX, camY); c.rotate(p.camRot || 0); camera(c, p.fire || 0); hand(c, -1); hand(c, 1);
+  c.translate(camX, camY); c.rotate(p.camRot || 0); camera(c, p.fire || 0); if (hr < .5) hand(c, -1); hand(c, 1);
+  if (hr >= .5) { c.restore(); c.save(); c.translate(-262, -196 + br + Math.sin(p.t * 13) * 16); c.rotate(-.12); shape(c, [[-58, 66], [-66, 0], [-40, -56], [20, -70], [58, -40], [52, 26], [34, 70]], SKIN, 8, { inside: c => flat(c, [[-80, 80], [-80, -40], [-40, -60], [-30, 80]], LIT) }); for (let k = 0; k < 4; k++) { const y = -66 + k * 31; shape(c, [[14, y - 17], [84, y - 28], [128, y - 14], [130, y + 8], [84, y + 6], [16, y + 17]], SKIN, 7, { inside: c => flat(c, [[0, y - 34], [140, y - 34], [120, y - 12], [0, y - 6]], LIT) }); } c.restore(); return; }
   const pr = p.press * 14;                                                                                     // finger on the button
   shape(c, [[-262, -52], [-250, -104], [-206, -150 + pr], [-160, -152 + pr], [-140, -132 + pr], [-158, -112 + pr], [-196, -106 + pr], [-214, -56]], SKIN, 7); ink(c, [[-160, -146 + pr], [-148, -134 + pr], [-158, -122 + pr]], 4);
   c.restore();

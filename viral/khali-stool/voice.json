@@ -1,0 +1,115 @@
+{
+ "cast": {
+  "story": "brian",
+  "kaka": "bill",
+  "girl": "jessica"
+ },
+ "lines": [
+  {
+   "id": "1a",
+   "who": "kaka",
+   "say": "[warm, cheerful old photographer] थोड़ा मुस्कुराइए…",
+   "cap": "“थोड़ा मुस्कुराइए…”",
+   "gap": 0.08
+  },
+  {
+   "id": "1b",
+   "who": "story",
+   "say": "[quiet, intriguing storyteller] पर सामने... कोई है ही नहीं।",
+   "cap": "पर सामने|कोई है/ही नहीं।",
+   "gap": 0.78
+  },
+  {
+   "id": "2",
+   "who": "story",
+   "say": "[storyteller, brisk pace] तीन महीने से कोई नहीं आया, तो काका ख़ाली स्टूल की फ़ोटो लेते हैं, ताकि आदत न छूटे।",
+   "cap": "तीन महीने से|कोई नहीं आया,|तो काका/ख़ाली stool की/photo लेते हैं,|ताकि आदत/न छूटे।",
+   "gap": 0.2
+  },
+  {
+   "id": "3",
+   "who": "story",
+   "say": "[sad, soft] आज कैमरे पर लिख दिया, बिकाऊ है।",
+   "cap": "आज camera पर/लिख दिया,|बिकाऊ है।",
+   "gap": 0.25
+  },
+  {
+   "id": "4a",
+   "who": "story",
+   "say": "[excited, fast, hopeful] तभी दरवाज़ा खुला, काका ने झट से बाल ठीक किए, और लड़की बोली,",
+   "cap": "तभी दरवाज़ा/खुला,|काका ने झट से/बाल ठीक किए,|और लड़की बोली,",
+   "gap": 0.35
+  },
+  {
+   "id": "4b",
+   "who": "girl",
+   "say": "[casual, curious young woman] ये कैमरा कितने का है?",
+   "cap": "“ये camera/कितने का है?”",
+   "gap": 0.15
+  },
+  {
+   "id": "5a",
+   "who": "story",
+   "say": "[storyteller, low] काका बोले,",
+   "cap": "काका बोले,",
+   "gap": 0.75
+  },
+  {
+   "id": "5b",
+   "who": "kaka",
+   "say": "[tired, hurt, sighing] दुकान तो रोज़ खोलता हूँ।",
+   "cap": "“दुकान तो/रोज़ खोलता हूँ।”",
+   "gap": 0.1
+  },
+  {
+   "id": "5c",
+   "who": "story",
+   "say": "[storyteller, low] लड़की ने पूछा,",
+   "cap": "लड़की ने पूछा,",
+   "gap": 0.25
+  },
+  {
+   "id": "5d",
+   "who": "girl",
+   "say": "[gentle but direct] आप कस्टमर के पास कब गए?",
+   "cap": "“आप customer/के पास/कब गए?”",
+   "gap": 0.08
+  },
+  {
+   "id": "6",
+   "who": "story",
+   "say": "[energetic, brisk storyteller] उसने क्लॉड ए आई में एक फ़्री स्किल डाली, और पूछा, जयपुर में किसे फ़ोटोग्राफ़र चाहिए?",
+   "cap": "उसने Claude AI में/एक free skill डाली,|और पूछा,|Jaipur में किसे/photographer/चाहिए?",
+   "gap": 0.8
+  },
+  {
+   "id": "7",
+   "who": "story",
+   "say": "[amazed, building up] जवाब में एक होटल था, जो खुलने वाला है, एक फ़ैशन एग्ज़िबिशन, और एक ज्वेलरी कंपनी।",
+   "cap": "जवाब में/एक hotel था,|जो खुलने/वाला है,|एक fashion/exhibition,|और एक/jewellery company।",
+   "gap": 0.25
+  },
+  {
+   "id": "8",
+   "who": "story",
+   "say": "[impressed] और ये भी, कि उनसे पहली बात क्या कहनी है।",
+   "cap": "और ये भी,/कि उनसे/पहली बात/क्या कहनी है।",
+   "gap": 0.2
+  },
+  {
+   "id": "9",
+   "who": "story",
+   "say": "[clear, confident] नाम है, लीड रिसर्च असिस्टेंट, गिटहब पर फ़्री है।",
+   "cap": "नाम है,|Lead Research/Assistant,|GitHub पर/free है।",
+   "gap": 0.3
+  },
+  {
+   "id": "10",
+   "who": "story",
+   "say": "[warm, knowing smile] और काका का कैमरा? [pause] वो ठीक था, बस ग़लत तरफ़ देख रहा था।",
+   "cap": "और काका का/camera?|वो ठीक था,|बस ग़लत तरफ़/देख रहा था।",
+   "gap": 0.4
+  }
+ ],
+ "tail": 1.1
+}
