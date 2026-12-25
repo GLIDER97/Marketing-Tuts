@@ -1,6 +1,6 @@
 # Case 3: डिब्बे में कोई और था
 
-Series: ग्राहक ग़ायब. Type: marketing. Style: heist (tiny 3D figures without faces). **Main feeling: mystery that ends warm.** Not a comedy, only the last flip is funny. **Waiting for the owner's approval. Nothing recorded or drawn yet.**
+Series: ग्राहक ग़ायब. Type: marketing. Style: heist (tiny 3D figures without faces). **Main feeling: mystery that ends warm.** Not a comedy, only the last flip is funny. **The owner approved it ("Yes do it"). Made, 34 seconds.** Small changes while making it: the small cake peeks out of the box before the walls fall open, and it carries a "सेव कर लो" note under the card.
 
 **Story in one sentence:** Everyone calls a small cake a fraud, until we find out that the beautiful photo was lying.
 **POV:** the viewer is the witness in a police line-up.
