@@ -44,6 +44,7 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
   - Changed here: it reads `voice.md` in this project, uses lakh and crore, and `lint_script.py` also checks Hindi and Hinglish. So never run `skills update` on it, that would remove the changes.
   - `voice.md` does not exist yet. It needs 3 or 4 lines typed by the owner the way they talk to a friend. The repository is public, so no private details in it.
   - Its length in seconds is only a guess for Hindi: measure the real voice.
+- The owner's plugin `social-media-skills` (106 skills) is turned off in this project only, because the owner said "Turn off the plugin" (`.claude/settings.json`). It is still on their account for other projects. To bring it back: `claude plugin enable social-media-skills@synced --scope project`, only if the owner says yes.
 - The skills we read that search Instagram itself all need a paid service (Apify, ScrapeCreators, Treg), so do not suggest them.
 
 ## What the owner said about the old work
