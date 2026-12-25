@@ -29,6 +29,7 @@ The owner saw the test shot and said: "its a really good insight you can save it
 - Write all scenes, then `node render.mjs check` (about 5 seconds, one sheet with 5 small pictures per second). Fix everything in one go, and look at 2 or 3 single pictures in full size.
 - Draw the full video only once, at the end, in the background. About 4 seconds of drawing for 1 second of video.
 - Do not spend more time on faster drawing: measured, 80% of it is the 3D light, and simple tricks did not help.
+- The owner asked about C++ and about a rented graphics card (RunPod). Measured for a 60-second reel: drawing takes about 3.5 minutes here, and about 1.2 minutes with a perfect graphics card. So it saves about 2 minutes, and starting the rented computer takes about as long. Recommended: not now, only if many reels are drawn in one go.
 
 ## The style the owner wants (25 December 2026)
 In their words: "i want my reel to be a ZelvaStudio/shorts style(the animation, scripting, the fast visuals and video direction everything). whole story around a pain point that our hero product(github repo, software or any tool) is solving. The story starts (a very interesting and engaging story) then our hero product entry (explaining and showing our hero product) then name of our product. This is just a rough ideas what i want."
