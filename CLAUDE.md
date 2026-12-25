@@ -50,7 +50,7 @@ Facts found so far (read again before using):
 - The GitHub repository is public for now, so no private details in it.
 
 ## Installed skills
-- `find-skills` (`.claude/skills/`, from `vercel-labs/skills`, the owner asked for it): searches https://skills.sh for other skills. It needs the host `skills.sh` in the environment's allowed hosts. Run it with `DO_NOT_TRACK=1`. Show the owner what was found, and install a skill only after they say yes.
+- `find-skills` (`.claude/skills/`, from `vercel-labs/skills`, the owner asked for it): searches https://skills.sh for other skills. The owner allowed the site in this environment. In this container it only works like this: `NODE_USE_ENV_PROXY=1 DO_NOT_TRACK=1 npx --yes skills find <words>`. Show the owner what was found, and install a skill only after they say yes.
 
 ## What the owner said about the old work
 - आधा दूल्हा (2D cartoon, 51 seconds): "it is a boring video", and "i dont like this 2d style video".
