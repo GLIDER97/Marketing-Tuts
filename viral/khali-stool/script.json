@@ -1,0 +1,104 @@
+{
+  "title": "ये रोज़ ख़ाली Stool की Photo क्यों खींचते हैं? 📸",
+  "language": "hi",
+  "label": "3 महीने से एक भी customer नहीं",
+  "lead": "Hook 1: it opens on an odd action, works without sound, and is the scene the owner already liked.",
+  "style": {
+    "accent": "#FFCF33"
+  },
+  "hooks": [
+    {
+      "shape": "The private moment",
+      "label": "3 महीने से एक भी customer नहीं",
+      "say": "“थोड़ा मुस्कुराइए…” पर सामने कोई है ही नहीं।"
+    },
+    {
+      "shape": "The object truth",
+      "label": "Customer नहीं, camera का ख़रीदार",
+      "say": "तीन महीने बाद दुकान में कोई आया, और वो camera ख़रीदने आया था।"
+    },
+    {
+      "shape": "The real-life why",
+      "label": "दुकान खुली, customer ग़ायब",
+      "say": "दुकान रोज़ खुलती है, फिर भी customer क्यों नहीं आता?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b1",
+      "say": "“थोड़ा मुस्कुराइए…” पर सामने *कोई* है ही नहीं।",
+      "scene": "The approved test shot: the photographer smiles, lifts the camera, flash. Cut: the empty stool."
+    },
+    {
+      "id": "b2",
+      "say": "तीन महीने से कोई नहीं आया, तो काका *ख़ाली* stool की photo लेते हैं, ताकि आदत न छूटे।",
+      "scene": "Wide: alone in the long studio. Then a wall of photos, and every photo shows the same empty stool. Then his thumb on the button."
+    },
+    {
+      "id": "b3",
+      "say": "आज camera पर लिख दिया, *बिकाऊ* है।",
+      "scene": "Very close: a paper tag tied to the camera, the pen finishes the word बिकाऊ. His hand stays on it a moment too long."
+    },
+    {
+      "id": "b4",
+      "say": "तभी दरवाज़ा खुला, काका ने झट से बाल ठीक किए, और लड़की बोली, “ये *camera* कितने का है?”",
+      "scene": "The door throws a bar of light over the stool. He fixes his hair, big smile. A student with a laptop bag points at the tag. The smile falls."
+    },
+    {
+      "id": "b5",
+      "say": "काका बोले, “दुकान तो रोज़ खोलता हूँ।” लड़की ने पूछा, “आप customer के पास *कब* गए?”",
+      "scene": "He holds out the camera. She does not take it. Fast push-in on his eyes: nobody ever asked him that."
+    },
+    {
+      "id": "b6",
+      "say": "उसने Claude AI में एक free *skill* डाली, और पूछा, Jaipur में किसे photographer चाहिए?",
+      "scene": "She opens the laptop on the empty stool, its light on both faces. Real screen: the skill goes in, the question is typed. A small text explains: skill = काम सिखाने वाली file. The skill's name is covered."
+    },
+    {
+      "id": "b7",
+      "say": "जवाब में एक hotel था, जो *खुलने* वाला है, एक fashion exhibition, और एक jewellery company।",
+      "scene": "Three fast proof shots of the real answer, zoomed, business names covered. After each one a window lights up in the dark city outside: hotel, exhibition, jewellery shop."
+    },
+    {
+      "id": "b8",
+      "say": "और ये भी, कि उनसे *पहली* बात क्या कहनी है।",
+      "scene": "Real screen: the opening line for the hotel, marked in yellow. Small text on screen: नाम और तारीख़ खुद check करें, AI ग़लती भी करता है।"
+    },
+    {
+      "id": "b9",
+      "say": "नाम है, *Lead* *Research* *Assistant*, GitHub पर free है।",
+      "scene": "The cover comes off the name on the real GitHub page. Small text: steps caption में।"
+    },
+    {
+      "id": "b10",
+      "say": "और काका का camera? वो ठीक था, बस *ग़लत* तरफ़ देख रहा था।",
+      "scene": "He pulls off the tag and turns the camera away from the stool, to the open door. Beyond it the whole evening city, full of lit windows. Flash. End."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The skill is free, one text file, Apache-2.0 collection",
+      "where": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant, read 2026-12-25"
+    },
+    {
+      "claim": "Own skills can be uploaded on Claude's free plan, code execution must be on",
+      "where": "https://support.claude.com/en/articles/12512180-use-skills-in-claude, search result read 2026-12-25"
+    },
+    {
+      "claim": "A hotel in Jaipur that is about to open: 83 rooms, planned for January to March 2027 (plan from September 2025, no newer update found)",
+      "where": "https://www.hospitalitynet.org/announcement/41013316.html, search result read 2026-12-25"
+    },
+    {
+      "claim": "A fashion exhibition in Jaipur on 8 and 9 January 2027",
+      "where": "https://allevents.in/jaipur/jhalak-exhibition-jaipur/200031125109740 and https://www.eventsgram.in/event/luxury-fashion--lifestyle-exhibition-70/, search results read 2026-12-25"
+    },
+    {
+      "claim": "A jewellery company in Jaipur looking for a photographer (the listing shows no date)",
+      "where": "https://in.indeed.com/q-photographer-l-jaipur,-rajasthan-jobs.html, search result read 2026-12-25"
+    },
+    {
+      "claim": "The photographer and the student are made up. Never call it a true story.",
+      "where": "owner's rule"
+    }
+  ]
+}
