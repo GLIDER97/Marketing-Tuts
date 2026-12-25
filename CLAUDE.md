@@ -31,6 +31,12 @@ The owner saw the test shot and said: "its a really good insight you can save it
 - Do not spend more time on faster drawing: measured, 80% of it is the 3D light, and simple tricks did not help.
 - The owner asked about C++ and about a rented graphics card (RunPod). Measured for a 60-second reel: drawing takes about 3.5 minutes here, and about 1.2 minutes with a perfect graphics card. So it saves about 2 minutes, and starting the rented computer takes about as long. Recommended: not now, only if many reels are drawn in one go.
 
+**After every reel, so the next one is faster** (the owner asked if the time will improve; Claude does not train itself, only what is saved here carries over):
+1. Keep every finished person, place, movement, camera move and sound as a part that can be used again.
+2. Every mistake found becomes one line in a check list, and an automatic check where possible.
+3. Write down the real minutes of each step: plan, new drawings, scenes, voice, tool page, sound, fixing, drawing. Tell the owner the slowest step.
+4. Write down what the owner liked and did not like, in their own words, and later the Instagram numbers.
+
 ## The style the owner wants (25 December 2026)
 In their words: "i want my reel to be a ZelvaStudio/shorts style(the animation, scripting, the fast visuals and video direction everything). whole story around a pain point that our hero product(github repo, software or any tool) is solving. The story starts (a very interesting and engaging story) then our hero product entry (explaining and showing our hero product) then name of our product. This is just a rough ideas what i want."
 - **The look** (YouTube channel `@ZelvaStudio`, seen in still pictures only, because `youtube.com` is blocked here): people drawn in 2D with black ink lines, flat colours and strong faces, inside deep painted places with real light, shadow and blur. One strong light, warm against blue. Yellow captions of 1 to 4 words at about 78% of the height.
