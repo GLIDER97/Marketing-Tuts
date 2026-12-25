@@ -1,9 +1,7 @@
 # Text for reel 1
 
 ## YouTube title (2 hashtags)
-Why He Photographed An Empty Chair 😨 #ClaudeAI #SmallBusiness
-
-If the owner chooses Hindi words on the cover: वो ख़ाली कुर्सी की photo क्यों लेता रहा? 😨 #ClaudeAI #SmallBusiness
+वो ख़ाली कुर्सी की photo क्यों लेता रहा? 😨 #ClaudeAI #SmallBusiness
 
 ## YouTube description (3 hashtags)
 काका का camera ठीक था, बस customer की तरफ़ नहीं था। इस video में देखिए कि Claude AI की एक free skill से कैसे पता करें कि आपके शहर में अभी किसे आपके काम की ज़रूरत हो सकती है, और उनसे पहली बात क्या कहें।

@@ -110,7 +110,7 @@ export function draw(f) {
 }
 // the cover (parts/cover.js): काका in front of the wall with 90 photos of the empty stool
 const WORDS = { en: { small: 'FOR 90 DAYS', big: 'NO ONE CAME' }, hi: { small: '90 दिन तक', big: 'कोई नहीं आया', font: '"Poppins"', size: 164, sizeS: 72, narrow: .97, y: 242 } };
-window.cover = (lang = 'en') => { now = 0; S.boil = 0; resetInk(); c.globalAlpha = 1; c.setTransform(1, 0, 0, 1, 0, 0); WALL.last.rotation.z = 0;
+window.cover = (lang = 'hi') => { now = 0; S.boil = 0; resetInk(); c.globalAlpha = 1; c.setTransform(1, 0, 0, 1, 0, 0); WALL.last.rotation.z = 0;
   cover(c, { ...WORDS[lang], side: 1, bg: () => { look([1.55, -.2, 2.5], [-.25, .12, 0], 46); paint(3.5, 'cover', WALL.sc); }, figure: d => { const s = 1.0, x = 535, y = 862; d.save(); d.translate(x, y); d.scale(-s, s); manClose(d, { t: 0, raise: .1, sad: 1, brow: .8, smile: 0, talk: .25, tilt: -.05, look: [-3, 0], eye: 1.2, iris: .74, tear: .35, rough: 1 }); d.restore(); d.save(); d.translate(x + 8, y + 566 * s); d.rotate(-.05); d.scale(s * .74, s * .74); tag(d, 1); d.restore(); } }); return out.toDataURL('image/jpeg', .93); };
 T.caps[0][0] = 0; const mini = canvas(360, 640);
 window.shot = (f, check) => { draw(f); if (!check) return out.toDataURL('image/jpeg', .95); const m = mini.getContext('2d'); m.drawImage(out, 0, 0, 360, 640); m.fillStyle = '#fff'; m.strokeStyle = '#000'; m.lineWidth = 4; m.font = 'bold 30px sans-serif'; m.strokeText((f / FPS).toFixed(1), 8, 32); m.fillText((f / FPS).toFixed(1), 8, 32); return mini.toDataURL('image/jpeg', .9); }; window.starts = SH.map(s => s[0]); window.frames_ = FRAMES; window.ready = true;
