@@ -4,7 +4,8 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 
 ## Status: fresh start (25 December 2026)
 - The owner was not happy with the videos (their words are at the end of this file) and said: "clean up everything we will start from fresh". All old scripts, videos, styles, story rules and tools were removed.
-- The owner is planning "a huge step" and has not explained it yet. **STOP: make no script, sample, style or video until they do.** First listen, then present one recommendation, then wait for their yes.
+- **The huge step, in the owner's words:** "i want you to help me find trending topics for insta reel, then do viral type of script writing, then creating amazing visuals, i mean everything from topic research to reel creating". The owner wants to decide the steps one by one, and then which skill to search for at each step.
+- Claude recommended this order: 1 topic research (find reels that already won), 2 script, 3 visuals, 4 make and check, 5 learn from the numbers. Waiting for the owner's yes to step 1. **STOP: make no script, sample, style or video yet.** Present one recommendation for each step, then wait for their yes.
 - Do not bring back old work or old ideas on your own. It is in Git, commit `76efc3b`, if the owner asks for something from it.
 
 ## Topic (the owner asked to remember this)
