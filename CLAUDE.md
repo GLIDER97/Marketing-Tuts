@@ -5,7 +5,7 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 ## Status: fresh start (25 December 2026)
 - The owner was not happy with the videos (their words are at the end of this file) and said: "clean up everything we will start from fresh". All old scripts, videos, styles, story rules and tools were removed.
 - **The huge step, in the owner's words:** "i want you to help me find trending topics for insta reel, then do viral type of script writing, then creating amazing visuals, i mean everything from topic research to reel creating". The owner wants to decide the steps one by one, and then which skill to search for at each step.
-- Claude recommended this order: 1 topic research (find reels that already won), 2 script, 3 visuals, 4 make and check, 5 learn from the numbers. Step 1 is done: the topics were checked against real view counts, and the new list is in `topics.md`. **The owner approved the list.** Step 2, script: the skill `viral-script` is installed. The owner has now named the style they want (see "The style the owner wants"). Still useful: lines in their own way of talking (`voice.md`). **STOP: make no script, sample, style or video yet.** Present one recommendation for each step, then wait for their yes.
+- Claude recommended this order: 1 topic research (find reels that already won), 2 script, 3 visuals, 4 make and check, 5 learn from the numbers. Step 1 is done: the topics were checked against real view counts, and the new list is in `topics.md`. **The owner approved the list.** Step 2, script: the skill `viral-script` is installed. Step 3, visuals: **the look is approved** (see "Rules for every video"). Next: the script for reel 1. Still useful: lines in their own way of talking (`voice.md`). **STOP: write no script and make no video before their yes.** Present one recommendation for each step, then wait.
 - Do not bring back old work or old ideas on your own. It is in Git, commit `76efc3b`, if the owner asks for something from it.
 
 ## Topic (changed by the owner on 25 December 2026)
@@ -17,13 +17,26 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 - Claude's proposed rules for this topic, not yet approved: one reel gives one result, not a list of tools; try every tool before showing it and show the real result; say when it is free, when it costs money and what can go wrong.
 - Careful with scrapers: many sites forbid them and can block accounts, and India has privacy rules. Check the tool's rules and the law before each such reel. Never teach bulk spam or collecting private people's data.
 
+## Rules for every video (approved by the owner on 25 December 2026)
+The owner saw the test shot and said: "its a really good insight you can save it as rule for video generation, and the video that you created is really nice i like it". They also asked for it to be made faster.
+1. **Story:** it starts in the middle of the worst moment, and the last line turns the story around.
+2. **Speed:** a new picture every 2 to 3 seconds. The camera holds, makes one fast move, then holds again.
+3. **Look:** people drawn with black ink lines, inside deep places with strong light and shadow, with yellow captions. This is the look of `look-test/`.
+
+**How to make it fast.** The 5-second test shot took 9 minutes: about 2 for the idea, 3 to write the pen, the person and the room for the first time, 1.5 to find and fix faults, 2 to draw it (three full drawings, one was enough), and the rest to save and send. So:
+- Take the pen, light, captions, camera and people from `look-test/`. Build new only what the story needs: at most 2 people and 2 places in a reel. Keep each finished person and place for the next reels.
+- Finish the script and the picture for every line first. No new ideas while drawing.
+- Write all scenes, then `node render.mjs check` (about 5 seconds, one sheet with 5 small pictures per second). Fix everything in one go, and look at 2 or 3 single pictures in full size.
+- Draw the full video only once, at the end, in the background. About 4 seconds of drawing for 1 second of video.
+- Do not spend more time on faster drawing: measured, 80% of it is the 3D light, and simple tricks did not help.
+
 ## The style the owner wants (25 December 2026)
 In their words: "i want my reel to be a ZelvaStudio/shorts style(the animation, scripting, the fast visuals and video direction everything). whole story around a pain point that our hero product(github repo, software or any tool) is solving. The story starts (a very interesting and engaging story) then our hero product entry (explaining and showing our hero product) then name of our product. This is just a rough ideas what i want."
 - **The look** (YouTube channel `@ZelvaStudio`, seen in still pictures only, because `youtube.com` is blocked here): people drawn in 2D with black ink lines, flat colours and strong faces, inside deep painted places with real light, shadow and blur. One strong light, warm against blue. Yellow captions of 1 to 4 words at about 78% of the height.
 - **The pace,** measured by others: a new picture every 2 to 3 seconds. The camera holds, makes one fast move, holds again. It starts in the middle of the worst moment, and one last line turns the story around.
 - **What clashes with the owner's rules:** the free kits that copy this look use paid AI video (one says about $6.30 for 80 seconds). The owner's rule is no AI video, so do not suggest it. How Zelva itself makes the videos is not known. Zelva runs 77 to 119 seconds, ours stay under 60.
-- **Claude's recommendation:** draw it with code (Three.js, free): 2D ink people in a 3D world. Faces, hands and body movement will be simpler than Zelva's, say so. First only one test shot of about 5 seconds, without voice, to judge the look. **The owner said "Make the test shot", and it is made** (code in `look-test/`): a photographer says "थोड़ा मुस्कुराइए…", the flash goes off, and the stool is empty. Now waiting for what they think of the look. Do nothing more in this style before that. Keep the tool's name covered on screen until the end. People in the story are made up, so never call it a true story, but the pain and the tool's result are real.
-- `look-test/`: `npm install`, then `node render.mjs` (whole shot, goes to `work/look-test/`) or `node render.mjs 12,44` (single pictures). `ink.js` the pen lines, `man.js` the person, `room.js` the 3D place and light, `main.js` camera, cuts and captions. Drawing 5 seconds takes about 20 seconds here.
+- **Claude's recommendation:** draw it with code (Three.js, free): 2D ink people in a 3D world. Faces, hands and body movement will be simpler than Zelva's, say so. First only one test shot of about 5 seconds, without voice, to judge the look. **The owner said "Make the test shot", and it is made** (code in `look-test/`): a photographer says "थोड़ा मुस्कुराइए…", the flash goes off, and the stool is empty. **The owner likes it.** Keep the tool's name covered on screen until the end. People in the story are made up, so never call it a true story, but the pain and the tool's result are real.
+- `look-test/`: `npm install`, then `node render.mjs check` (one sheet of small pictures), `node render.mjs 12,44` (single pictures) or `node render.mjs` (the video). All of it goes to `work/look-test/`. `ink.js` the pen lines, `man.js` the person, `room.js` the 3D place and light, `main.js` camera, cuts and captions.
 - Take only the pace and the way of telling. Never copy Zelva's characters, stories, pictures or name.
 - Skills read, not installed: `hieudvu/beomap-lab@zelva-animated` (MIT, text only: pace, camera, story) and `mromidev/claude-animated-shorts@cartoon-3d-short` (MIT, code for ink lines, light and blur, no AI video; made for Windows, some of its files are missing, and it holds pictures from another channel that must never go into this public repository).
 
@@ -32,7 +45,7 @@ In their words: "i want my reel to be a ZelvaStudio/shorts style(the animation, 
 - **Present a recommendation first. Do not just start creating.** Show each script before recording.
 - **OpenRouter is for the voiceover only.** No AI video, no AI pictures, no other paid service, and do not suggest them. Tell the owner the voice cost before each batch.
 - **Time and tokens matter.** One reel must not take long to make.
-- **No 2D cartoon style.** Said about flat 2D without depth. The Zelva look the owner asked for later has 2D people in a deep world: get their yes on a test shot first.
+- **No flat 2D cartoon style.** Ink people in a deep 3D place with real light are fine: the owner saw the test shot and likes it.
 - The hero's face is final: `hero.png`. Do not ask for photos. Never commit photos of the owner.
 - Never ask for the Instagram login. The owner posts by hand.
 - Never write the key in a file, a command or the chat. On error 401 or 403, ask with the secure form.
