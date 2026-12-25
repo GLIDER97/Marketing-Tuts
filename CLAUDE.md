@@ -36,7 +36,7 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 - `find-skills` (`.claude/skills/`, from `vercel-labs/skills`, the owner asked for it): searches https://skills.sh for other skills. The owner allowed the site in this environment. In this container it only works like this: `NODE_USE_ENV_PROXY=1 DO_NOT_TRACK=1 npx --yes skills find <words>`. Show the owner what was found, and install a skill only after they say yes.
 
 - `outlier-pulse` (from `mohcen56/ytb-research-skills`, MIT, installed after the owner said yes): finds YouTube Shorts that beat their own channel's normal views. Its data tool is `tools/yt.py`, changed here: `python3 tools/yt.py search "<words>" --shorts --region IN --hl hi --days 90` and `python3 tools/yt.py channel @name --shorts --days 90`.
-  - The free YouTube key is a network secret of the cloud environment for the host `youtube.googleapis.com`, header `X-Goog-Api-Key`. The skill text talks about `tools/.env`: never use that. On error 400 or 403, ask with the secure form.
+  - The free YouTube key is a network secret of the cloud environment for the host `youtube.googleapis.com`, header `X-Goog-Api-Key`. The skill text talks about `tools/.env`: never use that. The secure form cannot save this header, so the owner adds the key on claude.ai, in this environment's settings under Network secrets. On error 400 or 403, ask them to check it there.
   - Free limit: 10,000 units a day. One search costs 100, one channel about 5.
   - Watching the videos (`youtube.com`) is blocked here, so the owner watches them. YouTube Shorts are a clue for Instagram, not proof.
 - The skills we read that search Instagram itself all need a paid service (Apify, ScrapeCreators, Treg), so do not suggest them.
