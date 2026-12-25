@@ -55,7 +55,7 @@ Facts found so far (read again before using):
 
 Step 1 search, 25 December 2026. Nothing installed yet, waiting for the owner's yes:
 - **Recommended: `outlier-pulse` from `mohcen56/ytb-research-skills`** (free, MIT, about 840 installs) with its tool `tools/yt.py`, which `skills add` does not copy. It finds YouTube Shorts that beat their own channel's normal views. It needs a free YouTube Data API key: ask for it with the secure form, never in the chat (the skill's own `.env` file is not needed). The host `www.googleapis.com` works from here. Watching the videos (`youtube.com`) is blocked here.
-- Every skill found that reads Instagram itself needs a paid service (Apify, ScrapeCreators, Treg and others), so do not suggest them.
+- The skills we read that search Instagram itself all need a paid service (Apify, ScrapeCreators, Treg), so do not suggest them.
 
 ## What the owner said about the old work
 - आधा दूल्हा (2D cartoon, 51 seconds): "it is a boring video", and "i dont like this 2d style video".
