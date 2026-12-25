@@ -37,7 +37,7 @@ function hand(c, side) {            // side -1: left of the picture, 1: right
 export function manClose(c, p) {
   // p: smile, talk, blink, raise (0 camera at chest, 1 at eye), press, tilt, brow, t
   // also: sad (0-1), hair (0-1, one hand smooths the hair), look [x, y] (where the eyes go), nocam (no camera and no hands)
-  // for a cover: eye (1.3 = bigger eyes), tear (0-1), plain (no small lines on the clothes)
+  // for a cover: eye (1.3 = bigger eyes), iris (.7 = small, frightened), tear (0-1), plain (no small lines on the clothes), rough (more stubble and lines in the face)
   p = { smile: 0, talk: 0, blink: 0, brow: 0, tilt: 0, press: 0, fire: 0, ...p }; const sad = p.sad || 0, hr = p.hair || 0, [lx, ly] = p.look || [0, 0];
   const camY = lerp(585, 12, p.raise), camX = lerp(0, -6, p.raise), el = p.raise;
   // ---- body
@@ -76,12 +76,13 @@ export function manClose(c, p) {
     hatch(c, 40, 296, 130, 46, 16, { a: -.7, len: 26, lw: 3.5, seed: 24 });
     hatch(c, -150, 262, 90, 60, 14, { a: -1.2, len: 12, lw: 3, color: '#7e5a6a', seed: 25 });
   } });
+  if (p.rough) { c.save(); trace(c, curve(face, true)); c.clip(); hatch(c, -176, 214, 352, 118, 120, { a: -1.1, len: 13, lw: 3.4, color: '#3b2436', seed: 31 }); hatch(c, 70, 150, 120, 150, 26, { a: -.8, len: 34, lw: 3.4, color: '#4a1c44', seed: 32 }); for (const s of [-1, 1]) for (let k = 0; k < 3; k++) ink(c, [[s * (58 + k * 6), 62 + k * 13], [s * 100, 76 + k * 13], [s * (142 - k * 8), 62 + k * 13]], 4 - k * .6, { color: '#6d2a3a' }); for (let k = 0; k < 2; k++) ink(c, [[-14 + k * 26, -64], [-10 + k * 20, -40], [-16 + k * 28, -16]], 5); c.restore(); }
   // eyes
   for (const s of [-1, 1]) {
     const x = s * 96, sq = p.smile * 9, open = 1 - p.blink; if (p.eye) { c.save(); c.translate(x, 6); c.scale(p.eye, p.eye * 1.12); c.translate(-x, -6); }
     if (open > .3) {
       shape(c, [[x - 54, 12], [x - 26, -20], [x + 14, -26], [x + 52, 6], [x + 22, 30 - sq], [x - 24, 32 - sq]], s < 0 ? '#fff6e4' : '#d9c6dd', 5, { inside: c => {
-        flat(c, Array.from({ length: 10 }, (_, i) => [x + 4 + lx + 25 * Math.cos(i * .628), 2 + ly + 25 * Math.sin(i * .628)]), '#3a1d1c');
+        flat(c, Array.from({ length: 10 }, (_, i) => [x + 4 + lx + 25 * (p.iris || 1) * Math.cos(i * .628), 2 + ly + 25 * (p.iris || 1) * Math.sin(i * .628)]), '#3a1d1c');
         flat(c, Array.from({ length: 8 }, (_, i) => [x - 6 + lx + 7.5 * Math.cos(i * .785), -8 + ly + 7.5 * Math.sin(i * .785)]), '#ffffff');
         if (p.tear) { flat(c, Array.from({ length: 8 }, (_, i) => [x + 13 + lx + 4.5 * Math.cos(i * .785), 10 + ly + 4.5 * Math.sin(i * .785)]), '#ffffff'); flat(c, [[x - 60, 20], [x - 20, 25], [x + 24, 23], [x + 60, 10], [x + 60, 50], [x - 60, 50]], 'rgba(170,225,255,.85)'); } } });
       ink(c, [[x - 60, 16], [x - 28, -22], [x + 14, -29], [x + 60, 10]], 13);
@@ -92,7 +93,7 @@ export function manClose(c, p) {
     const bi = b * 1.3 - sad * 30, bo = b * .7 + sad * 18; shape(c, [[s * 40, -56 + bi], [s * 96, -98 + b], [s * 166, -72 + bo], [s * 160, -54 + bo], [s * 98, -70 + b], [s * 46, -32 + bi]], HAIR, 5);
     for (let k = 0; k < 5; k++) ink(c, [[s * (62 + k * 20), -58 + b - (k % 3) * 6], [s * (74 + k * 20), -76 + b - (k % 2) * 6]], 4, { color: GREY });
   }
-  if (p.tear) { const d = lerp(60, 150, p.tear); flat(c, [[-150, 42], [-136, 44], [-128, d - 20], [-160, d - 20]], 'rgba(190,232,255,.75)'); shape(c, [[-144, d - 46], [-120, d + 2], [-122, d + 28], [-144, d + 40], [-166, d + 28], [-168, d + 2]], '#bfe8ff', 7, { inside: c => flat(c, [[-158, d + 2], [-148, d - 6], [-146, d + 16], [-156, d + 20]], '#ffffff') }); }
+  if (p.tear) { const d = lerp(70, 210, p.tear); flat(c, curve([[-140, 40], [-128, 44], [-120, 90], [-126, d], [-138, d + 4], [-136, 96]], true), 'rgba(200,236,255,.55)', true); shape(c, [[-131, d - 22], [-119, d + 2], [-122, d + 16], [-132, d + 21], [-142, d + 16], [-144, d + 2]], '#d9f1ff', 4, { inside: c => flat(c, [[-139, d + 2], [-133, d - 2], [-132, d + 9], [-138, d + 11]], '#ffffff') }); }
   ink(c, [[-90, -150 - p.brow * 12], [-20, -162 - p.brow * 12], [70, -148 - p.brow * 12]], 5); ink(c, [[-60, -178 - p.brow * 8], [0, -186 - p.brow * 8], [50, -178 - p.brow * 8]], 4);
   // smile creases, mouth
   const m = p.talk, sm = p.smile;

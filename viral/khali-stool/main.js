@@ -4,9 +4,10 @@ import { buildRoom, kit, sheet, LM } from '/look-test/room.js';
 import { manClose, manBack } from '/look-test/man.js';
 import { girlClose, girlBack, girlDoor, pointHand, pinchHand } from '/parts/girl.js';
 import { buildCity, PLACES } from '/parts/city.js';
+import { cover } from '/parts/cover.js';
 import { S, resetInk, rnd, lerp, ease, seg, clamp, back, ink, shape, flat, INK } from '/look-test/ink.js';
 const W = 1080, H = 1920, FPS = 30, T = await (await fetch('/work/khali-stool/time.json')).json(), L = T.lines, FRAMES = Math.round(T.end * FPS);
-await Promise.all([document.fonts.load('800 100px "Baloo 2"', 'थोड़ा “”…'), document.fonts.load('800 100px "Baloo 2"', 'HOTEL')]);
+await Promise.all([document.fonts.load('800 100px "Baloo 2"', 'थोड़ा “”…'), document.fonts.load('800 100px "Baloo 2"', 'HOTEL'), document.fonts.load('800 100px "Jost"', 'HOTEL'), document.fonts.load('800 100px "Poppins"', 'कोई90')]);
 const img = u => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = u; }), GH = await img('github.jpg'), MK = await (await fetch('pages/marks.json')).json(), PG = {}; for (const k in MK) PG[k] = await img(`pages/${k}.jpg`);
 const out = document.getElementById('c'), c = out.getContext('2d'), gl = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); gl.setSize(W, H); gl.shadowMap.enabled = true; gl.shadowMap.type = THREE.PCFShadowMap; gl.shadowMap.autoUpdate = false;
 const R = buildRoom(), C = buildCity(), cam = new THREE.PerspectiveCamera(45, W / H, .05, 80); let shadowKey = '', small = false;
@@ -107,14 +108,9 @@ export function draw(f) {
   c.globalCompositeOperation = 'soft-light'; c.globalAlpha = .15; const gx = Math.floor(rnd(f) * 200), gy = Math.floor(rnd(f + 9) * 200); for (let x = -gx; x < W; x += 512) for (let y = -gy; y < H; y += 512) c.drawImage(grain, x, y); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
   for (const [a, b, s] of T.caps) if (t >= a - .02 && t < b - .02) caption(s, t - a);
 }
-// the cover: one big face with one strong feeling, two strong colours behind it, one object that tells the story, 1 to 4 words
-window.cover = () => { now = 0; S.boil = 0; resetInk(); c.globalAlpha = 1; c.setTransform(1, 0, 0, 1, 0, 0); c.filter = 'none';
-  let g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1b3f97'); g.addColorStop(.62, '#2f6cc4'); g.addColorStop(.63, '#20336f'); g.addColorStop(1, '#141c49'); c.fillStyle = g; c.fillRect(0, 0, W, H);
-  c.filter = 'blur(13px)'; g = c.createLinearGradient(0, 0, 0, 1330); g.addColorStop(0, '#ffb86a'); g.addColorStop(1, '#ffdc8e'); flat(c, [[905, -60], [1010, -60], [1300, 1330], [640, 1330]], g, true); flat(c, Array.from({ length: 16 }, (_, i) => [930 + 330 * Math.cos(i * .3927), 1300 + 80 * Math.sin(i * .3927)]), '#ff9d4d');
-  for (const x of [-92, -40, 50, 98]) ink(c, [[930 + x * .72, 960], [930 + x * 1.25, 1300]], 24, { taper: 0, color: '#8e1f2c' }); flat(c, [[822, 905], [930, 880], [1040, 905], [1044, 950], [930, 975], [818, 950]], '#e2362f'); c.filter = 'none';
-  const s = 1.17, x = 474, y = 686; fig(d => manClose(d, { t: 0, raise: .1, sad: 1, brow: .75, smile: 0, tilt: -.035, look: [-2, 2], eye: 1.34, tear: .8, plain: true }), { x, y, s, flip: -1 });
-  at(x + 6, 1290, s * .72, -.045, c => tag(c, 1));
-  g = c.createLinearGradient(0, 1450, 0, H); g.addColorStop(0, 'rgba(16,10,44,0)'); g.addColorStop(1, 'rgba(16,10,44,.8)'); c.fillStyle = g; c.fillRect(0, 1450, W, H - 1450);
-  c.save(); c.translate(0, 1622 - 1505 * 1.1); c.translate(W / 2, 0); c.scale(1.1, 1.1); c.translate(-W / 2, 0); caption('3 महीने, 0 customer', 9); c.restore(); return out.toDataURL('image/jpeg', .93); };
+// the cover (parts/cover.js): काका in front of the wall with 90 photos of the empty stool
+const WORDS = { en: { small: 'FOR 90 DAYS', big: 'NO ONE CAME' }, hi: { small: '90 दिन तक', big: 'कोई नहीं आया', font: '"Poppins"', size: 164, sizeS: 72, narrow: .97, y: 242 } };
+window.cover = (lang = 'en') => { now = 0; S.boil = 0; resetInk(); c.globalAlpha = 1; c.setTransform(1, 0, 0, 1, 0, 0); WALL.last.rotation.z = 0;
+  cover(c, { ...WORDS[lang], side: 1, bg: () => { look([1.55, -.2, 2.5], [-.25, .12, 0], 46); paint(3.5, 'cover', WALL.sc); }, figure: d => { const s = 1.0, x = 535, y = 862; d.save(); d.translate(x, y); d.scale(-s, s); manClose(d, { t: 0, raise: .1, sad: 1, brow: .8, smile: 0, talk: .25, tilt: -.05, look: [-3, 0], eye: 1.2, iris: .74, tear: .35, rough: 1 }); d.restore(); d.save(); d.translate(x + 8, y + 566 * s); d.rotate(-.05); d.scale(s * .74, s * .74); tag(d, 1); d.restore(); } }); return out.toDataURL('image/jpeg', .93); };
 T.caps[0][0] = 0; const mini = canvas(360, 640);
 window.shot = (f, check) => { draw(f); if (!check) return out.toDataURL('image/jpeg', .95); const m = mini.getContext('2d'); m.drawImage(out, 0, 0, 360, 640); m.fillStyle = '#fff'; m.strokeStyle = '#000'; m.lineWidth = 4; m.font = 'bold 30px sans-serif'; m.strokeText((f / FPS).toFixed(1), 8, 32); m.fillText((f / FPS).toFixed(1), 8, 32); return mini.toDataURL('image/jpeg', .9); }; window.starts = SH.map(s => s[0]); window.frames_ = FRAMES; window.ready = true;

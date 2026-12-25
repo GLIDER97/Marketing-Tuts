@@ -1,3 +1,1 @@
-{ "name": "look-test", "private": true, "type": "module",
-  "description": "5-second test shot of the look: 2D ink people in a 3D world. Draw it with: node render.mjs",
-  "dependencies": { "three": "0.188.0", "@fontsource/baloo-2": "6.0.0" } }
+{"name":"look-test","private":true,"type":"module","description":"5-second test shot of the look: 2D ink people in a 3D world. Draw it with: node render.mjs","dependencies":{"@fontsource/baloo-2":"6.0.0","@fontsource/jost":"^6.0.0","@fontsource/poppins":"^6.0.0","three":"0.188.0"}}
