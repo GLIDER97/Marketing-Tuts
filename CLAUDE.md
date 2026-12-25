@@ -12,7 +12,7 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 **Lead generation and sales: practical things people can really do.** In the owner's words: "my topic is not why people buy my topic is lead generation related practical things that users can actually do for lead generation, for example telling about famous tools, github repo, claude skills, scrappers, softwares", and "practical things that someone can actually perform and can get real benefit quick".
 - **AI is the main angle:** "specially our content should be more around how AI can help in lead generation and sales".
 - For young and budding entrepreneurs. The old topic (why people buy), its mix and its 10 topics are cancelled.
-- **Still being discussed: who exactly it is for** (software and app developers, product businesses or service businesses). Claude's opinion, not yet approved: service businesses first (freelancers, small agencies, consultants, coaches, agents), about 7 of 10 reels; 2 for product sellers; 1 on a GitHub repo or Claude skill that needs no coding.
+- **Who it is for, approved by the owner ("Service first"):** service businesses first (freelancers, small agencies, consultants, coaches, agents), about 7 of 10 reels; 2 for product sellers; 1 on a GitHub repo or Claude skill that needs no coding.
 - Claude's proposed rules for this topic, not yet approved: one reel gives one result, not a list of tools; try every tool before showing it and show the real result; say when it is free, when it costs money and what can go wrong.
 - Careful with scrapers: many sites forbid them and can block accounts, and India has privacy rules. Check the tool's rules and the law before each such reel. Never teach bulk spam or collecting private people's data.
 
