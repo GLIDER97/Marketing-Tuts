@@ -9,8 +9,8 @@
 ऐसे कीजिए:
 1. GitHub पर खोजिए: awesome-claude-skills, फिर lead-research-assistant folder
 2. SKILL.md को एक folder में रखकर zip बनाइए
-3. claude.ai > Settings > Capabilities में “Code execution and file creation” on कीजिए
-4. Plugins > Add > Upload plugin (पुराने menu में: Customize > Skills > Upload a skill)
+3. claude.ai खोलिए, Settings में Capabilities पर जाइए और Code execution and file creation को on कीजिए
+4. Plugins में Add दबाइए, फिर Upload plugin चुनकर zip डालिए (पुराने menu में: Customize, फिर Skills, फिर Upload a skill)
 5. अपना काम और शहर लिखकर पूछिए: अभी किसे मेरी ज़रूरत है?
 
 Skill: github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant
@@ -25,8 +25,8 @@ Skill: github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-ass
 Claude AI में ये free skill ऐसे डालिए:
 1. GitHub पर खोजिए: awesome-claude-skills, फिर lead-research-assistant folder
 2. SKILL.md को एक folder में रखकर zip बनाइए
-3. claude.ai > Settings > Capabilities में “Code execution and file creation” on कीजिए
-4. Plugins > Add > Upload plugin (पुराने menu में: Customize > Skills > Upload a skill)
+3. claude.ai खोलिए, Settings में Capabilities पर जाइए और Code execution and file creation को on कीजिए
+4. Plugins में Add दबाइए, फिर Upload plugin चुनकर zip डालिए (पुराने menu में: Customize, फिर Skills, फिर Upload a skill)
 5. अपना काम और शहर लिखकर पूछिए: अभी किसे मेरी ज़रूरत है?
 
 ध्यान रहे: AI ग़लती करता है। नाम और तारीख़ खुद check करें, और सबको एक जैसा message न भेजें।
