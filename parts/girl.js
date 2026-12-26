@@ -59,8 +59,8 @@ export function girlDoor(c, t) {
   shape(c, [[-84, 180], [-100, 110], [-64, 40], [0, 20], [64, 40], [100, 110], [86, 180], [70, 120], [-10, 74], [-66, 120]], G.HAIR, 9, { inside: c => ink(c, [[-92, 150], [-70, 60], [0, 30], [70, 60], [92, 150]], 12, { color: R }) });
   c.restore();
 }
-// hands. The finger tip (or the pinch) is at 0,0 and the arm comes in from the lower right. who: 'girl' or 'kaka'
-const SK = { girl: [G.SKIN, G.D, G.LIT, G.DEN, G.DEN_D], kaka: ['#d9835a', '#a5506a', '#ffb877', '#f3e3c3', '#a98fae'], evening: ['#9a5a78', '#6a3a70', '#c98a96', '#a79bd0', '#6f66a8'] };
+// hands. The finger tip (or the pinch) is at 0,0 and the arm comes in from the lower right. who: 'girl', 'kaka', 'evening' (kaka at night) or 'cust'
+const SK = { girl: [G.SKIN, G.D, G.LIT, G.DEN, G.DEN_D], kaka: ['#d9835a', '#a5506a', '#ffb877', '#f3e3c3', '#a98fae'], cust: ['#cf8556', '#8f4560', '#ffbe85', '#6b4bb5', '#3f2c7e'], evening: ['#9a5a78', '#6a3a70', '#c98a96', '#a79bd0', '#6f66a8'] };
 export function pointHand(c, who) {
   const [s, d, l, sl, sd] = SK[who];
   limb(c, [[[196, 190], [420, 520], 74, 92]], s, 10); limb(c, [[[330, 392], [640, 860], 120, 150]], sl, 10); ink(c, [[218, 432], [330, 400], [424, 322]], 9); ink(c, [[238, 462], [350, 430], [444, 350]], 5, { color: sd });

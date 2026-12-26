@@ -1,0 +1,7 @@
+{
+ "flags": { "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/client-red-flags/SKILL.md", "width": 372, "from": "Recognize the classic flags.", "to": "reluctance to sign or deposit.", "mark": ["Aggressive pre-start haggling", "unrealistic timelines/expectations", "\"this'll lead to more work\" in lieu of pay"] },
+ "vague": { "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/client-red-flags/SKILL.md", "width": 330, "from": "A red-flag read", "to": "false urgency → chaos)", "mark": ["vagueness → endless revisions"] },
+ "no": { "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/client-red-flags/SKILL.md", "width": 330, "from": "A graceful decline", "to": "without burning the bridge", "mark": ["how to say no professionally without burning the bridge"] },
+ "name": { "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/client-red-flags/SKILL.md", "width": 372, "skip": 0, "from": "Client Red Flags", "to": "before you're trapped.", "mark": ["Client Red Flags"] },
+ "repo": { "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/client-red-flags/SKILL.md", "width": 372, "from": "mohitagw15856", "to": "pm-claude-skills" }
+}

@@ -49,3 +49,8 @@ def duck(m, v, amount=.62):                                       # music goes d
     e = np.abs(v); k = int(.02 * SR); e = np.convolve(e, np.ones(k) / k, 'same')[::480]; g = np.zeros(len(e)); y = 0
     for i, a in enumerate(e): a = min(1, a / .035); y += (a - y) * (.35 if a > y else .035); g[i] = y
     return m * (1 - amount * np.interp(np.arange(len(m)), np.arange(len(g)) * 480, g))
+def buzz(d=.8): t = T(d); return fade(np.tanh(3 * np.sin(2 * np.pi * 172 * t)) * (np.sin(2 * np.pi * 23 * t) > -.3) * .16 + filt(noise(d), 'band', [300, 1400]) * .05, .02, .05)   # a phone on a table
+def ping(): return put((0, bell(88, .7) * .5), (.09, bell(95, .9) * .45))                     # a message
+def slap(): return put((0, click(1500, .06, 60) * 1.1), (0, filt(noise(.12), 'low', 900) * env(.12, .001, 30) * .8))        # a photo or a paper lands
+def stamp(): return put((0, thud(64, .4) * 1.1), (0, clap() * 1.2), (.0, click(700, .09, 40)))
+def flutter(d=.35): t = T(d); return fade(filt(noise(d), 'band', [900, 5200]) * np.abs(np.sin(2 * np.pi * 17 * t)) ** 2 * (1 - t / d) * .35)

@@ -1,0 +1,21 @@
+{
+ "cast": { "story": "brian", "kaka": "bill", "girl": "jessica", "cust": "chris" },
+ "lines": [
+  { "id": "1a", "who": "story", "say": "[hushed, tense storyteller] रात के दो बजे मैसेज आया,", "cap": "रात के दो बजे/message आया,", "gap": 0.35 },
+  { "id": "1b", "who": "cust", "say": "[casual, cheerful, very sweet] बस एक छोटा सा बदलाव।", "cap": "“बस एक छोटा सा/बदलाव।”", "gap": 0.12 },
+  { "id": "1c", "who": "story", "say": "[weary, dry storyteller] ये चौंतीसवाँ था।", "cap": "ये चौंतीसवाँ था।", "gap": 0.3 },
+  { "id": "2", "who": "story", "say": "[storyteller, brisk pace, warm] काम था एक फ़ोटो का, सिर्फ़ पाँच सौ में, पर काका ख़ुश थे, कि कोई तो आया।", "cap": "काम था/एक photo का,|सिर्फ़ पाँच सौ में,|पर काका ख़ुश थे,|कि कोई तो आया।", "gap": 0.3 },
+  { "id": "3", "who": "story", "say": "[amused, fast, getting annoyed] पहले बैकग्राउंड नीला चाहिए था, फिर हरा, फिर वही नीला।", "cap": "पहले background/नीला चाहिए था,|फिर हरा,|फिर वही नीला।", "gap": 0.2 },
+  { "id": "4", "who": "story", "say": "[serious, sinking] इसी चक्कर में शादी का काम छूट गया, और पाँच सौ वाला कस्टमर, पचास हज़ार का पड़ा।", "cap": "इसी चक्कर में/शादी का काम/छूट गया,|और पाँच सौ वाला/customer,|पचास हज़ार/का पड़ा।", "gap": 0.3 },
+  { "id": "5a", "who": "story", "say": "[storyteller, low] एक लड़की ने पूछा,", "cap": "एक लड़की ने पूछा,", "gap": 0.45 },
+  { "id": "5b", "who": "girl", "say": "[curious but direct young woman] पहले दिन उसने क्या लिखा था?", "cap": "“पहले दिन उसने/क्या लिखा था?”", "gap": 0.1 },
+  { "id": "5c", "who": "story", "say": "[energetic, brisk storyteller] और वो मैसेजेस, क्लॉड ए आई की एक फ़्री स्किल को दिए।", "cap": "और वो messages|Claude AI की/एक free skill/को दिए।", "gap": 0.3 },
+  { "id": "6a", "who": "story", "say": "[amazed, building up] चार रेड फ़्लैग्स निकले,", "cap": "चार red flags/निकले,", "gap": 0.3 },
+  { "id": "6b", "who": "cust", "say": "[casual, bargaining, cheerful] थोड़ा कम करो। [pause] कल तक चाहिए। [pause] अगला काम भी आपका।", "cap": "“थोड़ा कम करो”|“कल तक चाहिए”|“अगला काम भी/आपका”", "gap": 0.15 },
+  { "id": "6c", "who": "cust", "say": "[careless, breezy] और कैसी चाहिए... बाद में बताऊँगा।", "cap": "और “कैसी चाहिए,|बाद में बताऊँगा।”", "gap": 0.2 },
+  { "id": "7", "who": "story", "say": "[knowing, impressed storyteller] चारों पहले ही दिन लिखे थे। और स्किल ने प्यार से मना करने का मैसेज भी लिखा।", "cap": "चारों पहले ही दिन/लिखे थे।|और skill ने/प्यार से मना/करने का message/भी लिखा।", "gap": 0.7 },
+  { "id": "8", "who": "story", "say": "[clear, confident] नाम है, क्लाइंट रेड फ़्लैग्स, गिटहब पर फ़्री है।", "cap": "नाम है,|Client/Red Flags,|GitHub पर/free है।", "gap": 0.3 },
+  { "id": "9", "who": "story", "say": "[warm, knowing smile] और इस बार बदलाव काका ने किया, [pause] उन्होंने कस्टमर ही बदल दिया।", "cap": "और इस बार बदलाव/काका ने किया,|उन्होंने customer/ही बदल दिया।", "gap": 0.4 }
+ ],
+ "tail": 1.5
+}
