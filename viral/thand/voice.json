@@ -1,0 +1,26 @@
+{
+ "cast": { "story": "brian", "bablu": "liam", "cust": "chris" },
+ "lines": [
+  { "id": "1a", "who": "story", "say": "[dry, amused storyteller, brisk] दिसंबर में ए सी वाले का फ़ोन बजा।", "cap": "December में/AC वाले का/phone बजा।", "gap": 0.55 },
+  { "id": "1b", "who": "bablu", "say": "[overjoyed, out of breath, hopeful] हैलो, ए सी रिपेयर!", "cap": "“हैलो,|AC repair!”", "gap": 0.2 },
+  { "id": "1c", "who": "story", "say": "[dry] जवाब आया,", "cap": "जवाब आया,", "gap": 0.2 },
+  { "id": "1d", "who": "cust", "say": "[very cheerful phone salesman] सर, लोन चाहिए?", "cap": "“Sir,|loan चाहिए?”", "gap": 0.12 },
+  { "id": "2", "who": "story", "say": "[warm, a little sad, confiding] मैं बबलू का फ़ोन हूँ। सर्दी में मुझे बस यही लोन वाला रोज़ बजाता है।", "cap": "मैं बबलू का/phone हूँ।|सर्दी में मुझे/बस यही/loan वाला/रोज़ बजाता है।", "gap": 0.6 },
+  { "id": "3a", "who": "story", "say": "[quiet, intrigued storyteller, brisk] एक रात बबलू ने मुझमें क्लॉड ए आई खोला, और एक फ़्री स्किल से पूछा,", "cap": "एक रात बबलू ने/मुझमें/Claude AI खोला,|और एक/free skill से/पूछा,", "gap": 0.35 },
+  { "id": "3b", "who": "bablu", "say": "[tired, honest whisper] मेरा कस्टमर कहाँ है?", "cap": "“मेरा customer/कहाँ है?”", "gap": 0.1 },
+  { "id": "4", "who": "story", "say": "[clear, intrigued, brisk] स्किल बोली, एक से तीन स्टार वाले रिव्यूज़ पढ़ो, दर्द वहीं लिखा है।", "cap": "Skill बोली,|“एक से तीन/star वाले/reviews पढ़ो,|दर्द वहीं/लिखा है।”", "gap": 0.35 },
+  { "id": "5", "who": "story", "say": "[storyteller, discovering something, brisk] गूगल मैप्स पर एक होटल का रिव्यू मिला, कमरा बढ़िया, बस ए सी बंद था।", "cap": "Google Maps पर/एक hotel का/review मिला,|“कमरा बढ़िया,|बस AC/बंद था।”", "gap": 0.35 },
+  { "id": "6", "who": "story", "say": "[knowing, building, brisk] गर्मी चली गई, पर वो शिकायत हर नया गेस्ट आज भी पढ़ता है।", "cap": "गर्मी चली गई,|पर वो शिकायत/हर नया guest/आज भी/पढ़ता है।", "gap": 0.3 },
+  { "id": "7", "who": "story", "say": "[clear, practical, brisk] ऐसे दस रिव्यूज़, नाम हटाकर, क्लॉड को दिए। उसने बताया, किसकी शिकायत बार-बार आई है।", "cap": "ऐसे दस reviews,|नाम हटाकर,|Claude को दिए।|उसने बताया,|किसकी शिकायत/बार-बार/आई है।", "gap": 0.35 },
+  { "id": "8a", "who": "story", "say": "[energetic, brisk] फिर मैसेज बना,", "cap": "फिर message बना,", "gap": 0.35 },
+  { "id": "8b", "who": "bablu", "say": "[polite, friendly, confident] आपके तीन गेस्ट्स ने लिखा, ए सी बंद था। ठीक हो गया, या मैं कल आऊँ?", "cap": "“आपके/तीन guests ने/लिखा,|AC बंद था।|ठीक हो गया,|या मैं/कल आऊँ?”", "gap": 0.12 },
+  { "id": "9", "who": "story", "say": "[calm, then suddenly bright] नौ होटल्स चुप रहे, दसवें ने लिखा, कल आ जाओ।", "cap": "नौ hotels/चुप रहे,|दसवें ने लिखा,|“कल आ जाओ।”", "gap": 0.45 },
+  { "id": "10", "who": "story", "say": "[clear, confident] नाम है, रिव्यू माइनिंग, गिटहब पर फ़्री है।", "cap": "नाम है,|Review Mining,|GitHub पर/free है।", "gap": 0.9 },
+  { "id": "11a", "who": "story", "say": "[playful storyteller] तभी लोन वाले ने फिर बजाया।", "cap": "तभी loan वाले ने/फिर बजाया।", "gap": 0.7 },
+  { "id": "11b", "who": "bablu", "say": "[playful, grinning, clever] लोन छोड़ो, ऑफ़िस का ए सी ठीक है?", "cap": "“Loan छोड़ो,|office का AC/ठीक है?”", "gap": 0.25 },
+  { "id": "11c", "who": "cust", "say": "[small, honest, embarrassed] नहीं।", "cap": "“नहीं।”", "gap": 1.15 },
+  { "id": "12", "who": "story", "say": "[quiet, knowing, slow storyteller] पूरे दिसंबर, कस्टमर मुझमें ही बज रहा था।", "cap": "पूरे December,|customer/मुझमें ही/बज रहा था।", "gap": 0.6 },
+  { "id": "13", "who": "story", "say": "[warm, friendly, brisk] पूरा सेटअप नीचे लिखा है। जिसका फ़ोन नहीं बजता, उसे भेजिए। और ए आई से सेल्स और बिज़नेस बढ़ाने के लिए फ़ॉलो कीजिए।", "cap": "पूरा setup/नीचे लिखा है।|जिसका phone/नहीं बजता,|उसे भेजिए।|और AI से/sales और business/बढ़ाने के लिए/follow कीजिए।", "gap": 0.7 }
+ ],
+ "tail": 0.9
+}

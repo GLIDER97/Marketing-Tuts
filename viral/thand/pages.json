@@ -26,5 +26,20 @@
   "mark": [
    "Review Mining"
   ]
+ },
+ "repo": {
+  "url": "https://github.com/shawnpang/startup-founder-skills/blob/main/skills/review-mining/SKILL.md",
+  "width": 372,
+  "from": "shawnpang",
+  "to": "startup-founder-skills"
+ },
+ "skill": {
+  "url": "https://github.com/shawnpang/startup-founder-skills/blob/main/skills/review-mining/SKILL.md",
+  "width": 372,
+  "from": "review-mining",
+  "to": "review-mining",
+  "mark": [
+   "review-mining"
+  ]
  }
 }
