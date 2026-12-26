@@ -81,7 +81,7 @@ In their words: "i want my reel to be a ZelvaStudio/shorts style(the animation, 
 - **Every reel ends with a spoken CTA, also on the screen** (the owner, 26 December 2026: "in every video there must be a ending CTA (like read caption for complete setup, share it with someone who needs it, follow us to grow your business with sales using AI, i dont want Direct message so you can avoid it)"). It comes after the last line of the story, which still turns the story around.
   - **Never ask for a direct message,** also not "comment a word and I will send it", in the video or in the texts.
   - Say "नीचे लिखा है" for the setup, because the same video goes to Instagram (caption) and YouTube (description). So the complete setup must really be in both texts.
-  - Claude's proposed line, about 6 seconds, not yet approved: "पूरा setup नीचे लिखा है। जिसे ज़रूरत है, उसे भेजिए। और AI से अपना business बढ़ाने के लिए follow कीजिए।"
+  - Claude's proposed line, about 6 seconds, not yet approved: "पूरा setup नीचे लिखा है। जिसे ज़रूरत है, उसे भेजिए। और AI से sales और business बढ़ाने के लिए follow कीजिए।" The middle part may name the person from the story (for example "जिस दोस्त से customer मोल-भाव करते हैं, उसे भेजिए"), the first and last part stay the same.
   - Reels 1 and 2 were made before this rule and have no spoken CTA. Do not change them without asking.
 - **Every reel must be entertaining. It does not have to be funny.** World-class content that really helps, with a unique POV and a whole story.
 - **Present a recommendation first. Do not just start creating.** Show each script before recording.
