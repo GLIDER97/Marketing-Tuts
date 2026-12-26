@@ -1,0 +1,144 @@
+{
+ "cast": {
+  "client": "chris",
+  "naina": "laura",
+  "papa": "george",
+  "riya": "sarah"
+ },
+ "lines": [
+  {
+   "id": "1",
+   "who": "client",
+   "say": "[cheerful, charming storyteller, then a cheeky confession] नैना को पहला क्लाइंट मिल गया। वो क्लाइंट मैं हूँ, और मैं नक़ली हूँ।",
+   "cap": "नैना को/पहला client/मिल गया।|वो client/मैं हूँ,|और मैं/नक़ली हूँ।",
+   "gap": 0.45
+  },
+  {
+   "id": "2a",
+   "who": "client",
+   "say": "[amused storyteller, brisk] पापा ने मोहल्ले में मिठाई बाँटी, और बोले,",
+   "cap": "पापा ने/मोहल्ले में/मिठाई बाँटी,|और बोले,",
+   "gap": 0.35
+  },
+  {
+   "id": "2b",
+   "who": "papa",
+   "say": "[proud Indian father, loud and happy] संडे को उसे घर बुलाओ!",
+   "cap": "“Sunday को उसे/घर बुलाओ।”",
+   "gap": 0.12
+  },
+  {
+   "id": "3",
+   "who": "client",
+   "say": "[amused, then dry] नैना ने अनडू दबाया, पर झूठ का अनडू नहीं होता।",
+   "cap": "नैना ने/undo दबाया,|पर झूठ का/undo नहीं होता।",
+   "gap": 0.45
+  },
+  {
+   "id": "4a",
+   "who": "client",
+   "say": "[storyteller, softer, brisk] उसने बीस जगह लिखा था,",
+   "cap": "उसने बीस जगह/लिखा था,",
+   "gap": 0.4
+  },
+  {
+   "id": "4b",
+   "who": "naina",
+   "say": "[young woman, shy, pleading] सर, फ़्रेशर हूँ, एक मौका दे दीजिए।",
+   "cap": "“Sir,|fresher हूँ,|एक मौका/दे दीजिए।”",
+   "gap": 0.1
+  },
+  {
+   "id": "4c",
+   "who": "client",
+   "say": "[flat, dry] सब चुप।",
+   "cap": "सब चुप।",
+   "gap": 0.5
+  },
+  {
+   "id": "5",
+   "who": "client",
+   "say": "[intrigued storyteller, brisk] क्लॉड ए आई की एक फ़्री स्किल ने मैसेज पढ़ा, और बोली, नए होने की माफ़ी मत माँगो।",
+   "cap": "Claude AI की/एक free skill ने/message पढ़ा,|और बोली,|“नए होने की/माफ़ी मत माँगो।”",
+   "gap": 0.4
+  },
+  {
+   "id": "6",
+   "who": "client",
+   "say": "[clear, practical, brisk] पहले काम दिखाओ। अपना बनाया हुआ भी चलेगा, बस झूठ मत लिखो।",
+   "cap": "“पहले काम/दिखाओ।|अपना बनाया/हुआ भी चलेगा,|बस झूठ/मत लिखो।”",
+   "gap": 0.25
+  },
+  {
+   "id": "7",
+   "who": "client",
+   "say": "[storyteller, brisk] एक मेकअप आर्टिस्ट को बिफ़ोर आफ़्टर रील्स का एडिटर चाहिए था, और सैंपल।",
+   "cap": "एक makeup artist को/before-after reels का/editor चाहिए था,|और sample।",
+   "gap": 0.35
+  },
+  {
+   "id": "8",
+   "who": "client",
+   "say": "[quiet, then surprised and proud] नैना के पास एक ही सैंपल था, मैं!",
+   "cap": "नैना के पास/एक ही sample था,|मैं।",
+   "gap": 0.4
+  },
+  {
+   "id": "9a",
+   "who": "client",
+   "say": "[storyteller, brisk] उसने लिखा,",
+   "cap": "उसने लिखा,",
+   "gap": 0.35
+  },
+  {
+   "id": "9b",
+   "who": "naina",
+   "say": "[young woman, honest, calm and confident, a small smile] क्लाइंट नक़ली है, पर एडिटिंग मेरी है। पहली बिफ़ोर आफ़्टर रील कब चाहिए?",
+   "cap": "“Client नक़ली है,|पर editing/मेरी है।|पहली before-after/reel कब चाहिए?”",
+   "gap": 0.1
+  },
+  {
+   "id": "10",
+   "who": "client",
+   "say": "[amused storyteller, building] संडे को मैं गत्ते का बनकर खाने बैठा, तभी घंटी बजी।",
+   "cap": "Sunday को मैं/गत्ते का बनकर/खाने बैठा,|तभी घंटी बजी।",
+   "gap": 0.5
+  },
+  {
+   "id": "11a",
+   "who": "client",
+   "say": "[hushed, tense] मेकअप आर्टिस्ट बोली,",
+   "cap": "Makeup artist/बोली,",
+   "gap": 0.6
+  },
+  {
+   "id": "11b",
+   "who": "riya",
+   "say": "[confident young woman, curious, then delighted] ये नक़ली क्लाइंट किसने बनाया? मुझे वही एडिटर चाहिए।",
+   "cap": "“ये नक़ली client/किसने बनाया?|मुझे वही/editor चाहिए।”",
+   "gap": 0.12
+  },
+  {
+   "id": "12",
+   "who": "client",
+   "say": "[clear, confident] स्किल का नाम है, अपवर्क प्रपोज़ल राइटर, गिटहब पर फ़्री है।",
+   "cap": "Skill का नाम है,|Upwork Proposal/Writer,|GitHub पर/free है।",
+   "gap": 1.0
+  },
+  {
+   "id": "13",
+   "who": "client",
+   "say": "[quiet, warm, a little moved, slow] फिर नैना ने मुझे डिलीट कर दिया। मैं नक़ली था, पर मुझे बनाने वाला हुनर असली था।",
+   "cap": "फिर नैना ने/मुझे delete/कर दिया।|मैं नक़ली था,|पर मुझे/बनाने वाला/हुनर असली था।",
+   "gap": 0.6
+  },
+  {
+   "id": "14",
+   "who": "client",
+   "say": "[warm, friendly, brisk] पूरा सेटअप नीचे लिखा है। जिसे पहला काम चाहिए, उसे भेजिए। और ए आई से सेल्स और बिज़नेस बढ़ाने के लिए फ़ॉलो कीजिए।",
+   "cap": "पूरा setup/नीचे लिखा है।|जिसे पहला/काम चाहिए,|उसे भेजिए।|और AI से/sales और business/बढ़ाने के लिए/follow कीजिए।",
+   "gap": 0.9
+  }
+ ],
+ "tail": 0.9
+}
