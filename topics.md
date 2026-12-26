@@ -15,7 +15,7 @@
 | 9 | An AI advertisement video for your own shop | Product | 474,251 (13x) https://youtube.com/shorts/-obarwuwfrE | Good |
 | 10 | 4 levels of using Claude, for sales | Service | 345,005 (595x) https://youtube.com/shorts/D43pOTW_JAI | Strong format |
 
-**Used so far:** reel 1 = topic 1, reel 2 = topic 3, reel 3 = topic 7, reel 4 = topic 2. Reel 4 asks the proven question of topic 2, but its trick (bad reviews show who needs you) is from the list below, so it is a test: watch its numbers.
+**Used so far:** reel 1 = topic 1, reel 2 = topic 3, reel 3 = topic 7, reel 4 = topic 2, reel 5 = topic 6. Reel 4 asks the proven question of topic 2, but its trick (bad reviews show who needs you) is from the list below, so it is a test: watch its numbers.
 
 Taken out for now, because no good proof was found (untested, not proven bad): bad reviews are leads, people who already pay for ads, know the client before the call, proposal in 10 minutes, sell 50 not 1. Hiring posts moved into number 6.
 
