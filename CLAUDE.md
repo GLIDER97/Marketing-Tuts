@@ -46,7 +46,7 @@ The owner saw the test shot and said: "its a really good insight you can save it
 
 **Real minutes of reel 3** (77 seconds long, measured): about 15 minutes from the owner's yes to the checked reel with cover, title and descriptions. Voice 0.6, new person, room and things and the page screenshots 4.7 (again the slowest step), all scenes 1.8, looking and fixing 3.1, film 2.9 (sound, texts and notes were made in the same minutes), joining, cover and checks 2. Voice about 11 cents. The film was drawn only once.
 
-**Real minutes of reel 4** (78 seconds long, measured): about 18 minutes from the owner's yes to the checked reel with cover, title and descriptions. Voice 0.2, new people, places and things with the plan of all shots 7.6 (again the slowest step: 3 new people and 2 new places), all scenes 2.4, looking and fixing 2.9, film 2 (sound and texts were made in the same minutes), joining and checks 3. Voice about 12 cents. The film was drawn only once.
+**Real minutes of reel 4** (78 seconds long, measured): about 16 minutes from the owner's yes to the checked reel with cover, title and descriptions. Voice 0.2, new people, places and things with the plan of all shots 7.6 (again the slowest step: 3 new people and 2 new places), all scenes 2.4, looking and fixing 2.9, film 2 (sound and texts were made in the same minutes), joining and checks 1.2. Voice about 12 cents. The film was drawn only once.
 
 **After every reel, so the next one is faster** (the owner asked if the time will improve; Claude does not train itself, only what is saved here carries over):
 1. Keep every finished person, place, movement, camera move and sound as a part that can be used again.
