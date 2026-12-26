@@ -41,7 +41,7 @@ The owner saw the test shot and said: "its a really good insight you can save it
 
 **Real minutes of reel 1:** 20 minutes from the owner's yes to the checked draft, 2 of them for one film drawing (it was drawn twice, because of one bounce). Voice about 9 cents. By feeling, not measured: the slowest part was drawing new people, places and hands for the first time. 
 
-**Real minutes of reel 2** (measured, `date` at every step): about 14 minutes from the owner's yes to the checked reel with cover, title and description. Voice 0.6, new people and things and the page screenshots 4.2 (the slowest step), all scenes 2.8, fixing 1.6, film 2.5 (sound and cover were made in the same minutes), checks 2. Voice about 8.5 cents. The film was drawn only once.
+**Real minutes of reel 2** (measured, `date` at every step): about 13 minutes from the owner's yes to the checked reel with cover, title and description. Voice 0.6, new people and things and the page screenshots 4.2 (the slowest step), all scenes 2.8, fixing 1.6, film 2.5 (sound and cover were made in the same minutes), checks 1. Voice about 8.5 cents. The film was drawn only once.
 
 **After every reel, so the next one is faster** (the owner asked if the time will improve; Claude does not train itself, only what is saved here carries over):
 1. Keep every finished person, place, movement, camera move and sound as a part that can be used again.
