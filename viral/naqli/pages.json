@@ -1,0 +1,44 @@
+{
+ "sorry": {
+  "url": "https://github.com/abullaisi/upwork-skills/blob/main/upwork-proposal-writer/SKILL.md",
+  "width": 372,
+  "from": "And never apologize for being new;",
+  "to": "spend the rest of the sentence",
+  "mark": [
+   "never apologize for being new"
+  ]
+ },
+ "own": {
+  "url": "https://github.com/abullaisi/upwork-skills/blob/main/upwork-proposal-writer/SKILL.md",
+  "width": 372,
+  "from": "the relevant outcome can come from",
+  "to": "or personal project",
+  "mark": [
+   "personal project"
+  ]
+ },
+ "lie": {
+  "url": "https://github.com/abullaisi/upwork-skills/blob/main/upwork-proposal-writer/SKILL.md",
+  "width": 372,
+  "from": "Never imply Upwork experience",
+  "to": "does not exist",
+  "mark": [
+   "Never imply"
+  ]
+ },
+ "name": {
+  "url": "https://github.com/abullaisi/upwork-skills/blob/main/upwork-proposal-writer/SKILL.md",
+  "width": 372,
+  "from": "Upwork Proposal Writer",
+  "to": "Draft proposals the way",
+  "mark": [
+   "Upwork Proposal Writer"
+  ]
+ },
+ "repo": {
+  "url": "https://github.com/abullaisi/upwork-skills/blob/main/upwork-proposal-writer/SKILL.md",
+  "width": 372,
+  "from": "abullaisi",
+  "to": "upwork-skills"
+ }
+}

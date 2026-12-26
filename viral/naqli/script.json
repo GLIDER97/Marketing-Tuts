@@ -1,0 +1,138 @@
+{
+ "title": "उसने अपना पहला client नक़ली क्यों बनाया? 😳",
+ "language": "hi",
+ "label": "पहला client नक़ली है",
+ "lead": "Hook 1: a family claps for a client who says himself that he is fake. Everybody wants to know how long this lie can live, and the last line turns it around.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "It happened to me",
+   "label": "पहला client नक़ली है",
+   "say": "नैना को पहला client मिल गया। वो client मैं हूँ, और मैं नक़ली हूँ।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "Experience के बिना पहला काम?",
+   "say": "काम के लिए experience चाहिए, और experience के लिए काम। तो पहला काम कैसे मिले?"
+  },
+  {
+   "shape": "I'll prove it",
+   "label": "“Fresher हूँ” मत लिखिए",
+   "say": "“मैं fresher हूँ” लिखना आज ही बंद कीजिए।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "client",
+   "say": "नैना को पहला *client* मिल गया। वो client मैं हूँ, और मैं *नक़ली* हूँ।",
+   "scene": "A living room in the evening. On the TV the smiling man shakes Naina's hand and gives her money, the family claps, dark from behind. PAUSE sign, everything stops. Only the man on the TV moves and speaks to us. His picture flickers: behind him a green bed sheet with clothes pegs, he is a cut-out photo."
+  },
+  {
+   "id": "b2",
+   "who": "client, Papa",
+   "say": "पापा ने मोहल्ले में *मिठाई* बाँटी, और बोले, “Sunday को उसे घर बुलाओ।”",
+   "scene": "PLAY. Papa, huge proud smile, throws laddoos into a row of waiting hands. Then he points straight at the TV. Naina's smile freezes. A calendar: Sunday, red circle."
+  },
+  {
+   "id": "b3",
+   "who": "client",
+   "say": "नैना ने *undo* दबाया, पर झूठ का undo नहीं होता।",
+   "scene": "Her finger hits two keys. The film runs backwards: laddoos fly from the mouths back into the box, the hands go down. Then it snaps forward again: all laddoos eaten, Papa licks his fingers."
+  },
+  {
+   "id": "b4",
+   "who": "client, Naina",
+   "say": "उसने बीस जगह लिखा था, “Sir, *fresher* हूँ, एक मौका दे दीजिए।” सब चुप।",
+   "scene": "REWIND sign, date runs back. Night, her room: laptop light, green bed sheet on a rope. Twenty copies of the same message fly out like paper planes and all land in one dust bin."
+  },
+  {
+   "id": "b5",
+   "who": "client",
+   "say": "Claude AI की एक free *skill* ने message पढ़ा, और बोली, “नए होने की *माफ़ी* मत माँगो।”",
+   "scene": "The message lies on the desk like a film strip. A blade cuts out the words 'fresher हूँ' and 'एक मौका'. Real page with yellow marker: never apologize for being new. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b6",
+   "who": "client",
+   "say": "“पहले काम *दिखाओ*। अपना बनाया हुआ भी चलेगा, बस झूठ मत लिखो।”",
+   "scene": "Three film clips snap into their places on a timeline: 1 काम दिखाओ, 2 उसकी ज़रूरत लिखो, 3 सवाल पूछो. Real page with marker on 'personal project'. On 'झूठ' the smiling man on the green sheet looks away."
+  },
+  {
+   "id": "b7",
+   "who": "client",
+   "say": "एक makeup artist को *before-after* reels का editor चाहिए था, और sample।",
+   "scene": "Riya's post on a phone, her photo with the two brushes in her bun. Marker on 'before-after' and 'samples'. Small text: खोजिए, video editor चाहिए."
+  },
+  {
+   "id": "b8",
+   "who": "client",
+   "say": "नैना के पास एक ही *sample* था, मैं।",
+   "scene": "Naina opens her folder. One single file in it. Zoom: the smiling man sits inside, looks left, looks right, points at himself."
+  },
+  {
+   "id": "b9",
+   "who": "Naina",
+   "say": "उसने लिखा, “Client *नक़ली* है, पर editing मेरी है। पहली before-after reel कब चाहिए?”",
+   "scene": "The message grows line by line, each line gets its number 1, 2, 3 from the timeline. Before and after in one picture: left the flat photo on the bed sheet, right the living man in an office. Send. Small text: ये message लिख लीजिए."
+  },
+  {
+   "id": "b10",
+   "who": "client",
+   "say": "Sunday को मैं *गत्ते* का बनकर खाने बैठा, तभी घंटी बजी।",
+   "scene": "The dinner table. A flat cardboard man with the same smile on the chair, Papa puts a third roti on his plate. Naina hides behind her hands. A puff of wind, the cardboard man falls into the dal. The bell rings, all freeze."
+  },
+  {
+   "id": "b11",
+   "who": "client, Riya",
+   "say": "Makeup artist बोली, “ये नक़ली client किसने बनाया? मुझे वही *editor* चाहिए।”",
+   "scene": "The door opens, warm light, Riya with her phone, the fake man on its screen. Papa looks at Riya, at the cardboard man, at Naina. Naina slowly lifts one finger. Papa's mouth falls open, a laddoo falls out."
+  },
+  {
+   "id": "b12",
+   "who": "client",
+   "say": "Skill का नाम है, *Upwork Proposal Writer*, GitHub पर free है।",
+   "scene": "The black bar is cut away with the blade. The real GitHub page, big name, yellow marker. Small text: proposal = काम माँगने वाला message. पूरे steps नीचे लिखे हैं."
+  },
+  {
+   "id": "b13",
+   "who": "client",
+   "say": "फिर नैना ने मुझे *delete* कर दिया। मैं नक़ली था, पर मुझे बनाने वाला हुनर *असली* था।",
+   "scene": "Night, her room. She takes the bed sheet from the rope. The mouse waits over Delete, the man nods to her and lets go of his smile for the first time. Click, he turns into small squares of light. Behind them a new folder: असली clients, and Naina's real smile."
+  },
+  {
+   "id": "b14",
+   "who": "client",
+   "say": "पूरा setup नीचे लिखा है। जिसे पहला काम चाहिए, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "UNDO sign, the squares fly back together, the man is back and shrugs. He points down to the text. Naina and Papa share the last laddoo. Name on the TV: @vipulsingh_ai. Papa puts a roti on the cardboard man's plate, the cardboard man winks."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "The skill tells people without a track record: never apologize for being new, and never imply experience that does not exist",
+   "where": "https://github.com/abullaisi/upwork-skills/blob/main/upwork-proposal-writer/SKILL.md (Move 1, no-history variant), read 2026-12-26"
+  },
+  {
+   "claim": "The proof can come from any client, employer, or personal project, and it comes before any pitch",
+   "where": "same page, no-history variant and Move 2, read 2026-12-26"
+  },
+  {
+   "claim": "Free: MIT license, one text file",
+   "where": "https://github.com/abullaisi/upwork-skills/blob/main/LICENSE, read 2026-12-26"
+  },
+  {
+   "claim": "A makeup studio really looked for an editor and asked for before and after shots and close-ups",
+   "where": "https://www.freelancer.com/projects/video-post-editing/makeup-studio-video-editor, seen as a search result only, 2026-12-26"
+  },
+  {
+   "claim": "Such clients really ask for samples ('two or three relevant examples of your best work')",
+   "where": "https://www.freelancer.co.ro/projects/adobe-premiere-pro/Creative-Instagram-Reels-Editor-for, seen as a search result only, 2026-12-26"
+  },
+  {
+   "claim": "Fake clients ask for a free sample edit and then disappear",
+   "where": "https://www.freepressjournal.in/education/were-hiring-but-it-was-scam-dehradun-video-editor-shares-how-he-got-ghosted-check-viral-post, seen as a search result only, 2026-12-26"
+  }
+ ]
+}
