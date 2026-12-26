@@ -1,0 +1,107 @@
+{
+  "title": "वो December में AC ठीक करने क्यों गया? 🥶",
+  "language": "hi",
+  "label": "December में AC वाले का phone",
+  "lead": "Hook 1: AC and December do not fit together, everyone knows this call, and the last line of the story shows that this call was the customer.",
+  "style": {
+    "accent": "#FFCF33"
+  },
+  "hooks": [
+    {
+      "shape": "Instant recognition",
+      "label": "December में AC वाले का phone",
+      "say": "December में AC वाले का phone बजा। “हैलो, AC repair!” जवाब आया, “Sir, loan चाहिए?”"
+    },
+    {
+      "shape": "The question nobody asked",
+      "label": "सर्दी में AC वाला क्या करे?",
+      "say": "सर्दी में AC ठीक करने वाले का घर कैसे चलता है?"
+    },
+    {
+      "shape": "The object truth",
+      "label": "1 star में छुपा customer",
+      "say": "Hotel के सबसे ख़राब review में किसी का customer छुपा होता है।"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b1",
+      "say": "December में AC वाले का phone बजा। “हैलो, AC repair!” जवाब आया, “Sir, *loan* चाहिए?”",
+      "scene": "Foggy blue night, a small AC repair shop with one bulb. A phone shakes and lights up on a cold AC. Bablu in a monkey cap and muffler jumps at it with a huge smile. Fast cut: the smiling customer with a headset, in shirt sleeves, fans himself with loan papers (the clue). Bablu's smile freezes, his breath is a white cloud."
+    },
+    {
+      "id": "b2",
+      "say": "मैं बबलू का *phone* हूँ। सर्दी में मुझे बस यही loan वाला रोज़ बजाता है।",
+      "scene": "Seen from the phone on the table: Bablu's sad face looks down into the camera. The scooter outside is covered with a cloth, a spider sits on the toolbox. The phone lights up three times, every time the same smile."
+    },
+    {
+      "id": "b3",
+      "say": "एक रात बबलू ने मुझमें Claude AI खोला, और एक free *skill* से पूछा, “मेरा customer *कहाँ* है?”",
+      "scene": "Under a blanket, only the phone lights his face. A paper with a black bar over the skill's name flies into the phone. Small text: skill = AI को काम सिखाने वाली file."
+    },
+    {
+      "id": "b4",
+      "say": "Skill बोली, “एक से तीन *star* वाले reviews पढ़ो, दर्द वहीं लिखा है।”",
+      "scene": "Five gold stars hang in the dark, four fall down and break, the one that stays begins to glow. The real page, marked: gather 1-3 star reviews (pain points)."
+    },
+    {
+      "id": "b5",
+      "say": "Google Maps पर एक hotel का review मिला, “कमरा बढ़िया, बस *AC* बंद था।”",
+      "scene": "Bablu's finger on the phone, paper reviews fly past, one stops. We fall into it: a hotel room in the heat of May, a guest melts on the bed, the AC above him is dead. On the review: the month May. Small text: खोज में लिखिए, AC."
+    },
+    {
+      "id": "b6",
+      "say": "गर्मी चली गई, पर वो शिकायत हर नया guest *आज* भी पढ़ता है।",
+      "scene": "The same room, the light turns from hot orange to cold blue, the review stays stuck on the door. A new guest with a suitcase reads it, turns around and leaves. The hotel owner sees it."
+    },
+    {
+      "id": "b7",
+      "say": "ऐसे दस reviews, नाम हटाकर, Claude को दिए। उसने बताया, किसकी शिकायत *बार-बार* आई है।",
+      "scene": "Ten papers on the table, a black marker covers the names. They sort themselves into piles, one pile grows higher than the others. The real page, marked: how many reviews mention it."
+    },
+    {
+      "id": "b8",
+      "say": "फिर message बना, “आपके तीन guests ने लिखा, AC बंद था। ठीक हो गया, या मैं *कल* आऊँ?”",
+      "scene": "The words AC बंद था jump from the review into the message on the phone. The real page, marked: in the user's own words. The message stands big. Small texts: guest के ही शब्द, then ये message लिख लीजिए."
+    },
+    {
+      "id": "b9",
+      "say": "नौ hotels चुप रहे, दसवें ने लिखा, “कल *आ* जाओ।”",
+      "scene": "Ten hotel windows in the city, nine go dark one by one, the tenth lights up. The cloth flies off the scooter, it shoots into the fog. Small text: हर कोई जवाब नहीं देगा."
+    },
+    {
+      "id": "b10",
+      "say": "नाम है, *Review* *Mining*, GitHub पर free है।",
+      "scene": "The black bar flies off the name on the real page: Review Mining. Small texts: GitHub पर free, पूरे steps नीचे लिखे हैं."
+    },
+    {
+      "id": "b11",
+      "say": "तभी loan वाले ने फिर बजाया। बबलू बोला, “Loan छोड़ो, office का AC *ठीक* है?” जवाब आया, “नहीं।”",
+      "scene": "Bablu on the ladder, both hands in an AC, the phone rings. Split picture: the smiling man fans himself, sweat runs down, for the first time his smile goes away. Behind him the office AC drips into a bucket: it was in the first picture too."
+    },
+    {
+      "id": "b12",
+      "say": "पूरे December, customer *मुझमें* ही बज रहा था।",
+      "scene": "From the phone's side again: Bablu looks straight into the camera, understands, and starts to laugh. The camera falls back: the phone in his hand rings and rings, full of light, in the blue fog."
+    },
+    {
+      "id": "b13",
+      "say": "पूरा setup *नीचे* लिखा है। जिसका phone नहीं बजता, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+      "scene": "Bablu on his scooter, full light, a paper with पूरा setup and an arrow down, then a silent phone flies to a friend and begins to ring, then the smiling man in the back seat with his papers and @vipulsingh_ai on the toolbox."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Hotel guests write public complaints that the AC did not work, also in winter months",
+      "where": "https://www.trip.com/hotels/jaipur-hotel-detail-6542470/hotel-jaipur-ashok/review.html (January 2026) and https://www.trip.com/hotels/jaipur-hotel-detail-773957/laxmi-palace-heritage-boutique-hotel/review.html (February 2026), read as search results on 2026-12-26"
+    },
+    {
+      "claim": "Collect 1-3 star reviews, count how many mention the pain, keep the user's own words",
+      "where": "https://github.com/shawnpang/startup-founder-skills/blob/main/skills/review-mining/SKILL.md, read in full on 2026-12-26"
+    },
+    {
+      "claim": "Winter is the time of least demand for ACs",
+      "where": "https://daikinindia.com, search result on 2026-12-26: least demand usually from December to February"
+    }
+  ]
+}
