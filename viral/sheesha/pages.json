@@ -1,7 +1,7 @@
 {
  "two": {
   "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-objection-handling/SKILL.md",
-  "width": 372,
+  "width": 300,
   "from": "Triage first",
   "to": "opposite responses",
   "mark": [
@@ -40,6 +40,24 @@
   "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-objection-handling/SKILL.md",
   "width": 372,
   "from": "Objection Handling",
-  "to": "disqualified."
+  "to": "disqualified.",
+  "mark": [
+   "Objection Handling"
+  ]
+ },
+ "repo": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-objection-handling/SKILL.md",
+  "width": 372,
+  "from": "mbfinotti",
+  "to": "sales-skills"
+ },
+ "skill": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-objection-handling/SKILL.md",
+  "width": 372,
+  "from": "sales-objection-handling",
+  "to": "sales-objection-handling",
+  "mark": [
+   "sales-objection-handling"
+  ]
  }
 }

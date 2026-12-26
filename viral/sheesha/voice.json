@@ -1,0 +1,26 @@
+{
+ "cast": { "story": "brian", "riya": "sarah", "cust": "chris" },
+ "lines": [
+  { "id": "1a", "who": "riya", "say": "[young woman practising, sweet but nervous] ब्राइडल मेकअप, पंद्रह हज़ार।", "cap": "“Bridal makeup,|पंद्रह हज़ार।”", "gap": 0.3 },
+  { "id": "1b", "who": "story", "say": "[hushed, eerie storyteller] और शीशे ने जवाब दिया,", "cap": "और शीशे ने/जवाब दिया,", "gap": 0.2 },
+  { "id": "1c", "who": "riya", "say": "[cold, mocking, slow] महंगा है।", "cap": "“महंगा है।”", "gap": 0.3 },
+  { "id": "2", "who": "story", "say": "[storyteller, brisk, warm] रिया रोज़ शीशे को दाम बताती है, क्योंकि कस्टमर के सामने आवाज़ काँपती है।", "cap": "रिया रोज़/शीशे को/दाम बताती है,|क्योंकि customer/के सामने/आवाज़ काँपती है।", "gap": 0.45 },
+  { "id": "3", "who": "story", "say": "[storyteller, brisk, then sinking] कल कस्टमर ने यही कहा, तो रिया ने पाँच हज़ार घटा दिए, फिर भी वो चला गया।", "cap": "कल customer ने/यही कहा,|तो रिया ने/पाँच हज़ार/घटा दिए,|फिर भी वो/चला गया।", "gap": 0.25 },
+  { "id": "4a", "who": "story", "say": "[energetic, brisk storyteller] रात को उसने क्लॉड ए आई की एक फ़्री स्किल से पूछा,", "cap": "रात को उसने/Claude AI की/एक free skill/से पूछा,", "gap": 0.35 },
+  { "id": "4b", "who": "riya", "say": "[tired, honest question] महंगा बोले, तो क्या कहूँ?", "cap": "“महंगा बोले,|तो क्या कहूँ?”", "gap": 0.1 },
+  { "id": "5", "who": "story", "say": "[intrigued storyteller, brisk] महंगा है, के दो मतलब निकले। या बजट कम है, या काम पर यक़ीन नहीं।", "cap": "“महंगा है”/के दो मतलब/निकले।|या budget कम है,|या काम पर/यक़ीन नहीं।", "gap": 0.35 },
+  { "id": "6a", "who": "story", "say": "[clear, important] दाम घटाने से पहले पूछो,", "cap": "दाम घटाने से/पहले पूछो,", "gap": 0.25 },
+  { "id": "6b", "who": "riya", "say": "[calm, friendly, curious] बजट की बात है, या काम पर कोई डाउट है?", "cap": "“Budget की बात है,|या काम पर/कोई doubt है?”", "gap": 0.1 },
+  { "id": "7", "who": "story", "say": "[clear, practical, brisk] बजट कम है, तो काम छोटा करो। डाउट है, तो वैसा ही पुराना काम दिखाओ।", "cap": "Budget कम है,|तो काम/छोटा करो।|Doubt है,|तो वैसा ही/पुराना काम/दिखाओ।", "gap": 0.35 },
+  { "id": "8a", "who": "story", "say": "[playful storyteller] फिर क्लॉड से कहा,", "cap": "फिर Claude से कहा,", "gap": 0.35 },
+  { "id": "8b", "who": "riya", "say": "[determined, a little playful] अब तुम कस्टमर बनो, और मोल-भाव करो।", "cap": "“अब तुम/customer बनो,|और मोल-भाव/करो।”", "gap": 0.1 },
+  { "id": "9a", "who": "story", "say": "[storyteller, building tension] अगले दिन वो छाता लेने लौटा, और फिर बोला,", "cap": "अगले दिन वो/छाता लेने लौटा,|और फिर बोला,", "gap": 0.6 },
+  { "id": "9b", "who": "cust", "say": "[cheerful, casual] महंगा है।", "cap": "“महंगा है।”", "gap": 0.1 },
+  { "id": "10a", "who": "story", "say": "[calm storyteller] रिया ने वही सवाल पूछा, तो बोला,", "cap": "रिया ने वही/सवाल पूछा,|तो बोला,", "gap": 0.65 },
+  { "id": "10b", "who": "cust", "say": "[suddenly quiet, honest, a little shy] बजट तो है, डर है, कि फ़ोटो कैसी आएगी।", "cap": "“Budget तो है,|डर है,|कि photo/कैसी आएगी।”", "gap": 0.15 },
+  { "id": "11", "who": "story", "say": "[clear, confident] नाम है, सेल्स ऑब्जेक्शन हैंडलिंग, गिटहब पर फ़्री है।", "cap": "नाम है,|Sales Objection/Handling,|GitHub पर/free है।", "gap": 1.1 },
+  { "id": "12", "who": "story", "say": "[quiet, knowing storyteller] और शीशे में कस्टमर कभी था ही नहीं, [pause] महंगा है, रिया ख़ुद से बोल रही थी।", "cap": "और शीशे में/customer कभी/था ही नहीं,|“महंगा है”|रिया ख़ुद से/बोल रही थी।", "gap": 0.4 },
+  { "id": "13", "who": "story", "say": "[warm, friendly, brisk] पूरा सेटअप नीचे लिखा है। जिसे ज़रूरत है, उसे भेजिए। और ए आई से सेल्स और बिज़नेस बढ़ाने के लिए फ़ॉलो कीजिए।", "cap": "पूरा setup/नीचे लिखा है।|जिसे ज़रूरत है,|उसे भेजिए।|और AI से/sales और business/बढ़ाने के लिए/follow कीजिए।", "gap": 0.7 }
+ ],
+ "tail": 0.9
+}
