@@ -9,10 +9,13 @@ The owner's rule (26 December 2026): every reel gets a fresh and unique story wi
 | The cheap customer | violet blazer, yellow shirt, shiny hair, always the same big smile | talks, winks, looks away, also as a photo print in 8 colours | `parts/customer.js` | reel 2 |
 | Bride and groom | red lehenga, cream sherwani, red turban | stand, smile, dark in a door | `parts/customer.js` | reel 2 |
 
+## Businesses used
+Every reel is told from the side of a different service or freelance business. Used: photo studio (reels 1 and 2).
+
 Voices: काका `bill`, student `jessica`, cheap customer `chris`, storyteller `brian`.
 
 ## For every new script
-1. Main person: someone new, with their own work, place, look, voice and problem. काका and the student had two reels, so they rest unless the owner asks for them.
+1. Main person: someone new, from a business that is not in the list above, with their own work, place, look, voice and problem. काका and the student had two reels, so they rest unless the owner asks for them.
 2. A saved character may play a small part, if it fits the story.
 3. Name the characters under the script (new or saved), so the owner says yes to them together with the script. Draw only after that yes.
-4. After the reel, add the new character to this list: look, what it can do, file, voice, reel.
+4. After the reel, add the new character to this list (look, what it can do, file, voice, reel) and the business to "Businesses used".

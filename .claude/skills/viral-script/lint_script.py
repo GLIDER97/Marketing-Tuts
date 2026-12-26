@@ -134,8 +134,8 @@ def main():
     if label and len(label.split()) > 8:
         report("LOOK", "script", f"Label is {len(label.split())} words. A muted viewer reads about 6 at a glance.")
     total = sum(len(b.get("say", "").replace("*", "").split()) / rate + 0.15 for b in beats)
-    if total > 60:
-        report("LOOK", "script", f"About {total:.0f} s long. Over 60 s, most stories should lose a beat.")
+    if total > 80:
+        report("LOOK", "script", f"About {total:.0f} s long. The owner's limit is 80 s, with the ending CTA.")
     print(f"\nAbout {total:.0f} s. {fixes} to fix, {looks} to look at.")
     sys.exit(1 if fixes else 0)
 

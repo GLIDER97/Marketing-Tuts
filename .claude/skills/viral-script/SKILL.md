@@ -35,7 +35,7 @@ Say which one you'd lead with and why, in one line, and save that as `lead` in t
 
 ## The body
 
-Unless the user asks for another length, aim for 20 to 45 seconds, in 4 to 9 beats. Each beat is one thought and one picture. Open a question in the hook and close it near the end. Finish on a line people want to send someone, or on a clear ask if the video is selling something.
+The owner's limit is 80 seconds with the ending CTA, and the content decides the length. The last beat is always the CTA (see `CLAUDE.md`, never a direct message). Each beat is one thought and one picture. Open a question in the hook and close it near the end. Finish on a line people want to send someone, or on a clear ask if the video is selling something.
 
 Think in pictures as you write. If a line has no picture, it probably has no point. The animation draws objects, places and type, so describe things like "a phone buzzing on a dark table". Don't write in drawn people or animals unless the user asks. Use the real-world objects that carry the feeling, because they often hit harder.
 
