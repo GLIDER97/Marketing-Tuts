@@ -1,0 +1,95 @@
+{
+  "title": "उसने एक photo 34 बार क्यों बदली? 😩",
+  "language": "hi",
+  "label": "₹500 का काम, 34 बदलाव",
+  "lead": "Hook 1: it opens in the middle of the worst moment, every freelancer has heard this line, and its word बदलाव comes back in the last line.",
+  "style": {
+    "accent": "#FFCF33"
+  },
+  "hooks": [
+    {
+      "shape": "Instant recognition",
+      "label": "₹500 का काम, 34 बदलाव",
+      "say": "रात के दो बजे message आया, “बस एक छोटा सा बदलाव।” ये चौंतीसवाँ था।"
+    },
+    {
+      "shape": "The number",
+      "label": "1 photo, 34 बार बदली",
+      "say": "काका ने photo एक ही खींची थी, पर बदलनी पड़ी चौंतीस बार।"
+    },
+    {
+      "shape": "The real-life why",
+      "label": "सबसे सस्ता customer, सबसे महंगा",
+      "say": "जो customer सबसे कम पैसे देता है, वही सबसे ज़्यादा काम क्यों कराता है?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b1",
+      "say": "रात के दो बजे message आया, “बस एक छोटा सा *बदलाव*।” ये चौंतीसवाँ था।",
+      "scene": "Dark studio, only the phone lights काका's tired face from below. It buzzes and creeps over the table. Fast pull back: behind him the wall is full of the same customer's photo, numbered 1 to 34."
+    },
+    {
+      "id": "b2",
+      "say": "काम था एक photo का, सिर्फ़ पाँच सौ में, पर काका ख़ुश थे, कि *कोई* तो आया।",
+      "scene": "Afternoon, some days before: the customer sits on the once empty stool with a big smile and puts one ₹500 note on काका's palm. काका looks at the note like a trophy."
+    },
+    {
+      "id": "b3",
+      "say": "पहले background नीला चाहिए था, फिर हरा, फिर *वही* नीला।",
+      "scene": "The same photo three times, hard cuts: blue, green, the same blue. Number stickers jump 12, 21, 33. The customer's smile never changes, काका's face behind it does."
+    },
+    {
+      "id": "b4",
+      "say": "इसी चक्कर में शादी का काम छूट गया, और पाँच सौ वाला customer, *पचास* *हज़ार* का पड़ा।",
+      "scene": "The door is open, a bride and a groom as dark shapes in the light wait, look at the busy काका, and go. The light bar on the floor closes. A wedding card is left on the stool. Then the ₹500 note, and stamped over it: ₹50,000."
+    },
+    {
+      "id": "b5",
+      "say": "एक लड़की ने पूछा, “पहले दिन उसने *क्या* लिखा था?” और वो messages Claude AI की एक free skill को दिए।",
+      "scene": "The student from reel 1 pulls the oldest photo, number 1, off the wall. Both faces in laptop light. Small text: नाम और number हटाकर।"
+    },
+    {
+      "id": "b6",
+      "say": "चार red flags निकले, “थोड़ा कम करो”, “कल तक चाहिए”, “अगला काम भी आपका”, और “कैसी चाहिए, बाद में बताऊँगा”।",
+      "scene": "Four paper notes with the customer's words, a small red flag is pinned on each one. Between them real screenshots of the skill's page, marked in yellow: haggling, more work in lieu of pay, and last: vagueness → endless revisions."
+    },
+    {
+      "id": "b7",
+      "say": "चारों *पहले* ही दिन लिखे थे। और skill ने प्यार से मना करने का message भी लिखा।",
+      "scene": "The date on all four notes: दिन 1. काका closes his eyes. Then the real page: how to say no professionally without burning the bridge, marked. Small text: AI अंदाज़ा लगाता है, फ़ैसला आपका।"
+    },
+    {
+      "id": "b8",
+      "say": "नाम है, *Client* *Red* *Flags*, GitHub पर free है।",
+      "scene": "The cover comes off the name on the real GitHub page. Small text: पूरे steps description में।"
+    },
+    {
+      "id": "b9",
+      "say": "और इस बार बदलाव काका ने किया, उन्होंने *customer* ही बदल दिया।",
+      "scene": "Morning light. The 34 photos fall off the wall one after another. काका turns the camera to the stool: now the bride and the groom stand there. The phone buzzes, he lays it face down. Flash. End."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The skill is free, one text file, MIT licence",
+      "where": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/client-red-flags/SKILL.md, page opened 2026-12-26"
+    },
+    {
+      "claim": "The page names these flags: haggling, false urgency, vagueness (leads to endless revisions), more work promised in lieu of pay. It also writes a graceful decline",
+      "where": "same page, opened 2026-12-26"
+    },
+    {
+      "claim": "Own skills can be uploaded on Claude's free plan, code execution must be on",
+      "where": "https://support.claude.com/en/articles/12512180-use-skills-in-claude, search result read 2026-12-25"
+    },
+    {
+      "claim": "The topic: a Short on cheap customers had 426,408 views, 161 times that channel's normal",
+      "where": "https://youtube.com/shorts/bf7yaMOhlpA, checked 2026-12-25"
+    },
+    {
+      "claim": "The story, the customer, ₹500, ₹50,000 and 34 changes are made up. Never call it a true story",
+      "where": "owner's rule"
+    }
+  ]
+}
