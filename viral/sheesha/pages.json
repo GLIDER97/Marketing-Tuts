@@ -1,0 +1,45 @@
+{
+ "two": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-objection-handling/SKILL.md",
+  "width": 372,
+  "from": "Triage first",
+  "to": "opposite responses",
+  "mark": [
+   "two meanings need opposite responses"
+  ]
+ },
+ "ask": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-objection-handling/SKILL.md",
+  "width": 360,
+  "from": "Split them with",
+  "to": "worth it at that number?",
+  "mark": [
+   "doesn't fit this year's budget",
+   "not sure it'd be worth it"
+  ]
+ },
+ "cut": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-objection-handling/SKILL.md",
+  "width": 360,
+  "from": "Discount - never conceded unilaterally",
+  "to": "the original number was padded",
+  "mark": [
+   "signals the original number was padded"
+  ]
+ },
+ "proof": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-objection-handling/SKILL.md",
+  "width": 360,
+  "from": "Attach exactly one proof point",
+  "to": "matched to the specific concern",
+  "mark": [
+   "one proof point"
+  ]
+ },
+ "name": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-objection-handling/SKILL.md",
+  "width": 372,
+  "from": "Objection Handling",
+  "to": "disqualified."
+ }
+}

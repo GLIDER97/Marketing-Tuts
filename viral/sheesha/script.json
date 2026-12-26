@@ -1,0 +1,119 @@
+{
+  "title": "वो शीशे को अपना दाम क्यों बताती है? 😳",
+  "language": "hi",
+  "label": "शीशा बोला, महंगा है",
+  "lead": "Hook 1: a mirror that answers back is a picture nobody has seen, everyone who sells has heard this line, and the last line of the story explains who was talking.",
+  "style": {
+    "accent": "#FFCF33"
+  },
+  "hooks": [
+    {
+      "shape": "The private moment",
+      "label": "शीशा बोला, महंगा है",
+      "say": "“Bridal makeup, पंद्रह हज़ार।” और शीशे ने जवाब दिया, “महंगा है।”"
+    },
+    {
+      "shape": "The number",
+      "label": "₹5,000 कम किए, फिर भी गया",
+      "say": "उसने पाँच हज़ार कम कर दिए, और customer फिर भी चला गया।"
+    },
+    {
+      "shape": "The real-life why",
+      "label": "दाम घटाया, फिर भी मना?",
+      "say": "दाम कम करने के बाद भी customer वापस क्यों नहीं आता?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b1",
+      "say": "“Bridal makeup, पंद्रह हज़ार।” और शीशे ने जवाब दिया, “*महंगा* है।”",
+      "scene": "A makeup room at night, a big mirror with warm bulbs. Riya smiles at the mirror and says her price. Her reflection does not copy her: it crosses its arms, lifts one eyebrow and answers. Riya's smile falls."
+    },
+    {
+      "id": "b2",
+      "say": "रिया रोज़ शीशे को दाम बताती है, क्योंकि customer के सामने आवाज़ *काँपती* है।",
+      "scene": "Close: the price tag ₹15,000 shakes in her hand, powder falls from the brush. Fast pull back: she stands alone before the mirror, the reflection looks down at her."
+    },
+    {
+      "id": "b3",
+      "say": "कल customer ने यही कहा, तो रिया ने *पाँच* *हज़ार* घटा दिए, फिर भी वो चला गया।",
+      "scene": "Afternoon. The smiling customer stands at the chair, his umbrella leans on it. ₹15,000 is crossed out, ₹10,000 slams over it. Cut: the door shuts, the makeup chair still turns, the umbrella is left behind."
+    },
+    {
+      "id": "b4",
+      "say": "रात को उसने Claude AI की एक free *skill* से पूछा, “महंगा बोले, तो क्या कहूँ?”",
+      "scene": "The mirror bulbs go off one by one, only the laptop lights her face. A paper with a black bar over the skill's name flies into the laptop. Small text: skill = AI को काम सिखाने वाली file."
+    },
+    {
+      "id": "b5",
+      "say": "“महंगा है” के *दो* मतलब निकले। या budget कम है, या काम पर *यक़ीन* नहीं।",
+      "scene": "A paper with महंगा है is torn into two halves: a thin purse on the left, a doubting eye on the right. Between them the real page, marked: the two meanings need opposite responses."
+    },
+    {
+      "id": "b6",
+      "say": "दाम घटाने से पहले *पूछो*, “Budget की बात है, या काम पर कोई doubt है?”",
+      "scene": "The real page, the question is marked in two colours, one for every half of the paper. Under it the Hindi question, big. Small text: ये सवाल लिख लीजिए."
+    },
+    {
+      "id": "b7",
+      "say": "Budget कम है, तो काम *छोटा* करो। Doubt है, तो वैसा ही *पुराना* काम दिखाओ।",
+      "scene": "Left: a makeup box with three days on it shrinks to one day, the price gets smaller with it. Right: one single photo of an earlier bride slides out, the real page marked: one proof point."
+    },
+    {
+      "id": "b8",
+      "say": "फिर Claude से कहा, “अब तुम *customer* बनो, और मोल-भाव करो।”",
+      "scene": "The laptop's light draws the outline of the smiling customer in the dark. महंगा है papers fly out, she answers each one, a counter runs 1 to 10. From paper to paper she sits up straighter."
+    },
+    {
+      "id": "b9",
+      "say": "अगले दिन वो *छाता* लेने लौटा, और फिर बोला, “महंगा है।”",
+      "scene": "Morning light. The door opens, the same big smile. He takes the umbrella and turns back to say it. Fast push on Riya: she is silent for one second. Behind her, the reflection holds its breath."
+    },
+    {
+      "id": "b10",
+      "say": "रिया ने वही सवाल पूछा, तो बोला, “Budget तो है, *डर* है, कि photo कैसी आएगी।”",
+      "scene": "For the first time his smile goes away, he looks at his shoes. Riya lays one photo on the table. Cut: her diary, ₹15,000 is written in it. Small text: हर customer हाँ नहीं कहेगा, पर असली वजह पता चलेगी."
+    },
+    {
+      "id": "b11",
+      "say": "नाम है, *Sales* *Objection* *Handling*, GitHub पर free है।",
+      "scene": "The black bar flies off the name on the real GitHub page."
+    },
+    {
+      "id": "b12",
+      "say": "और शीशे में customer कभी था ही नहीं, “महंगा है” रिया *ख़ुद* से बोल रही थी।",
+      "scene": "Riya says her price to the mirror again. The reflection opens its mouth, stops, and now copies her smile, like a normal mirror. All the bulbs go on."
+    },
+    {
+      "id": "b13",
+      "say": "पूरा setup *नीचे* लिखा है। जिसे ज़रूरत है, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+      "scene": "Riya and her reflection side by side in warm light. With each sentence a paper lands on the mirror: नीचे पढ़िए, जिसे ज़रूरत है उसे भेजिए, @vipulsingh_ai follow कीजिए."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The skill is free, text files only, MIT licence",
+      "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-objection-handling/SKILL.md and the LICENSE file, opened 2026-12-26"
+    },
+    {
+      "claim": "'Too expensive' has two meanings that need opposite responses: value gap or genuine budget constraint. One question splits them",
+      "where": "same page, section Price objections, opened 2026-12-26"
+    },
+    {
+      "claim": "Budget: smaller scope is one of the ways. Doubt: exactly one proof, matched to the concern. A discount comes last, because it signals that the first price was padded",
+      "where": "same page, opened 2026-12-26"
+    },
+    {
+      "claim": "Playing the customer is something Claude itself can do when asked, it is not part of this skill",
+      "where": "the skill text, read in full 2026-12-26"
+    },
+    {
+      "claim": "The topic: an acted sales test had 98,490 views, 11 times that channel's normal. A plain lecture on the same subject had 21,456",
+      "where": "topics.md, topic 7, https://youtube.com/shorts/0rv6-_2sj94, checked 2026-12-25"
+    },
+    {
+      "claim": "Riya, the customer, the prices and the booking are made up. Never call it a true story",
+      "where": "owner's rule"
+    }
+  ]
+}
