@@ -1,0 +1,154 @@
+{
+ "cast": {
+  "map": "alice",
+  "guddu": "eric",
+  "agent": "callum"
+ },
+ "lines": [
+  {
+   "id": "1",
+   "who": "map",
+   "say": "[calm sat-nav voice, flat, polite, unbothered] सौ मीटर बाद, नाले में उतरें। आप अपनी मंज़िल पर पहुँच गए हैं।",
+   "cap": "“सौ मीटर बाद,/नाले में उतरें।|आप अपनी मंज़िल पर/पहुँच गए हैं।”",
+   "gap": 0.3,
+   "speed": 1.04
+  },
+  {
+   "id": "2",
+   "who": "map",
+   "say": "[calm sat-nav voice, dry humour, brisk] मैं मैप की आवाज़ हूँ। और ये आदमी, सिर्फ़ बाल कटवाने निकला था।",
+   "cap": "मैं map की/आवाज़ हूँ।|और ये आदमी/सिर्फ़ बाल कटवाने/निकला था।",
+   "gap": 0.45,
+   "speed": 1.06
+  },
+  {
+   "id": "3",
+   "who": "map",
+   "say": "[calm, dry humour, brisk] गुड्डू का सलून बीस क़दम दूर था। ख़ाली।",
+   "cap": "गुड्डू का salon/बीस क़दम दूर था,|ख़ाली।",
+   "gap": 0.35,
+   "speed": 1.06
+  },
+  {
+   "id": "4",
+   "who": "map",
+   "say": "[calm storyteller, brisk] गुड्डू को लगा, कमी कटिंग में है। नहीं, कमी गूगल प्रोफ़ाइल में थी।",
+   "cap": "गुड्डू को लगा,/कमी cutting में है।|नहीं, कमी/Google profile में थी।",
+   "gap": 0.35,
+   "speed": 1.06
+  },
+  {
+   "id": "5",
+   "who": "map",
+   "say": "[calm sat-nav voice, brisk] रास्ता बदल रही हूँ। उसने अपनी, और ऊपर की तीन दुकानों के स्क्रीनशॉट लिए।",
+   "cap": "रास्ता बदल रही हूँ।|उसने अपनी और/ऊपर की तीन दुकानों के/screenshots लिए।",
+   "gap": 0.4,
+   "speed": 1.06
+  },
+  {
+   "id": "6a",
+   "who": "map",
+   "say": "[calm storyteller, brisk] और क्लॉड ए आई की एक फ़्री स्किल से पूछा,",
+   "cap": "और Claude AI की/एक free skill से पूछा,",
+   "gap": 0.3,
+   "speed": 1.06
+  },
+  {
+   "id": "6b",
+   "who": "guddu",
+   "say": "[simple friendly barber, curious, a little worried] फ़र्क़ क्या है?",
+   "cap": "“फ़र्क़ क्या है?”",
+   "gap": 0.1,
+   "speed": 1
+  },
+  {
+   "id": "7",
+   "who": "map",
+   "say": "[calm sat-nav voice, clear, brisk] पहला मोड़, निशान। लोकेशन खोलो, अडजस्ट दबाओ, और उसे दुकान पर रखो।",
+   "cap": "पहला मोड़, निशान।|Location खोलो,|Adjust दबाओ,|और उसे/दुकान पर रखो।",
+   "gap": 0.4,
+   "speed": 1.06
+  },
+  {
+   "id": "8",
+   "who": "map",
+   "say": "[calm sat-nav voice, clear, brisk] दूसरा मोड़, कैटेगरी। तीनों ने लिखा था, बार्बर शॉप। गुड्डू ने, ब्यूटी सलून।",
+   "cap": "दूसरा मोड़, category।|तीनों ने लिखा था,/Barber shop।|गुड्डू ने,/Beauty salon।",
+   "gap": 0.4,
+   "speed": 1.06
+  },
+  {
+   "id": "9",
+   "who": "map",
+   "say": "[calm sat-nav voice, clear, brisk] तीसरा मोड़, रिव्यूज़। तीनों जवाब देते थे। गुड्डू के यहाँ, सन्नाटा।",
+   "cap": "तीसरा मोड़, reviews।|तीनों जवाब देते थे,|गुड्डू के यहाँ/सन्नाटा।",
+   "gap": 0.4,
+   "speed": 1.06
+  },
+  {
+   "id": "10a",
+   "who": "map",
+   "say": "[calm, brisk] कोई बोले,",
+   "cap": "कोई बोले,",
+   "gap": 0.4,
+   "speed": 1.04
+  },
+  {
+   "id": "10b",
+   "who": "agent",
+   "say": "[slick street salesman, whispering a deal, fast] पैसे दो, मैप में ऊपर ला दूँगा।",
+   "cap": "“पैसे दो, map में/ऊपर ला दूँगा,”",
+   "gap": 0.08,
+   "speed": 1.02
+  },
+  {
+   "id": "10c",
+   "who": "map",
+   "say": "[calm sat-nav voice, firm] तो यू टर्न लीजिए। गूगल ये बेचता नहीं।",
+   "cap": "तो U-turn लीजिए।|Google ये/बेचता नहीं।",
+   "gap": 0.1,
+   "speed": 1.06
+  },
+  {
+   "id": "11a",
+   "who": "map",
+   "say": "[calm storyteller, brisk] अगले हफ़्ते, वही आदमी।",
+   "cap": "अगले हफ़्ते,/वही आदमी।",
+   "gap": 0.45,
+   "speed": 1.06
+  },
+  {
+   "id": "11b",
+   "who": "map",
+   "say": "[calm sat-nav voice, warm] आप अपनी मंज़िल पर पहुँच गए हैं। और सामने, गुड्डू।",
+   "cap": "“आप अपनी मंज़िल पर/पहुँच गए हैं।”|और सामने/गुड्डू।",
+   "gap": 0.2,
+   "speed": 1.05
+  },
+  {
+   "id": "12",
+   "who": "map",
+   "say": "[calm, clear, a little proud, brisk] नाम है, गूगल बिज़नेस प्रोफ़ाइल स्किल। गिटहब पर फ़्री है।",
+   "cap": "नाम है,|Google Business/Profile skill,|GitHub पर free है।",
+   "gap": 0.6,
+   "speed": 1.05
+  },
+  {
+   "id": "13",
+   "who": "map",
+   "say": "[calm, dry humour, slower] गुड्डू के कस्टमर्स कम नहीं थे। वो सब नाले में खड़े थे।",
+   "cap": "गुड्डू के customers/कम नहीं थे।|वो सब/नाले में खड़े थे।",
+   "gap": 0.6,
+   "speed": 1.02
+  },
+  {
+   "id": "14",
+   "who": "map",
+   "say": "[calm, friendly, clear, brisk] पूरा सेटअप नीचे लिखा है। जिसकी दुकान मैप पर ग़लत दिखती है, उसे भेजिए। और ए आई से सेल्स और बिज़नेस बढ़ाने के लिए, फ़ॉलो कीजिए।",
+   "cap": "पूरा setup/नीचे लिखा है।|जिसकी दुकान map पर/ग़लत दिखती है,|उसे भेजिए।|और AI से/sales और business/बढ़ाने के लिए/follow कीजिए।",
+   "gap": 0.7,
+   "speed": 1.06
+  }
+ ],
+ "tail": 0.8
+}

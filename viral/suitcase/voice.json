@@ -1,0 +1,22 @@
+{
+ "cast": { "suitcase": "roger", "customer": "lily", "kabir": "harry" },
+ "lines": [
+  { "id": "1", "who": "suitcase", "say": "[low, secretive, telling a ghost story at night] रात के दो बजे मैसेज आया। और दुकान में, सिर्फ़ मैं जाग रहा था।", "cap": "रात के दो बजे/message आया,|और दुकान में/सिर्फ़ मैं जाग रहा था।", "gap": 0.3, "speed": 1.08 },
+  { "id": "2", "who": "customer", "say": "[cheerful, in a hurry] चौदह लोग हैं, गोवा जाना है! सुबह तक बता दीजिए।", "cap": "“चौदह लोग हैं,/Goa जाना है।|सुबह तक/बता दीजिए।”", "gap": 0.3, "speed": 1.06 },
+  { "id": "3a", "who": "suitcase", "say": "[panicked, loud whisper] मैं चिल्लाया, कबीर, उठ जा!", "cap": "मैं चिल्लाया,/“कबीर, उठ जा!”", "gap": 0.35, "speed": 1.08 },
+  { "id": "3b", "who": "suitcase", "say": "[dry, resigned] पर मेरी कौन सुनता है।", "cap": "पर मेरी/कौन सुनता है।", "gap": 0.35, "speed": 1.06 },
+  { "id": "4", "who": "suitcase", "say": "[proud, a little wounded, comic] मैं सूटकेस हूँ। छह साल से यहीं खड़ा हूँ। आज तक कहीं गया नहीं।", "cap": "मैं suitcase हूँ।|छह साल से/यहीं खड़ा हूँ,|आज तक/कहीं गया नहीं।", "gap": 0.4, "speed": 1.08 },
+  { "id": "5a", "who": "suitcase", "say": "[brisk storyteller] सुबह कबीर ने जवाब दिया। तो लिखा आया,", "cap": "सुबह कबीर ने/जवाब दिया,|तो लिखा आया,", "gap": 0.4, "speed": 1.08 },
+  { "id": "5b", "who": "customer", "say": "[casual, light, already busy] रहने दीजिए, बुकिंग हो गई।", "cap": "“रहने दीजिए,/booking हो गई।”", "gap": 0.12, "speed": 1.05 },
+  { "id": "6a", "who": "suitcase", "say": "[curious, brisk] उसने क्लॉड ए आई की एक फ़्री स्किल से पूछा,", "cap": "उसने Claude AI की/एक free skill से पूछा,", "gap": 0.45, "speed": 1.08 },
+  { "id": "6b", "who": "kabir", "say": "[worried, sincere young man] जब मैं सोऊँ, जवाब कौन दे?", "cap": "“जब मैं सोऊँ,/जवाब कौन दे?”", "gap": 0.12, "speed": 1.05 },
+  { "id": "7", "who": "suitcase", "say": "[clear, helpful, brisk] स्किल बोली, जवाब पहले से लिखकर रखो। अपना नाम, दो सवाल, और फ़ोन का समय।", "cap": "Skill बोली,/“जवाब पहले से/लिखकर रखो।|अपना नाम,/दो सवाल,/और phone का समय।”", "gap": 0.35, "speed": 1.08 },
+  { "id": "8", "who": "kabir", "say": "[warm, friendly, clear] मैं कबीर। कहाँ जाना है, कितने लोग? मैं सुबह नौ बजे फ़ोन करूँगा।", "cap": "“मैं कबीर।|कहाँ जाना है,/कितने लोग?|मैं सुबह नौ बजे/phone करूँगा।”", "gap": 0.4, "speed": 1.05 },
+  { "id": "9", "who": "suitcase", "say": "[clear, helpful, brisk] इसे वॉट्सऐप बिज़नेस के अवे मैसेज में डालिए। रात को ख़ुद जाएगा।", "cap": "इसे WhatsApp Business के/Away Message में डालिए,|रात को/ख़ुद जाएगा।", "gap": 0.35, "speed": 1.08 },
+  { "id": "10", "who": "suitcase", "say": "[serious, firm] पर नौ, मतलब नौ। वादा टूटा, तो कस्टमर गया।", "cap": "पर नौ/मतलब नौ।|वादा टूटा,/तो customer गया।", "gap": 0.4, "speed": 1.06 },
+  { "id": "11", "who": "suitcase", "say": "[low and secretive again, then pleased] फिर रात के दो बजे। पंद्रह लोग, गोवा। जवाब ख़ुद गया। नौ बजे, फ़ोन।", "cap": "फिर रात के दो बजे।|पंद्रह लोग,/Goa।|जवाब ख़ुद गया,|नौ बजे phone।", "gap": 0.45, "speed": 1.08 },
+  { "id": "12", "who": "suitcase", "say": "[proud announcement] नाम है, स्पीड टू लीड। गिटहब पर फ़्री है।", "cap": "नाम है,/Speed to Lead,|GitHub पर free है।", "gap": 0.5, "speed": 1.04 },
+  { "id": "13", "who": "suitcase", "say": "[slow, touched, then bursting with joy] पंद्रह लोग, सूटकेस चौदह। तो छह साल बाद, मैं भी गोवा जा रहा हूँ!", "cap": "पंद्रह लोग,/suitcase चौदह।|तो छह साल बाद,/मैं भी Goa/जा रहा हूँ।", "gap": 0.55, "speed": 1.05 },
+  { "id": "14", "who": "suitcase", "say": "[happy, brisk, holiday mood] पूरा सेटअप नीचे लिखा है। जिसका फ़ोन रात को अकेला बजता है, उसे भेजिए। और ए आई से सेल्स और बिज़नेस बढ़ाने के लिए, फ़ॉलो कीजिए।", "cap": "पूरा setup/नीचे लिखा है।|जिसका phone रात को/अकेला बजता है,|उसे भेजिए।|और AI से/sales और business/बढ़ाने के लिए/follow कीजिए।", "gap": 0.6, "speed": 1.08 }
+ ]
+}

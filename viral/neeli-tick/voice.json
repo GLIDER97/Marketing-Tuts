@@ -1,0 +1,179 @@
+{
+ "cast": {
+  "t1": "daniel",
+  "t2": "charlie",
+  "ishaan": "will",
+  "cust": "matilda"
+ },
+ "lines": [
+  {
+   "id": "1a",
+   "who": "t1",
+   "say": "[hushed detective narrator, tense, brisk] ईशान के चालीस कस्टमर्स ग़ायब हो गए। किसने किया?",
+   "cap": "ईशान के/40 customers/ग़ायब हो गए।|किसने किया?",
+   "gap": 0.4,
+   "speed": 1.07
+  },
+  {
+   "id": "1b",
+   "who": "t2",
+   "say": "[cheeky young man, excited whisper to a detective] हमने देखा है!",
+   "cap": "“हमने देखा है।”",
+   "gap": 0.12,
+   "speed": 1
+  },
+  {
+   "id": "2",
+   "who": "t1",
+   "say": "[serious witness, a little proud, brisk] हम हैं दो नीली टिक। हर पढ़े हुए मैसेज की गवाह।",
+   "cap": "हम हैं/दो नीली tick।|हर पढ़े हुए/message की गवाह।",
+   "gap": 0.4,
+   "speed": 1.07
+  },
+  {
+   "id": "3a",
+   "who": "t1",
+   "say": "[serious storyteller, brisk] ईशान घर सजाता है। वो बोला,",
+   "cap": "ईशान/घर सजाता है।|वो बोला,",
+   "gap": 0.35,
+   "speed": 1.07
+  },
+  {
+   "id": "3b",
+   "who": "ishaan",
+   "say": "[young man, defensive, shrugging] लोग प्राइस पूछकर भाग जाते हैं।",
+   "cap": "“लोग price पूछकर/भाग जाते हैं।”",
+   "gap": 0.1,
+   "speed": 1.05
+  },
+  {
+   "id": "3c",
+   "who": "t2",
+   "say": "[cheeky, shouting, amused] झूठ!",
+   "cap": "झूठ!",
+   "gap": 0.12,
+   "speed": 1
+  },
+  {
+   "id": "4",
+   "who": "t1",
+   "say": "[storyteller, brisk] फिर उसने पुराने चैट्स की लिस्ट, क्लॉड ए आई की एक फ़्री स्किल को दी।",
+   "cap": "फिर उसने/पुराने chats की list,|Claude AI की/एक free skill को दी।",
+   "gap": 0.4,
+   "speed": 1.07
+  },
+  {
+   "id": "5a",
+   "who": "t2",
+   "say": "[cheeky storyteller, intrigued] स्किल बोली,",
+   "cap": "Skill बोली,",
+   "gap": 0.35,
+   "speed": 1
+  },
+  {
+   "id": "5b",
+   "who": "t2",
+   "say": "[calm, wise, slow] हर चुप्पी की वजह होती है, पहले वो ढूँढो।",
+   "cap": "“हर चुप्पी की/वजह होती है,|पहले वो ढूँढो।”",
+   "gap": 0.08,
+   "speed": 1.05
+  },
+  {
+   "id": "6a",
+   "who": "t1",
+   "say": "[serious detective, building tension, brisk] ज़्यादातर चैट्स में आख़िरी मैसेज कस्टमर का था,",
+   "cap": "ज़्यादातर chats में/आख़िरी message/customer का था,",
+   "gap": 0.4,
+   "speed": 1.07
+  },
+  {
+   "id": "6b",
+   "who": "cust",
+   "say": "[polite Indian woman, waiting, hopeful] सर, कितने दिन लगेंगे?",
+   "cap": "“Sir, कितने दिन/लगेंगे?”",
+   "gap": 0.12,
+   "speed": 1.05
+  },
+  {
+   "id": "7a",
+   "who": "t1",
+   "say": "[detective, slow reveal] पढ़ा तो ईशान ने था, पर जवाब?",
+   "cap": "पढ़ा तो/ईशान ने था,|पर जवाब?",
+   "gap": 0.45,
+   "speed": 1.07
+  },
+  {
+   "id": "7b",
+   "who": "t2",
+   "say": "[cheeky, dry] किसी ने नहीं दिया!",
+   "cap": "किसी ने नहीं दिया।",
+   "gap": 0.3,
+   "speed": 1.05
+  },
+  {
+   "id": "8",
+   "who": "t2",
+   "say": "[cheeky teacher, clear, brisk] नियम एक, पहले मैसेज में कुछ मत बेचो, बस देर मान लो।",
+   "cap": "नियम 1,|पहले message में/कुछ मत बेचो,|बस देर मान लो।",
+   "gap": 0.45,
+   "speed": 1.05
+  },
+  {
+   "id": "9",
+   "who": "ishaan",
+   "say": "[young man, honest, humble, warm] माफ़ कीजिए, आपने पूछा था, कितने दिन। मैंने जवाब नहीं दिया। एक महीना लगेगा। काम अभी बाक़ी है?",
+   "cap": "“माफ़ कीजिए,|आपने पूछा था,/कितने दिन।|मैंने जवाब/नहीं दिया।|एक महीना लगेगा।|काम अभी बाक़ी है?”",
+   "gap": 0.45,
+   "speed": 1.05
+  },
+  {
+   "id": "10",
+   "who": "t1",
+   "say": "[serious, clear, brisk] नियम दो, सबसे पुराने को नहीं, सबसे बड़े काम वाले को पहले लिखो।",
+   "cap": "नियम 2,|सबसे पुराने को नहीं,|सबसे बड़े काम/वाले को/पहले लिखो।",
+   "gap": 0.45,
+   "speed": 1.07
+  },
+  {
+   "id": "11",
+   "who": "cust",
+   "say": "[Indian mother, exasperated but funny] भैया, हम आज भी गत्ते के डिब्बों पर खाना खा रहे हैं!",
+   "cap": "“भैया,|हम आज भी/गत्ते के डिब्बों पर/खाना खा रहे हैं।”",
+   "gap": 0.55,
+   "speed": 1.05
+  },
+  {
+   "id": "12",
+   "who": "t1",
+   "say": "[clear, confident] नाम है, री-ऐक्टिवेट। क्लॉड बनाने वाली कंपनी का, गिटहब पर फ़्री है।",
+   "cap": "नाम है,|Reactivate।|Claude बनाने वाली/company का,|GitHub पर free है।",
+   "gap": 0.6,
+   "speed": 1.07
+  },
+  {
+   "id": "13a",
+   "who": "t1",
+   "say": "[quiet, warm, slow] चालीस कस्टमर्स कहीं गए ही नहीं थे।",
+   "cap": "40 customers कहीं/गए ही नहीं थे।",
+   "gap": 0.6,
+   "speed": 1.07
+  },
+  {
+   "id": "13b",
+   "who": "t2",
+   "say": "[cheeky, triumphant, slow] ग़ायब तो ईशान था!",
+   "cap": "ग़ायब तो/ईशान था।",
+   "gap": 0.3,
+   "speed": 1.05
+  },
+  {
+   "id": "14",
+   "who": "t1",
+   "say": "[warm, friendly, brisk] पूरा सेटअप नीचे लिखा है। जो मैसेज पढ़कर जवाब भूल जाता है, उसे भेजिए। और ए आई से सेल्स और बिज़नेस बढ़ाने के लिए फ़ॉलो कीजिए।",
+   "cap": "पूरा setup/नीचे लिखा है।|जो message पढ़कर/जवाब भूल जाता है,|उसे भेजिए।|और AI से/sales और business/बढ़ाने के लिए/follow कीजिए।",
+   "gap": 0.8,
+   "speed": 1.07
+  }
+ ],
+ "tail": 0.8
+}
