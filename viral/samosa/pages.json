@@ -1,0 +1,38 @@
+{
+ "words": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/proposal-builder/SKILL.md",
+  "width": 372,
+  "from": "What the customer asked for, restated",
+  "to": "Timeline and what it depends on",
+  "mark": [
+   "restated so they know they were heard"
+  ]
+ },
+ "notin": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/proposal-builder/SKILL.md",
+  "width": 372,
+  "from": "The \"not included\" section is the most valuable part",
+  "to": "what nobody wrote down",
+  "mark": [
+   "most valuable part of the document"
+  ]
+ },
+ "rate": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/proposal-builder/SKILL.md",
+  "width": 372,
+  "from": "Never invent a rate.",
+  "to": "needs the owner's number",
+  "mark": [
+   "Never invent a rate."
+  ]
+ },
+ "name": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/proposal-builder/SKILL.md",
+  "width": 372,
+  "from": "Proposal Builder",
+  "to": "the customer can sign",
+  "mark": [
+   "Proposal Builder"
+  ]
+ }
+}

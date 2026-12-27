@@ -1,0 +1,42 @@
+{
+ "reason": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/reactivate/SKILL.md",
+  "width": 372,
+  "from": "A customer who went quiet usually did so for a reason",
+  "to": "they were right to",
+  "mark": [
+   "usually did so for a reason"
+  ]
+ },
+ "nopitch": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/reactivate/SKILL.md",
+  "width": 372,
+  "from": "the first message does not pitch",
+  "to": "and means it",
+  "mark": [
+   "does not pitch"
+  ]
+ },
+ "rank": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/reactivate/SKILL.md",
+  "width": 372,
+  "from": "Rank by past value",
+  "to": "not by length of silence.",
+  "mark": [
+   "not by length of silence"
+  ],
+  "hide": [
+   "Ray Okonkwo"
+  ]
+ },
+ "name": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/reactivate/SKILL.md",
+  "width": 372,
+  "from": "reactivate",
+  "to": "Wins back customers who have quietly stopped buying",
+  "mark": [
+   "reactivate"
+  ],
+  "skip": 1
+ }
+}

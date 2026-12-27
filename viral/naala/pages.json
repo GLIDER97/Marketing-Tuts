@@ -1,0 +1,30 @@
+{
+ "cat": {
+  "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/google-business-profile/SKILL.md",
+  "width": 372,
+  "from": "Primary category versus the top 3",
+  "to": "matters as much",
+  "mark": [
+   "highest-leverage single field"
+  ]
+ },
+ "pay": {
+  "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/google-business-profile/SKILL.md",
+  "width": 372,
+  "from": "Google names three local ranking factors",
+  "to": "better local ranking",
+  "mark": [
+   "no one can pay"
+  ]
+ },
+ "name": {
+  "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/google-business-profile/SKILL.md",
+  "width": 372,
+  "from": "Google Business Profile",
+  "to": "For most local searches",
+  "mark": [
+   "Google Business Profile"
+  ],
+  "skip": 1
+ }
+}

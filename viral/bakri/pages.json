@@ -1,0 +1,38 @@
+{
+ "test": {
+  "url": "https://github.com/onewave-ai/claude-skills/blob/main/landing-page-copywriter/SKILL.md",
+  "width": 372,
+  "from": "Headline test.",
+  "to": "it is too generic",
+  "mark": [
+   "Could a competitor paste your headline"
+  ]
+ },
+ "one": {
+  "url": "https://github.com/onewave-ai/claude-skills/blob/main/landing-page-copywriter/SKILL.md",
+  "width": 372,
+  "from": "One primary action.",
+  "to": "points to the same action",
+  "mark": [
+   "One primary action."
+  ]
+ },
+ "proof": {
+  "url": "https://github.com/onewave-ai/claude-skills/blob/main/landing-page-copywriter/SKILL.md",
+  "width": 372,
+  "from": "No invented proof.",
+  "to": "or percentages",
+  "mark": [
+   "No invented proof."
+  ]
+ },
+ "name": {
+  "url": "https://github.com/onewave-ai/claude-skills/blob/main/landing-page-copywriter/SKILL.md",
+  "width": 372,
+  "from": "Landing Page Copywriter",
+  "to": "one reader take one action",
+  "mark": [
+   "Landing Page Copywriter"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "when": {
+  "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/speed-to-lead/SKILL.md",
+  "width": 372,
+  "from": "it comes from the",
+  "to": "sells nothing",
+  "mark": [
+   "says when a human will call"
+  ]
+ },
+ "promise": {
+  "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/speed-to-lead/references/text-back-and-follow-up.md",
+  "width": 372,
+  "from": "Then a human calls within the promised time",
+  "to": "worse than no promise",
+  "mark": [
+   "A promise missed is worse than no promise"
+  ]
+ },
+ "name": {
+  "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/speed-to-lead/SKILL.md",
+  "width": 372,
+  "from": "Speed to Lead",
+  "to": "Most local businesses don't have a lead problem first",
+  "mark": [
+   "Speed to Lead"
+  ]
+ }
+}
