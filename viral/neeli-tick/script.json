@@ -1,0 +1,148 @@
+{
+ "title": "उसके 40 customers कहाँ ग़ायब हो गए? 😱",
+ "language": "hi",
+ "label": "40 customers ग़ायब",
+ "lead": "Hook 1: a crime with two small witnesses. Everybody wants to know who did it, and the answer is a surprise that every phone owner knows from their own life.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "It happened to me",
+   "label": "40 customers ग़ायब",
+   "say": "ईशान के चालीस customers ग़ायब हो गए। किसने किया? हमने देखा है।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "Customer जवाब क्यों नहीं देता?",
+   "say": "Customer price पूछकर ग़ायब क्यों हो जाता है?"
+  },
+  {
+   "shape": "Instant recognition",
+   "label": "पढ़ लिया, जवाब नहीं दिया",
+   "say": "Message पढ़ा, सोचा बाद में जवाब दूँगा, और भूल गए।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "दोनों tick",
+   "say": "ईशान के चालीस customers *ग़ायब* हो गए। किसने किया? *हमने* देखा है।",
+   "scene": "A dark room, one lamp. A wall with 40 customer photos and red threads, like in a crime film. One photo after the other goes out like a light. Two small blue ticks step out of a phone with a torch and look into the camera."
+  },
+  {
+   "id": "b2",
+   "who": "tick 1",
+   "say": "हम हैं दो नीली *tick*। हर पढ़े हुए message की गवाह।",
+   "scene": "Inside the phone: a green chat bubble as big as a wall. The two ticks jump up, sit down on its corner and turn blue."
+  },
+  {
+   "id": "b3",
+   "who": "tick 1, ईशान, tick 2",
+   "say": "ईशान घर सजाता है। वो बोला, “लोग *price* पूछकर भाग जाते हैं।” झूठ!",
+   "scene": "Ishaan in a half-finished living room, a fan of colour cards in his hand, shrugs. The torch light hits his face like a police question. Tick 2 points at him."
+  },
+  {
+   "id": "b4",
+   "who": "tick 1",
+   "say": "फिर उसने पुराने chats की *list*, Claude AI की एक free *skill* को दी।",
+   "scene": "Night, his desk. Names run from the phone into the laptop like a long paper. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b5",
+   "who": "tick 2",
+   "say": "Skill बोली, “हर चुप्पी की *वजह* होती है, पहले वो ढूँढो।”",
+   "scene": "Real page with yellow marker on 'A customer who went quiet usually did so for a reason'. The red threads on the wall start to move."
+  },
+  {
+   "id": "b6",
+   "who": "tick 1, customer",
+   "say": "ज़्यादातर chats में *आख़िरी* message customer का था, “Sir, कितने दिन लगेंगे?”",
+   "scene": "Chat after chat opens like doors in a long corridor. Behind each door a customer sits on a chair and looks at a clock, one with a cobweb on the arm."
+  },
+  {
+   "id": "b7",
+   "who": "tick 1, tick 2",
+   "say": "पढ़ा तो *ईशान* ने था, पर जवाब? किसी ने नहीं दिया।",
+   "scene": "All red threads pull tight and meet in one photo under a cloth. The cloth falls. It is Ishaan's own photo. Ishaan's mouth falls open."
+  },
+  {
+   "id": "b8",
+   "who": "tick 2",
+   "say": "नियम एक, पहले message में कुछ मत *बेचो*, बस देर मान लो।",
+   "scene": "Ishaan types '10% OFF', tick 2 kicks the letters off the screen. Real page with marker on 'the first message does not pitch'."
+  },
+  {
+   "id": "b9",
+   "who": "ईशान",
+   "say": "“माफ़ कीजिए, आपने पूछा था, कितने *दिन*। मैंने जवाब नहीं दिया। एक महीना लगेगा। काम अभी बाक़ी है?”",
+   "scene": "The message grows line by line, three marks: देर मानी, सवाल का जवाब, एक सवाल. Small text: ये message लिख लीजिए."
+  },
+  {
+   "id": "b10",
+   "who": "tick 1",
+   "say": "नियम दो, सबसे पुराने को नहीं, सबसे *बड़े* काम वाले को पहले लिखो।",
+   "scene": "The list turns around: a whole flat jumps to the top, a TV shelf falls down. Real page with marker on 'Rank by past value, not by length of silence'."
+  },
+  {
+   "id": "b11",
+   "who": "customer",
+   "say": "“भैया, हम आज भी *गत्ते* के डिब्बों पर खाना खा रहे हैं।”",
+   "scene": "A photo comes in: a whole family at dinner, table, chairs and TV stand are cardboard boxes. The grandmother waves. Ishaan's hands fly to his head."
+  },
+  {
+   "id": "b12",
+   "who": "tick 1",
+   "say": "नाम है, *Reactivate*, Claude बनाने वाली company का, GitHub पर free है।",
+   "scene": "The black bar is pulled away. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b13",
+   "who": "tick 1, tick 2",
+   "say": "चालीस customers कहीं गए ही नहीं थे। ग़ायब तो *ईशान* था।",
+   "scene": "The photos on the wall light up again, one after the other. The two ticks put handcuffs made of measuring tape on Ishaan. He smiles, a real tape clicks shut."
+  },
+  {
+   "id": "b14",
+   "who": "tick 1",
+   "say": "पूरा setup नीचे लिखा है। जो message पढ़कर जवाब *भूल* जाता है, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The ticks point down to the text. Ishaan's phone rings, he answers at once, both ticks faint. Name: @vipulsingh_ai."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "The first message does not pitch, it acknowledges the gap honestly and asks what happened",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/reactivate/SKILL.md (Step 3), read 2026-12-27"
+  },
+  {
+   "claim": "Rank by past value, not by length of silence",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/reactivate/SKILL.md (Step 1), read 2026-12-27"
+  },
+  {
+   "claim": "A customer who went quiet usually did so for a reason",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/reactivate/SKILL.md (Step 3), read 2026-12-27"
+  },
+  {
+   "claim": "Works without connected programs, from an exported list",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/reactivate/SKILL.md (Connectors), read 2026-12-27"
+  },
+  {
+   "claim": "Made by Anthropic, Apache License 2.0",
+   "where": "https://github.com/anthropics/knowledge-work-plugins, read 2026-12-27"
+  }
+ ],
+ "cast": [
+  {
+   "name": "ईशान",
+   "look": "new, interior designer: neat beard, small bun of hair, white linen shirt with paint spots, a fan of colour cards in the pocket"
+  },
+  {
+   "name": "दो नीली tick",
+   "look": "new, tell the story: two small blue ticks with eyes, thin legs and a torch, one serious, one cheeky"
+  },
+  {
+   "name": "The family in boxes",
+   "look": "new, small part: grandmother, parents, child, between cardboard boxes"
+  }
+ ]
+}

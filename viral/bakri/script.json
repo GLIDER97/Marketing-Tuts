@@ -1,0 +1,148 @@
+{
+ "title": "उसका number बकरी क्यों खा गई? 😂",
+ "language": "hi",
+ "label": "Number बकरी खा गई",
+ "lead": "Hook 1: a poster tells calmly how a goat eats it. Nobody has heard this sentence before, and it shows in one second why a paper on a pole is a bad seller.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "It happened to me",
+   "label": "Number बकरी खा गई",
+   "say": "एक बकरी मुझे खा रही है, और उसने phone number से शुरू किया है।"
+  },
+  {
+   "shape": "I'll prove it",
+   "label": "“Best tuition” हटाइए",
+   "say": "अपने poster से “Best” शब्द आज ही हटा दीजिए।"
+  },
+  {
+   "shape": "The number",
+   "label": "Website, बिना coding",
+   "say": "अपने काम की website, बिना coding, आज शाम तक।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "poster",
+   "say": "एक बकरी मुझे *खा* रही है, और उसने phone *number* से शुरू किया है।",
+   "scene": "Close: big yellow goat eyes, chewing. The camera pulls back: a poster on an electric pole, the lower corner with the number is already missing. The drawn face on the poster looks down in horror."
+  },
+  {
+   "id": "b2",
+   "who": "poster",
+   "say": "मैं सुमन madam का tuition वाला *poster* हूँ। ये खंभा मेरा घर है।",
+   "scene": "The poster straightens its paper collar, proud. On it a small drawn Suman madam with a pointer. The goat swallows the last digit and burps."
+  },
+  {
+   "id": "b3",
+   "who": "poster",
+   "say": "हम *सौ* थे। आधे बारिश ले गई, बाक़ी पर शादी वाला poster चिपक गया।",
+   "scene": "Rain washes posters off a wall like tears. Then a hand with glue: splat, a wedding poster on top, only one paper finger still looks out."
+  },
+  {
+   "id": "b4",
+   "who": "poster",
+   "say": "मुझ पर लिखा था, “*Best* tuition।” अगले खंभे पर भी यही।",
+   "scene": "The camera runs along the street: pole, pole, pole, everywhere the same words 'Best tuition'. A child walks past all of them and looks at its phone."
+  },
+  {
+   "id": "b5",
+   "who": "poster, सुमन madam",
+   "say": "फिर madam ने Claude AI की एक free *skill* से कहा, “मेरे लिए web page लिख दो।”",
+   "scene": "Her table at night, a pile of copybooks, laptop light. The eaten poster lies next to the laptop and watches. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b6",
+   "who": "poster",
+   "say": "उसने पूछा, “ये line कोई दूसरा teacher भी लगा सकता है? तो *हटाओ*।”",
+   "scene": "Another teacher's hand comes in and simply takes the words 'Best tuition' away for his own poster. Real page with marker on 'Could a competitor paste your headline onto their page unchanged?'"
+  },
+  {
+   "id": "b7",
+   "who": "poster",
+   "say": "“Best tuition” गया, और आया, “एक batch में सिर्फ़ *चार* बच्चे।”",
+   "scene": "A sponge wipes the blackboard, new chalk words. Behind it the real room: four children, four hands up, madam looks at every copybook."
+  },
+  {
+   "id": "b8",
+   "who": "poster",
+   "say": "फिर, page पर button *एक* ही। “Free demo class, WhatsApp कीजिए।”",
+   "scene": "Seven buttons fight for space, madam lifts her pointer, six walk away with hanging heads. One big green button stays."
+  },
+  {
+   "id": "b9",
+   "who": "poster",
+   "say": "और झूठी *तारीफ़* एक भी नहीं।",
+   "scene": "A golden sticker 'No. 1 in India' wants to stick itself on, madam peels it off with two fingers. Real page with marker on 'No invented proof'."
+  },
+  {
+   "id": "b10",
+   "who": "poster",
+   "say": "Claude ने वही page बना दिया। *Share* दबाया, और link सबके लिए खुला, बिना coding।",
+   "scene": "The page we really built with these rules, on a phone, scrolls once. Small text: Share, Anyone with the link."
+  },
+  {
+   "id": "b11",
+   "who": "poster",
+   "say": "Colony के group में link गया, और madam का phone *बजा*।",
+   "scene": "The link hops from phone to phone through lit windows of a block of flats at night. Then her phone rings, she takes the chalk out of her hair."
+  },
+  {
+   "id": "b12",
+   "who": "poster",
+   "say": "नाम है, *Landing* *Page* *Copywriter*, GitHub पर free है।",
+   "scene": "The goat pulls the black bar away with its teeth. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b13",
+   "who": "poster",
+   "say": "मैं अब भी वही poster हूँ। बस अब मुझे कोई बकरी *खा* नहीं सकती।",
+   "scene": "The drawn madam from the poster now stands inside the phone and knocks on the glass from inside. The goat licks the screen, tries to bite, looks into the camera."
+  },
+  {
+   "id": "b14",
+   "who": "poster",
+   "say": "पूरा setup नीचे लिखा है। जो आज भी खंभे पर *poster* लगाता है, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The poster points down to the text. The goat eats the wedding poster instead, the groom's turban last. Name: @vipulsingh_ai."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Headline test: could a competitor paste your headline unchanged? Then it is too generic",
+   "where": "https://github.com/onewave-ai/claude-skills/blob/main/landing-page-copywriter/SKILL.md (Checks before delivering), read 2026-12-27"
+  },
+  {
+   "claim": "One primary action; no invented proof",
+   "where": "same page, Checks before delivering, read 2026-12-27"
+  },
+  {
+   "claim": "Claude's Free plan can share an artifact with 'Anyone with the link', most open without an account",
+   "where": "https://support.claude.com/en/articles/9547008-publishing-and-sharing-artifacts, read 2026-12-27"
+  },
+  {
+   "claim": "Free: MIT license",
+   "where": "https://github.com/onewave-ai/claude-skills/blob/main/LICENSE, read 2026-12-27"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Poster",
+   "look": "new, tells the story: a paper on a pole with a small drawn teacher whose face can be happy or shocked"
+  },
+  {
+   "name": "सुमन madam",
+   "look": "new, tutor: about 45, big glasses, long grey plait, blue saree, chalk dust, a wooden pointer"
+  },
+  {
+   "name": "बकरी",
+   "look": "new, no voice: white goat with yellow eyes, never stops chewing"
+  },
+  {
+   "name": "Four children",
+   "look": "new, small part"
+  }
+ ]
+}

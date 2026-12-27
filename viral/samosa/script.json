@@ -1,0 +1,152 @@
+{
+ "title": "उसका quotation समोसे में क्यों लिपटा था? 😳",
+ "language": "hi",
+ "label": "समोसा या quotation?",
+ "lead": "Hook 1: one picture says everything. Her work, her price and her pride are now a samosa paper, and everybody has eaten from such a paper.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "It happened to me",
+   "label": "समोसा या quotation?",
+   "say": "फ़रीदा ने समोसा ख़रीदा, और वो उसी के quotation में लिपटा था।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "Price भेजी, और customer गया",
+   "say": "Price भेजने के बाद customer चुप क्यों हो जाता है?"
+  },
+  {
+   "shape": "I'll prove it",
+   "label": "सिर्फ़ total मत लिखिए",
+   "say": "Quotation में सिर्फ़ total लिखना आज ही बंद कीजिए।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "quotation",
+   "say": "फ़रीदा ने समोसा ख़रीदा, और वो उसी के *quotation* में लिपटा था।",
+   "scene": "A street stall in the evening, steam, orange light. Farida bites into a samosa, looks at the paper, stops chewing. Zoom: her own name, her own handwriting, an oil stain."
+  },
+  {
+   "id": "b2",
+   "who": "quotation",
+   "say": "वो quotation *मैं* हूँ। पिछले हफ़्ते मुझमें अलमारी का दाम था, आज *चटनी* है।",
+   "scene": "The paper folds itself up in her hand, two oil stains blink like eyes, a green chutney drop runs down like a tear."
+  },
+  {
+   "id": "b3",
+   "who": "quotation",
+   "say": "फ़रीदा की अलमारी पर *हाथी* भी चढ़ जाए। पर मुझमें बस लिखा था, “अलमारी, अस्सी हज़ार।”",
+   "scene": "Her workshop, flying sawdust, a wonderful wardrobe. An elephant sits on it, it does not even creak. Hard cut to the paper: one single line, a lot of empty white."
+  },
+  {
+   "id": "b4",
+   "who": "quotation",
+   "say": "वो भी *पाँच* दिन बाद। तब तक customer किसी और को *advance* दे चुका था।",
+   "scene": "Five calendar pages fly away. The paper runs up the stairs, out of breath. The door opens: another carpenter already measures the wall, the customer gives him notes."
+  },
+  {
+   "id": "b5",
+   "who": "quotation",
+   "say": "फिर फ़रीदा ने नाप, photo, और पूरी बात *बोलकर*, Claude AI की एक free *skill* को दी।",
+   "scene": "She stands at a new customer's bare wall, tape in the teeth, and speaks into the phone. Numbers, a photo and sound waves fly in. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b6",
+   "who": "quotation, customer",
+   "say": "पहली चीज़, customer की बात, उसी के *शब्दों* में। “साड़ियाँ मुड़ें नहीं।”",
+   "scene": "The customer's sentence flies out of her mouth and lands as the first line on a new white paper. Real page with marker on 'restating the customer's need in their own words'."
+  },
+  {
+   "id": "b7",
+   "who": "quotation",
+   "say": "दूसरी, दाम *टुकड़ों* में। लकड़ी, काम, और fitting अलग।",
+   "scene": "A saw cuts the big number 80,000 into three clean pieces, they fall into three lines of the paper."
+  },
+  {
+   "id": "b8",
+   "who": "quotation",
+   "say": "तीसरी, सबसे ज़रूरी, इसमें क्या *शामिल* *नहीं* है।",
+   "scene": "A red box on the paper: दीवार की मरम्मत, बिजली का काम, पुरानी अलमारी हटाना. Real page with marker on 'The \"not included\" section is the most valuable part'."
+  },
+  {
+   "id": "b9",
+   "who": "quotation",
+   "say": "जहाँ दाम पता नहीं था, वहाँ skill ने *ख़ाली* जगह छोड़ी।",
+   "scene": "One line with an empty box that blinks. Farida takes the pencil from behind her ear and fills it in herself. Real page with marker on 'Never invent a rate'."
+  },
+  {
+   "id": "b10",
+   "who": "quotation",
+   "say": "फ़रीदा ने दाम भरे, और *उसी* शाम मैं customer के phone पर था।",
+   "scene": "The paper folds into a plane, flies through the evening city, past the samosa stall (the seller stretches out a hand and misses it) and lands on a phone."
+  },
+  {
+   "id": "b11",
+   "who": "quotation",
+   "say": "नाम है, *Proposal* *Builder*, Claude बनाने वाली company का, GitHub पर free है।",
+   "scene": "The black bar is planed away, wood curls fall. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b12",
+   "who": "quotation, समोसे वाला",
+   "say": "अब समोसे वाला पूछता है, “दीदी, आपके *काग़ज़* क्यों नहीं आते?”",
+   "scene": "The stall again. The seller holds a hot samosa in his bare fingers, throws it from hand to hand. Farida drinks her tea and smiles."
+  },
+  {
+   "id": "b13",
+   "who": "quotation",
+   "say": "क्योंकि अब मुझ पर चटनी नहीं, customer के *sign* हैं।",
+   "scene": "Close-up: the clean paper, a pen writes a name on it, the paper laughs because it tickles. Behind it the finished wardrobe with straight hanging saris, and on top a small elephant made of wood."
+  },
+  {
+   "id": "b14",
+   "who": "quotation",
+   "say": "पूरा setup नीचे लिखा है। जिसके quotation का *जवाब* नहीं आता, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The paper points down to the text. The seller tries to wrap a samosa in a phone. Name: @vipulsingh_ai."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Works from notes, voice memos and photos, without connected programs",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/proposal-builder/SKILL.md (Step 1), read 2026-12-27"
+  },
+  {
+   "claim": "Customer's need in their own words; price in lines; the 'not included' section is the most valuable part",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/proposal-builder/SKILL.md (Step 3) and reference/proposal_structure.md, read 2026-12-27"
+  },
+  {
+   "claim": "Never invent a rate, leave a placeholder",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/proposal-builder/SKILL.md (Step 2), read 2026-12-27"
+  },
+  {
+   "claim": "Dictation in the Claude phone app is free and has Hindi (beta)",
+   "where": "https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile, read 2026-12-27"
+  },
+  {
+   "claim": "Made by Anthropic, Apache License 2.0",
+   "where": "https://github.com/anthropics/knowledge-work-plugins, read 2026-12-27"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Quotation",
+   "look": "new, tells the story: a paper with two oil stains as eyes and a drop of green chutney"
+  },
+  {
+   "name": "फ़रीदा",
+   "look": "new, carpenter: short hair, safety glasses on the head, pencil behind the ear, green dungarees full of sawdust"
+  },
+  {
+   "name": "समोसे वाला",
+   "look": "new, helper: about 55, vest, towel on the shoulder, fingers that feel no heat"
+  },
+  {
+   "name": "The elephant",
+   "look": "new, no voice, one joke"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "title": "रात 2 बजे किसका message आया? 😨",
+ "language": "hi",
+ "label": "रात 2 बजे का message",
+ "lead": "Hook 1: night, one light, and somebody who should not be awake. It sounds like a ghost story, and then the storyteller is a suitcase.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The private moment",
+   "label": "रात 2 बजे का message",
+   "say": "रात के दो बजे message आया, और दुकान में सिर्फ़ मैं जाग रहा था।"
+  },
+  {
+   "shape": "The object truth",
+   "label": "6 साल, और कहीं नहीं गया",
+   "say": "मैं suitcase हूँ, और छह साल से कहीं नहीं गया।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "रात का customer सुबह कहाँ गया?",
+   "say": "रात को जो customer message करता है, वो सुबह तक क्यों नहीं रुकता?"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "suitcase",
+   "say": "रात के *दो* बजे message आया, और दुकान में सिर्फ़ *मैं* जाग रहा था।",
+   "scene": "A dark travel shop, blue moonlight, a globe, posters of beaches. A phone lights up on the counter and paints the wall green. In the corner two metal locks open like eyes."
+  },
+  {
+   "id": "b2",
+   "who": "customer",
+   "say": "“चौदह लोग हैं, *Goa* जाना है। सुबह तक बता दीजिए।”",
+   "scene": "The message as big as the wall. Out of it grows a beach with 14 people in sunglasses who wave and wait."
+  },
+  {
+   "id": "b3",
+   "who": "suitcase",
+   "say": "मैं चिल्लाया, “कबीर, *उठ* जा!” पर मेरी कौन सुनता है।",
+   "scene": "Kabir sleeps on the office sofa, a sleep mask with two aeroplanes on it. The suitcase jumps on its small wheels, claps its lid, falls over. Kabir smiles in his sleep."
+  },
+  {
+   "id": "b4",
+   "who": "suitcase",
+   "say": "मैं *suitcase* हूँ। *छह* साल से यहीं खड़ा हूँ, आज तक कहीं गया नहीं।",
+   "scene": "Quick pictures: customers with suitcases leave the shop, summer, rain, winter. He stays in the window, with a price tag and stickers he painted himself."
+  },
+  {
+   "id": "b5",
+   "who": "suitcase, customer",
+   "say": "सुबह कबीर ने जवाब दिया, तो लिखा आया, “रहने दीजिए, *booking* हो गई।”",
+   "scene": "Bright morning. Kabir types with a big smile. The 14 people on the beach turn around and walk into the shop next door. His smile stays, his eyes do not."
+  },
+  {
+   "id": "b6",
+   "who": "suitcase, कबीर",
+   "say": "उसने Claude AI की एक free *skill* से पूछा, “जब मैं सोऊँ, जवाब *कौन* दे?”",
+   "scene": "Evening, laptop light. The suitcase rolls closer and reads over his shoulder. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b7",
+   "who": "suitcase",
+   "say": "Skill बोली, “जवाब पहले से *लिखकर* रखो। अपना नाम, दो सवाल, और phone का *समय*।”",
+   "scene": "Three luggage tags swing into the picture: नाम, सवाल, समय. Real page with marker on 'names the business and a person, says when a human will call'."
+  },
+  {
+   "id": "b8",
+   "who": "कबीर",
+   "say": "“मैं कबीर। कहाँ जाना है, कितने लोग? मैं सुबह *नौ* बजे phone करूँगा।”",
+   "scene": "He writes it, each tag clicks onto its line. A tag with '10% OFF' wants to hang itself on too, the suitcase bites it off. Small text: ये message लिख लीजिए."
+  },
+  {
+   "id": "b9",
+   "who": "suitcase",
+   "say": "इसे WhatsApp Business के *Away* *Message* में डालिए, रात को ख़ुद जाएगा।",
+   "scene": "The message is packed into a small night-shift booth with a lamp. Small text: Tools, Away message, दुकान बंद होने का समय."
+  },
+  {
+   "id": "b10",
+   "who": "suitcase",
+   "say": "पर *नौ* मतलब नौ। वादा टूटा, तो customer गया।",
+   "scene": "A clock as big as the room, the hand jumps to 9. Kabir runs in with one shoe and a toothbrush and grabs the phone. Real page with marker on 'A promise missed is worse than no promise'."
+  },
+  {
+   "id": "b11",
+   "who": "suitcase",
+   "say": "फिर रात के दो बजे। *पंद्रह* लोग, Goa। जवाब ख़ुद गया, नौ बजे phone।",
+   "scene": "The same night shot as in the beginning. Green light, the message flies out by itself, Kabir sleeps, the suitcase does a small dance. Cut: 9:00, handshake."
+  },
+  {
+   "id": "b12",
+   "who": "suitcase",
+   "say": "नाम है, *Speed* *to* *Lead*, GitHub पर free है।",
+   "scene": "The black bar goes through an airport scanner and is gone. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b13",
+   "who": "suitcase",
+   "say": "पंद्रह लोग, suitcase *चौदह*। तो छह साल बाद, *मैं* भी Goa जा रहा हूँ।",
+   "scene": "The family counts its luggage, one child has clothes in both arms. All heads turn slowly to the corner. Kabir takes off the price tag. The suitcase rolls out of the door into the sun for the first time."
+  },
+  {
+   "id": "b14",
+   "who": "suitcase",
+   "say": "पूरा setup नीचे लिखा है। जिसका phone रात को *अकेला* बजता है, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "On the roof of a jeep, wind, sea, sunglasses on the locks. He points down to the text. A new sticker, this time a real one: Goa. Name: @vipulsingh_ai."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "The automatic reply names the business and a person, says when a human will call, invites a text reply, and sells nothing",
+   "where": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/speed-to-lead/SKILL.md (Phase 4a), read 2026-12-27"
+  },
+  {
+   "claim": "After-hours enquiries come before new work in the morning",
+   "where": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/speed-to-lead/SKILL.md (Phase 4c), read 2026-12-27"
+  },
+  {
+   "claim": "A promise missed is worse than no promise; a coupon in the first text reads as a robot",
+   "where": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/speed-to-lead/references/text-back-and-follow-up.md, read 2026-12-27"
+  },
+  {
+   "claim": "WhatsApp Business has a free Away message that can run outside business hours",
+   "where": "several guides and whatsappbusiness.com, seen as search results only, read 2026-12-27"
+  },
+  {
+   "claim": "Free: MIT license",
+   "where": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/LICENSE, read 2026-12-27"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Suitcase",
+   "look": "new, tells the story: old brown suitcase, two metal locks as eyes, the lid is the mouth, stickers he painted himself"
+  },
+  {
+   "name": "कबीर",
+   "look": "new, travel agent: round friendly face, yellow shirt, sleep mask with two aeroplanes on the forehead"
+  },
+  {
+   "name": "The Goa family",
+   "look": "new, small part: fifteen people as a group in sunglasses"
+  }
+ ]
+}

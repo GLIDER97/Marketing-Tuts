@@ -1,6 +1,6 @@
 # Plan for 20 new reels (reels 6 to 25), 26 December 2026
 
-The owner: "i want you to create total 20new reels". **Status: waiting for the owner's yes to this plan.** Nothing is written, recorded or drawn.
+The owner: "i want you to create total 20new reels". **Status: approved by the owner ("Approve the plan", 27 December 2026).**
 
 **How it was made:** 47 free YouTube searches on this day, 3,580 Shorts from the last 180 days (India, Hindi search). "x" is the views against that channel's own normal Short. It is a clue for Instagram, not proof. It proves the topic, not our story. Claude read titles and numbers, and could not watch the videos.
 **Tools:** Claude read what each tool says it does. **No tool of this plan is tested yet.** Each one is read in full and tested before its script. If it fails, it is changed and the owner is told. No tool is used twice, and none of the five old ones is used again.

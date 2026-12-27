@@ -1,0 +1,156 @@
+{
+ "title": "Map उसकी दुकान नाले में क्यों दिखाता था? 😳",
+ "language": "hi",
+ "label": "Salon, या नाला?",
+ "lead": "Hook 1: the calm voice that everybody knows sends a man into a drain. It is funny in the first second and shows the whole problem without explaining it.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "Instant recognition",
+   "label": "Salon, या नाला?",
+   "say": "“सौ मीटर बाद, नाले में उतरें। आप अपनी मंज़िल पर पहुँच गए हैं।”"
+  },
+  {
+   "shape": "The question nobody asked",
+   "label": "आपकी दुकान map पर कहाँ है?",
+   "say": "आपकी दुकान map पर कहाँ दिखती है? एक बार देखिए।"
+  },
+  {
+   "shape": "I'll prove it",
+   "label": "Map में ऊपर, पैसे देकर?",
+   "say": "Map में ऊपर आने के लिए पैसे मत दीजिए।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "map",
+   "say": "“सौ मीटर बाद, *नाले* में उतरें। आप अपनी मंज़िल पर *पहुँच* गए हैं।”",
+   "scene": "Morning lane. A man in office clothes looks only at his phone, one step, splash. He stands in the drain up to his knees. A buffalo next to him looks at him, chewing."
+  },
+  {
+   "id": "b2",
+   "who": "map",
+   "say": "मैं map की *आवाज़* हूँ। और ये आदमी सिर्फ़ बाल कटवाने निकला था।",
+   "scene": "Inside the phone: a blue arrow with a small calm mouth. The man lifts one shoe, water runs out of it."
+  },
+  {
+   "id": "b3",
+   "who": "map",
+   "say": "गुड्डू का salon बीस क़दम दूर था, *ख़ाली*।",
+   "scene": "The camera flies up: 20 steps away Guddu sits in his own barber chair and turns round and round. Opposite, a line of people out of the door."
+  },
+  {
+   "id": "b4",
+   "who": "map",
+   "say": "गुड्डू को लगा, कमी *cutting* में है। नहीं, कमी Google profile में थी।",
+   "scene": "Guddu cuts his own perfect hair again and again in the mirror, sad. A map sign falls through the roof into the drain outside: plop."
+  },
+  {
+   "id": "b5",
+   "who": "map",
+   "say": "रास्ता *बदल* रही हूँ। उसने अपनी और ऊपर की तीन दुकानों के screenshots लिए।",
+   "scene": "The lane turns like a steering wheel. Guddu's phone clicks four times, four pictures hang on the washing line with hair clips."
+  },
+  {
+   "id": "b6",
+   "who": "map, गुड्डू",
+   "say": "और Claude AI की एक free *skill* से पूछा, “फ़र्क़ क्या है?”",
+   "scene": "The four pictures fall into the laptop. A table grows out of it: 3 shops against Guddu, three red fields. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b7",
+   "who": "map",
+   "say": "पहला मोड़, *निशान*। Location खोलो, Adjust दबाओ, और उसे दुकान पर रखो।",
+   "scene": "A big road sign: मोड़ 1. Guddu pulls the red map sign out of the drain with both arms and pushes it into the ground in front of his door. Small text: Edit profile, Location, Adjust, Done, Save."
+  },
+  {
+   "id": "b8",
+   "who": "map",
+   "say": "दूसरा मोड़, *category*। तीनों ने लिखा था, Barber shop। गुड्डू ने, Beauty salon।",
+   "scene": "Road sign: मोड़ 2. Four shop boards side by side, his is pink. He turns his board around. Real page with marker on 'the highest-leverage single field when it's wrong'."
+  },
+  {
+   "id": "b9",
+   "who": "map",
+   "say": "तीसरा मोड़, *reviews*। तीनों जवाब देते थे, गुड्डू के यहाँ *सन्नाटा*।",
+   "scene": "Road sign: मोड़ 3. Nine customers stand in front of a counter and talk to an empty chair, a cricket sings. Guddu slides in and answers the first one with folded hands."
+  },
+  {
+   "id": "b10",
+   "who": "map",
+   "say": "कोई बोले, “पैसे दो, map में *ऊपर* ला दूँगा,” तो U-turn लीजिए। Google ये *बेचता* नहीं।",
+   "scene": "A man with sunglasses opens his coat, full of golden map signs. The road turns back in a U, the scooter leaves him in the dust. Small text: Google Help: ranking के लिए पैसे नहीं लिए जाते."
+  },
+  {
+   "id": "b11",
+   "who": "map",
+   "say": "अगले हफ़्ते, वही आदमी। “आप अपनी मंज़िल पर पहुँच गए हैं।” और सामने *गुड्डू*।",
+   "scene": "The same man, now with plastic bags over his shoes, walks with one careful toe. He looks up from the phone: warm light, Guddu opens the cloth like a bullfighter."
+  },
+  {
+   "id": "b12",
+   "who": "map",
+   "say": "नाम है, *Google* *Business* *Profile* skill, GitHub पर free है।",
+   "scene": "The black bar is shaved away with a razor and foam. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b13",
+   "who": "map",
+   "say": "गुड्डू के customers कम नहीं थे। वो सब *नाले* में खड़े थे।",
+   "scene": "The camera pulls back over the drain: twelve people stand in it, all with a phone in the hand, all look up at the same time. The buffalo has a new haircut."
+  },
+  {
+   "id": "b14",
+   "who": "map",
+   "say": "पूरा setup नीचे लिखा है। जिसकी दुकान *map* पर ग़लत दिखती है, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The arrow points down to the text, then to the name @vipulsingh_ai. The twelve walk out of the drain in a line, wet shoes, straight into the salon."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Compares the shop with the top 3 on the map, field by field, from phone screenshots",
+   "where": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/google-business-profile/SKILL.md (Phase 1 and 2), read 2026-12-27"
+  },
+  {
+   "claim": "A wrong primary category is the highest-leverage single field, compare it with the top 3",
+   "where": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/google-business-profile/SKILL.md (Phase 4), read 2026-12-27"
+  },
+  {
+   "claim": "Reply share: compare how many of the last 20 reviews have an owner reply",
+   "where": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/google-business-profile/SKILL.md (Phase 2), read 2026-12-27"
+  },
+  {
+   "claim": "There is no way to request or pay for a better local ranking on Google",
+   "where": "https://support.google.com/business/answer/7091 (seen as a search result, the page does not open here), read 2026-12-27"
+  },
+  {
+   "claim": "Moving the map sign: Edit profile, Location, Adjust, Done, Save",
+   "where": "https://support.google.com/business/answer/2853879 (seen as a search result, the page does not open here), read 2026-12-27"
+  },
+  {
+   "claim": "Free: MIT license",
+   "where": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/LICENSE, read 2026-12-27"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Map की आवाज़",
+   "look": "new, tells the story: a blue map arrow with a small calm mouth, never excited"
+  },
+  {
+   "name": "गुड्डू",
+   "look": "new, barber: huge perfect wave of hair, comb behind the ear, red apron with white stripes, thin moustache"
+  },
+  {
+   "name": "The wet customer",
+   "look": "new, helper: office shirt, tie, bag, trousers wet to the knee"
+  },
+  {
+   "name": "The buffalo",
+   "look": "new, no voice"
+  }
+ ]
+}
