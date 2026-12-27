@@ -1,0 +1,146 @@
+{
+ "title": "उसने हर बार एक गुलाब जामुन क्यों हटाया? 😮",
+ "language": "hi",
+ "label": "दाम कम? मिठाई भी कम!",
+ "lead": "Hook 1: a sweet watches how his brother is taken away. It is funny and a little scary, and the whole rule of the reel is already in this one picture.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "It happened to me",
+   "label": "दाम कम? मिठाई भी कम!",
+   "say": "Customer बोला, “दाम कम कीजिए,” और आंटी ने प्लेट से मेरा भाई उठा लिया।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "Discount दिया? और माँगेगा",
+   "say": "एक बार discount दे दो, तो customer दोबारा क्यों माँगता है?"
+  },
+  {
+   "shape": "I'll prove it",
+   "label": "“चलो, ठीक है” बंद",
+   "say": "“चलो, ठीक है” बोलना आज ही बंद कीजिए।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "गुलाब जामुन, customer",
+   "say": "Customer बोला, “दाम *कम* कीजिए,” और आंटी ने प्लेट से मेरा *भाई* उठा लिया।",
+   "scene": "Close: four shining gulab jamuns on a steel plate. Two bangled fingers come down like a crane in a film and lift one out. The other three look up with open mouths."
+  },
+  {
+   "id": "b2",
+   "who": "गुलाब जामुन",
+   "say": "मैं *गुलाब* *जामुन* हूँ। इस प्लेट पर हम चार भाई थे।",
+   "scene": "The camera pulls back: a wedding hall in the afternoon, empty tables, big copper pots. Madhu aunty and the customer sit face to face like chess players, the plate between them, a clock ticks."
+  },
+  {
+   "id": "b3",
+   "who": "गुलाब जामुन",
+   "say": "पिछली शादी में मधु आंटी ने हर बार कहा, “चलो, *ठीक* है।” और ख़ाली *भगोना* लेकर घर लौटीं।",
+   "scene": "Quick look back at night: two hundred guests eat, behind them Aunty scrapes a huge empty pot, one coin falls out and rolls away."
+  },
+  {
+   "id": "b4",
+   "who": "गुलाब जामुन",
+   "say": "क्योंकि *मुफ़्त* में दिया discount एक ही बात सिखाता है, और *माँगो*।",
+   "scene": "The customer opens his hand, a note lands in it. A second hand grows, then a third. Real page with marker on \"teaches the buyer the next ask is also free\"."
+  },
+  {
+   "id": "b5",
+   "who": "गुलाब जामुन",
+   "say": "इस बार आंटी एक रात पहले बैठीं, Claude AI की एक free *skill* के साथ।",
+   "scene": "Her kitchen at night, steam, the phone leans on a jar of cardamom. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b6",
+   "who": "गुलाब जामुन",
+   "say": "पहले बनीं *दो* list। मैं क्या दूँगी, और बदले में क्या *लूँगी*।",
+   "scene": "Two long kitchen bills hang side by side, every line on the left gets a thread to a line on the right. Real page with marker on \"Write two separate lists\"."
+  },
+  {
+   "id": "b7",
+   "who": "गुलाब जामुन",
+   "say": "फिर वो दाम, जिसके नीचे सिर्फ़ *नमस्ते* है।",
+   "scene": "A thick line of flour on the black kitchen stone. The number below it is wiped away, two hands fold: namaste."
+  },
+  {
+   "id": "b8",
+   "who": "गुलाब जामुन",
+   "say": "और एक नियम। दाम *घटेगा*, तो प्लेट से कुछ *हटेगा*।",
+   "scene": "Back at the table. The number on the calculator falls, at the same moment the second sweet flies up, then the third. Real page with marker on \"never reduce price without removing scope\"."
+  },
+  {
+   "id": "b9",
+   "who": "गुलाब जामुन, customer, मधु आंटी",
+   "say": "“चाट counter भी लगा दीजिए।” आंटी बोलीं, “*अगर* advance आज, *तो* चाट मेरी तरफ़ से।”",
+   "scene": "Two scale pans: on one a tiny chaat counter with a light, on the other an envelope. They stand exactly level. The customer slowly takes out his pen."
+  },
+  {
+   "id": "b10",
+   "who": "गुलाब जामुन, customer",
+   "say": "Customer ने फिर मुँह खोला। आंटी का हाथ *मेरी* तरफ़ आया, और वो चिल्लाया, “*रुकिए!* दाम ठीक है।”",
+   "scene": "Seen from below, from the last sweet: a giant hand comes closer, it closes its eyes, a drop of syrup like sweat. The customer throws himself over the plate and signs."
+  },
+  {
+   "id": "b11",
+   "who": "गुलाब जामुन",
+   "say": "नाम है, *Concession* *Planner*, GitHub पर free है।",
+   "scene": "The lid of a steaming pot lifts, the black bar goes up with the steam. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b12",
+   "who": "गुलाब जामुन",
+   "say": "उस दिन आंटी का *दाम* बच गया। मैं *नहीं* बचा।",
+   "scene": "Aunty looks left, looks right, smiles, and eats the last gulab jamun. The picture goes dark from above like a closing mouth: gulp."
+  },
+  {
+   "id": "b13",
+   "who": "गुलाब जामुन",
+   "say": "पूरा setup नीचे लिखा है। जो हर बार “चलो, *ठीक* है” बोल देता है, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "Inside a warm red cave of a belly he sits with a small torch, next to a samosa who already lives there, and speaks with an echo. Name: @vipulsingh_ai."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "A give without a get teaches the buyer the next ask is also free",
+   "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/negotiation-concession-planner/SKILL.md (Failure modes, Unilateral discounting), read 2026-12-27"
+  },
+  {
+   "claim": "Write two separate lists: what you give, what you demand in exchange",
+   "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/negotiation-concession-planner/SKILL.md (Workflow, step 2), read 2026-12-27"
+  },
+  {
+   "claim": "Walk-away line written before the talk",
+   "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/negotiation-concession-planner/SKILL.md (Workflow, step 5), read 2026-12-27"
+  },
+  {
+   "claim": "Never reduce price without removing scope",
+   "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/negotiation-concession-planner/SKILL.md (Procurement counter-tactics), read 2026-12-27"
+  },
+  {
+   "claim": "\"If you can do X, then we can consider Y\", never an unconditional give",
+   "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/negotiation-concession-planner/SKILL.md (step 10) and references/trade-language.md, read 2026-12-27"
+  },
+  {
+   "claim": "Free: MIT license",
+   "where": "https://github.com/mbfinotti/sales-skills/blob/main/LICENSE, read 2026-12-27"
+  }
+ ],
+ "cast": [
+  {
+   "name": "आख़िरी गुलाब जामुन",
+   "look": "new, tells the story: round, shining with syrup, big worried eyes, a small pistachio like a hat"
+  },
+  {
+   "name": "मधु आंटी",
+   "look": "new, caterer: about 50, hair net, apron with sunflowers, gold bangles, a very long ladle that she holds like a sword"
+  },
+  {
+   "name": "The customer",
+   "look": "new, helper: father of the bride, reading glasses on a chain, a big calculator, checked jacket"
+  }
+ ]
+}

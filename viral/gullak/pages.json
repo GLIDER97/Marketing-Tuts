@@ -1,0 +1,49 @@
+{
+ "three": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/SKILL.md",
+  "width": 372,
+  "from": "Score each customer.",
+  "to": "or repeat-late",
+  "mark": [
+   "good-payer",
+   "occasionally-late",
+   "repeat-late"
+  ]
+ },
+ "one": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/reference/tone-matching.md",
+  "width": 372,
+  "from": "Every reminder includes",
+  "to": "payment link or instructions",
+  "mark": [
+   "invoice number(s), total amount due, original due date, days overdue"
+  ]
+ },
+ "call": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/reference/tone-matching.md",
+  "width": 372,
+  "from": "One call to action per email",
+  "to": "Never two",
+  "mark": [
+   "One call to action per email."
+  ]
+ },
+ "paid": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/SKILL.md",
+  "width": 372,
+  "from": "Never include a customer who paid",
+  "to": "instead",
+  "mark": [
+   "Never include a customer who paid in the last 14 days."
+  ]
+ },
+ "name": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/SKILL.md",
+  "width": 372,
+  "from": "Invoice Chase",
+  "to": "Pull the AR aging report",
+  "mark": [
+   "Invoice Chase"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "floor": {
+  "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/pricing/SKILL.md",
+  "width": 372,
+  "from": "Not cost-based",
+  "to": "set the price",
+  "mark": [
+   "cost is a floor, never the basis"
+  ]
+ },
+ "three": {
+  "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/pricing/SKILL.md",
+  "width": 372,
+  "from": "Good-Better-Best Framework",
+  "to": "2-3x Better price",
+  "mark": [
+   "Good-Better-Best Framework"
+  ]
+ },
+ "big": {
+  "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/pricing/SKILL.md",
+  "width": 372,
+  "from": "Anchoring:",
+  "to": "best value",
+  "mark": [
+   "Show higher-priced option first"
+  ]
+ },
+ "name": {
+  "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/pricing/SKILL.md",
+  "width": 372,
+  "from": "Pricing Strategy",
+  "to": "You are an expert",
+  "mark": [
+   "Pricing Strategy"
+  ]
+ }
+}

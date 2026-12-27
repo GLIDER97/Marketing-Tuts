@@ -19,9 +19,9 @@ The owner: "i want you to create total 20new reels". **Status: approved by the o
 | Reel | Business, person | Who tells the story | Working title | What people learn | Free tool | Proof |
 |---|---|---|---|---|---|---|
 | 11 | Caterer, मधु आंटी | the last गुलाब जामुन on the plate | उसने हर बार एक गुलाब जामुन क्यों हटाया? 😮 | Never give a discount without getting something back | `negotiation-concession-planner`, mbfinotti/sales-skills | 315,320 (9x) https://youtube.com/shorts/e0A6L4wDp7k |
-| 12 | Pest control, पिंटू | the cockroach who loves his bad reviews | कॉकरोच उससे क्यों नहीं डरते थे? 🪳 | A calm answer to a bad review that wins the next reader | `review-response-writer`, onewave-ai/claude-skills | 67,132 (23x) https://youtube.com/shorts/Vd8Np3yl9_A (on deleting reviews: we teach answering) |
-| 13 | Logo designer, तारा | the unpaid bill, who gets older every day | उसका bill बूढ़ा क्यों हो गया? 👴 | Who owes money, and a polite message for each | `invoice-chase`, anthropics/knowledge-work-plugins | 247,997 (104x) https://youtube.com/shorts/dAlcoapbnb8 (on lent money, a religious talk), 55,095 (6.5x) https://youtube.com/shorts/Xz8oA6L8R7o |
-| 14 | House painter, लता दीदी | the wall she paints | 5 घर paint किए, बचा कुछ नहीं? 🎨 | Set the price by the worth of the work, with 3 choices | `pricing`, coreyhaines31/marketingskills | 1,846,515 (610x, only 9 Shorts to compare) https://youtube.com/shorts/J1kuRHiSsd4 |
+| 12 | Pest control, पिंटू | the cockroach father who reads the bad reviews as a bedtime story | कॉकरोच उससे क्यों नहीं डरते थे? 😳 | A calm answer to a bad review that wins the next reader | `review-response-writer`, onewave-ai/claude-skills | 67,132 (23x) https://youtube.com/shorts/Vd8Np3yl9_A (on deleting reviews: we teach answering) |
+| 13 | Logo designer, तारा | her hungry clay money box (changed on 27 December 2026: a bill would be the third paper in a row that tells a story) | उसने एक message 60 बार क्यों मिटाया? 😳 | Who owes money, and a polite message for each | `invoice-chase`, anthropics/knowledge-work-plugins | 247,997 (104x) https://youtube.com/shorts/dAlcoapbnb8 (on lent money, a religious talk), 55,095 (6.5x) https://youtube.com/shorts/Xz8oA6L8R7o |
+| 14 | House painter, लता दीदी | the wall she paints | उसने 5 घर रंगे, फिर जेब ख़ाली क्यों? 😳 | Set the price by the worth of the work, with 3 choices | `pricing`, coreyhaines31/marketingskills | 1,846,515 (610x, only 9 Shorts to compare) https://youtube.com/shorts/J1kuRHiSsd4 |
 | 15 | DJ, जग्गी | his big speaker | उसकी party में कोई क्यों नहीं आया? 😶 | A clean poster with AI, without a designer | `canvas-design`, anthropics/skills | 67,610 (439x) https://youtube.com/shorts/8lDXyglol10, 387,951 https://youtube.com/shorts/Uhs6Bj52M24 |
 
 ## Group 3
@@ -57,6 +57,7 @@ The owner: "i want you to create total 20new reels". **Status: approved by the o
 **Time:** 13 to 20 minutes a reel after the script is approved (measured on reels 2 to 5), so about 5 to 7 hours of Claude's work for all 20, scripts and tool tests not counted.
 
 ## To check before the script
+- Reels 11 to 15: all five tools are read in full and tested (`tool-test.md` in each folder). `pricing` is written mostly for software, `canvas-design` has no Hindi letters: both are said in the texts.
 - Reel 19: can the pack be used on Claude's free plan? If not, say so in the reel or show the single skills.
 - Reels 6, 9, 13, 18: made for connected programs, but the texts say an uploaded file or pasted text is enough. Test exactly this way.
 - Reels 7 and 8: written for the USA. Test with an Indian shop and WhatsApp.

@@ -1,0 +1,39 @@
+{
+ "ten": {
+  "url": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
+  "width": 372,
+  "from": "What happens next",
+  "to": "10% essential text",
+  "mark": [
+   "90% visual design, 10% essential text"
+  ]
+ },
+ "over": {
+  "url": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
+  "width": 372,
+  "from": "Regardless of text scale",
+  "to": "proper margins",
+  "mark": [
+   "nothing overlaps"
+  ]
+ },
+ "colour": {
+  "url": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
+  "width": 372,
+  "from": "using a limited color palette",
+  "to": "intentional and cohesive",
+  "mark": [
+   "limited color palette"
+  ]
+ },
+ "name": {
+  "url": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
+  "width": 372,
+  "from": "canvas-design",
+  "to": "Create beautiful visual art",
+  "mark": [
+   "canvas-design"
+  ],
+  "skip": 1
+ }
+}

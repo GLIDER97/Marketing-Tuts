@@ -1,0 +1,38 @@
+{
+ "reader": {
+  "url": "https://github.com/onewave-ai/claude-skills/blob/main/review-response-writer/SKILL.md",
+  "width": 372,
+  "from": "The response to a bad review is not",
+  "to": "next five years",
+  "mark": [
+   "not for the reviewer"
+  ]
+ },
+ "fix": {
+  "url": "https://github.com/onewave-ai/claude-skills/blob/main/review-response-writer/SKILL.md",
+  "width": 372,
+  "from": "LEGITIMATE COMPLAINT",
+  "to": "complaint-for-discount",
+  "mark": [
+   "acknowledge the specific failure without excuses, state the fix made"
+  ]
+ },
+ "argue": {
+  "url": "https://github.com/onewave-ai/claude-skills/blob/main/review-response-writer/SKILL.md",
+  "width": 372,
+  "from": "Never argue, never sarcasm",
+  "to": "not the reviewer",
+  "mark": [
+   "Never argue"
+  ]
+ },
+ "name": {
+  "url": "https://github.com/onewave-ai/claude-skills/blob/main/review-response-writer/SKILL.md",
+  "width": 372,
+  "from": "Review Response Writer",
+  "to": "The response to a bad review",
+  "mark": [
+   "Review Response Writer"
+  ]
+ }
+}

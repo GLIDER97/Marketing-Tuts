@@ -1,0 +1,142 @@
+{
+ "title": "उसने 5 घर रंगे, फिर जेब ख़ाली क्यों? 😳",
+ "language": "hi",
+ "label": "दीवार ने सब सुन लिया",
+ "lead": "Hook 1: everybody knows the saying that walls have ears. Here the wall really has them, and what she heard hurts every person who ever said a price too fast.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The object truth",
+   "label": "दीवार ने सब सुन लिया",
+   "say": "दीवारों के कान होते हैं, और मैंने अभी लता दीदी का नुक़सान सुना है।"
+  },
+  {
+   "shape": "Instant recognition",
+   "label": "दाम बोलते ही पछतावा",
+   "say": "आपके दाम पर customer ने एक second में हाँ कर दी? तो दाम कम था।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "काम बहुत, पैसा कहाँ?",
+   "say": "काम रोज़ मिलता है, फिर महीने के अंत में बचता क्यों नहीं?"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "दीवार",
+   "say": "दीवारों के *कान* होते हैं, और मैंने अभी लता दीदी का *नुक़सान* सुना है।",
+   "scene": "A cracked wall in an empty room, evening sun. Plaster falls, two real ears push out of the wall, the long crack in the middle is her mouth."
+  },
+  {
+   "id": "b2",
+   "who": "दीवार, मालिक",
+   "say": "दीदी ने मुझे रंगने के *आठ* हज़ार बोले। वो निकलीं, और मालिक हँसा, “मैं तो *पंद्रह* सोचे बैठा था!”",
+   "scene": "Lata didi with a roller goes out whistling. The door is not yet closed: the owner dances with a cushion. The wall turns pale."
+  },
+  {
+   "id": "b3",
+   "who": "दीवार",
+   "say": "पाँच घर ऐसे ही रंगे, और जेब में बचा बस *एक* सिक्का।",
+   "scene": "Five houses in five colours fall past like cards. After each one a hand takes: paint, ladder, auto, lunch. Lata turns out her pocket, one coin and a lot of dust."
+  },
+  {
+   "id": "b4",
+   "who": "दीवार",
+   "say": "दीदी दाम में बस रंग के *डिब्बे* गिनती थीं।",
+   "scene": "She sits on the ladder and counts tins on her fingers. Behind her, not counted: a repaired crack, clean floor, a saved sofa."
+  },
+  {
+   "id": "b5",
+   "who": "दीवार, लता दीदी",
+   "say": "फिर उन्होंने Claude AI की एक free *skill* से पूछा, “मेरा *सही* दाम क्या है?”",
+   "scene": "Lunch break on an upside-down bucket, the phone on a paint tin. The wall leans over to read. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b6",
+   "who": "दीवार",
+   "say": "उसने कहा, ख़र्चा *फ़र्श* है, दाम उससे *ऊपर* शुरू होता है।",
+   "scene": "The camera drops to the floor, a tile opens one eye, very proud. A line rises from it up the wall. Real page with marker on \"cost is a floor, never the basis\"."
+  },
+  {
+   "id": "b7",
+   "who": "दीवार",
+   "say": "दाम उस *परेशानी* का लगाओ, जो तुम मिटाती हो। सीलन, बदबू, शादी से पहले की *भागदौड़*।",
+   "scene": "Three monsters behind the sofa: a wet patch, a green cloud, a running calendar. Lata's roller goes over them, one stroke each, gone."
+  },
+  {
+   "id": "b8",
+   "who": "दीवार",
+   "say": "फिर एक दाम की जगह *तीन*। सिर्फ़ रंग। रंग और सीलन का इलाज। या सब कुछ, शादी से *पहले*।",
+   "scene": "Three doors in three colours swing open one after the other, behind each a finished room, each brighter than the last. Real page with marker on \"Good-Better-Best Framework\"."
+  },
+  {
+   "id": "b9",
+   "who": "दीवार",
+   "say": "और सबसे *बड़ा* वाला सबसे पहले दिखाओ।",
+   "scene": "The biggest door steps in front of the other two and bows. Real page with marker on \"Show higher-priced option first\"."
+  },
+  {
+   "id": "b10",
+   "who": "दीवार",
+   "say": "मालिक ने फिर बुलाया, पूरे घर के लिए। बड़ा दाम देखकर चौंका, और *बीच* वाले पर उँगली रख दी।",
+   "scene": "Seen from the wall: three cards on the table, the owner's eyes go wide, his finger wanders, stops in the middle. The ears of the wall wiggle."
+  },
+  {
+   "id": "b11",
+   "who": "दीवार",
+   "say": "नाम है, *Pricing* skill, GitHub पर free है।",
+   "scene": "The paint roller rolls the black bar away. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b12",
+   "who": "दीवार",
+   "say": "और दीदी के जाते ही मालिक ने क्या *कहा*, बताऊँ? वो बोला, “इससे तो…” *म्म्म!*",
+   "scene": "She whispers to the camera, comes closer. Lata's putty knife comes from the side and closes the crack, that was her mouth. Two wide eyes, silence."
+  },
+  {
+   "id": "b13",
+   "who": "लता दीदी",
+   "say": "पूरा setup नीचे लिखा है। जो अपना दाम *कम* बोलता है, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "Lata leans on the smooth wall and wipes the knife. The ears are still there, she paints one of them yellow. Name: @vipulsingh_ai."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Cost is a floor, never the basis; price by the value delivered",
+   "where": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/pricing/SKILL.md (Value-Based Pricing), read 2026-12-27"
+  },
+  {
+   "claim": "Three packages: Good-Better-Best",
+   "where": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/pricing/SKILL.md (Tier Structure) and references/tier-structure.md, read 2026-12-27"
+  },
+  {
+   "claim": "Anchoring: show the higher-priced option first",
+   "where": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/pricing/SKILL.md (Pricing Psychology), read 2026-12-27"
+  },
+  {
+   "claim": "The skill is written mostly for software companies, services are one of its choices",
+   "where": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/pricing/SKILL.md (first lines and Business Context), read 2026-12-27"
+  },
+  {
+   "claim": "Free: MIT license",
+   "where": "https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE, read 2026-12-27"
+  }
+ ],
+ "cast": [
+  {
+   "name": "दीवार",
+   "look": "new, tells the story: an old wall with two real ears, a long crack as the mouth and two damp spots as eyes"
+  },
+  {
+   "name": "लता दीदी",
+   "look": "new, painter: about 35, a cap folded from newspaper, white overall with spots in all colours, roller on the shoulder"
+  },
+  {
+   "name": "मालिक",
+   "look": "new, helper: house owner, silk dressing gown, slippers, a cushion under the arm"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "title": "उसकी party में कोई क्यों नहीं आया? 😶",
+ "language": "hi",
+ "label": "Party में बस एक आदमी",
+ "lead": "Hook 1: the only guest came to buy a mattress. One sentence, one laugh, and everybody wants to know what was wrong with the poster.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "It happened to me",
+   "label": "Party में बस एक आदमी",
+   "say": "पूरी party में एक आदमी आया, और वो गद्दा ख़रीदने आया था।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "Poster लगाया, कोई नहीं आया",
+   "say": "आपका poster सब देखते हैं, फिर कोई आता क्यों नहीं?"
+  },
+  {
+   "shape": "The number",
+   "label": "Poster में सिर्फ़ 4 बातें",
+   "say": "अच्छे poster को सिर्फ़ चार बातें चाहिए। बाक़ी सब हटा दीजिए।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "Speaker",
+   "say": "पूरी party में *एक* आदमी आया, और वो *गद्दा* ख़रीदने आया था।",
+   "scene": "A huge hall, lights spin, smoke, a hundred empty chairs. In the middle one uncle in slippers with a tape measure, he measures the dance floor."
+  },
+  {
+   "id": "b2",
+   "who": "Speaker",
+   "say": "मैं DJ जग्गी का *speaker* हूँ। मैंने पूरी जान लगा दी, और सामने बस *अंकल* थे।",
+   "scene": "A big old speaker with one tooth of the grille missing, his cone beats like a heart. Jaggi behind him, one hand still in the air, slowly lets it fall."
+  },
+  {
+   "id": "b3",
+   "who": "अंकल",
+   "say": "“गद्दे *कहाँ* हैं?”",
+   "scene": "The music stops with a scratch. Uncle looks up, very friendly. Echo: कहाँ हैं, कहाँ हैं."
+  },
+  {
+   "id": "b4",
+   "who": "Speaker",
+   "say": "ग़लती *poster* की थी। सात font, नौ रंग, और तारीख़ इतनी छोटी कि *चींटी* पढ़े।",
+   "scene": "The old poster on a wall screams in all colours, letters fight for a place. The camera races into a corner: an ant with glasses reads the date."
+  },
+  {
+   "id": "b5",
+   "who": "Speaker",
+   "say": "लोगों को लगा, कहीं *sale* लगी है।",
+   "scene": "A family passes, father nods: big sale. Jaggi, drawn on the poster, is hidden behind a yellow star that says 50%."
+  },
+  {
+   "id": "b6",
+   "who": "Speaker",
+   "say": "फिर जग्गी ने Claude AI की एक free *skill* को बस *चार* बातें दीं। क्या, कब, कहाँ, और number।",
+   "scene": "Night, Jaggi sits on the speaker, the laptop on his knees. Four records slide one by one into the laptop. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b7",
+   "who": "Speaker",
+   "say": "उसका नियम है, *नौ* हिस्से चित्र, और *एक* हिस्सा शब्द।",
+   "scene": "A cake of ten pieces, nine become one picture of light, one stays for words. Real page with marker on \"90% visual design, 10% essential text\"."
+  },
+  {
+   "id": "b8",
+   "who": "Speaker",
+   "say": "रंग गिने-चुने, और कोई चीज़ दूसरी पर *चढ़े* नहीं।",
+   "scene": "The bouncer of the party holds the door: seven fonts and six colours must go home. Real page with marker on \"nothing overlaps\"."
+  },
+  {
+   "id": "b9",
+   "who": "Speaker",
+   "say": "ये रहा poster, हमने *सच* में इसी skill से बनाया।",
+   "scene": "Full screen: the real poster we made, orange rings around a speaker cone, three seconds, slow zoom to the date."
+  },
+  {
+   "id": "b10",
+   "who": "Speaker",
+   "say": "बस इसके font में *हिंदी* नहीं है, तो शब्द English *letters* में लिखवाइए।",
+   "scene": "The Hindi letters arrive at the poster and turn into empty boxes, one after the other, exactly like in our test."
+  },
+  {
+   "id": "b11",
+   "who": "Speaker",
+   "say": "अगले शनिवार दरवाज़ा खुला, और लोग आते ही *गए*।",
+   "scene": "Seen from the speaker: the door opens, light, feet, a hundred feet. Jaggi's hand goes up again and this time a hundred hands answer."
+  },
+  {
+   "id": "b12",
+   "who": "Speaker",
+   "say": "नाम है, *Canvas* *Design*, Claude बनाने वाली company का, GitHub पर free है।",
+   "scene": "The bass blows the black bar away. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b13",
+   "who": "Speaker",
+   "say": "और *गद्दे* वाले अंकल? उस रात सबसे *आख़िर* में वही घर गए।",
+   "scene": "Morning, empty hall, confetti. Uncle dances alone with the tape measure like with a partner. Then he falls happily asleep on the speaker, that was a mattress after all."
+  },
+  {
+   "id": "b14",
+   "who": "Speaker",
+   "say": "पूरा setup नीचे लिखा है। जिसका poster कोई नहीं *पढ़ता*, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The speaker whispers, because Uncle sleeps on him. Jaggi puts a jacket over Uncle. Name: @vipulsingh_ai."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "90% visual design, 10% essential text; limited colour palette; nothing falls off the page and nothing overlaps",
+   "where": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md, read 2026-12-27"
+  },
+  {
+   "claim": "None of the 54 fonts of the skill has Hindi letters",
+   "where": "our own test, tool-test.md, read 2026-12-27"
+  },
+  {
+   "claim": "Skills and making files (PNG, PDF) work on the Free plan, with \"Code execution and file creation\" switched on",
+   "where": "https://support.claude.com/en/articles/12512180-using-skills-in-claude and https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, read 2026-12-27"
+  },
+  {
+   "claim": "Made by Anthropic, Apache License 2.0",
+   "where": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/LICENSE.txt, read 2026-12-27"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Speaker",
+   "look": "new, tells the story: a big old loudspeaker, the cone is his mouth, two small knobs are his eyes, one piece of the grille is missing"
+  },
+  {
+   "name": "जग्गी",
+   "look": "new, DJ: about 24, silver jacket, star shaved into the side of the hair, glasses that glow"
+  },
+  {
+   "name": "गद्दे वाले अंकल",
+   "look": "new, helper: about 60, slippers, sweater vest, tape measure, a wonderful dancer"
+  }
+ ]
+}

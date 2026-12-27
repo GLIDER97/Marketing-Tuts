@@ -1,0 +1,142 @@
+{
+ "title": "कॉकरोच उससे क्यों नहीं डरते थे? 😳",
+ "language": "hi",
+ "label": "कॉकरोच की bedtime story",
+ "lead": "Hook 1: nobody has seen this picture before, a cockroach father reads a bad review as a bedtime story. It says at once who is happy about your bad answer.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The private moment",
+   "label": "कॉकरोच की bedtime story",
+   "say": "हम कॉकरोच हर रात सोने से पहले पिंटू के bad review पढ़ते हैं।"
+  },
+  {
+   "shape": "The question nobody asked",
+   "label": "Review नहीं, जवाब पढ़ते हैं",
+   "say": "Bad review के नीचे आपका जवाब कौन पढ़ता है?"
+  },
+  {
+   "shape": "I'll prove it",
+   "label": "“झूठ है!” मत लिखिए",
+   "say": "Bad review के जवाब में “ये झूठ है” कभी मत लिखिए।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "कॉकरोच पापा",
+   "say": "हम कॉकरोच हर रात सोने से पहले पिंटू के *bad* *review* पढ़ते हैं।",
+   "scene": "Under a kitchen sink at night, warm light of a match. Six small ones lie in a matchbox bed under a tea bag blanket. Father, with a night cap and round glasses, holds a phone as big as a wall."
+  },
+  {
+   "id": "b2",
+   "who": "कॉकरोच पापा, बच्चा",
+   "say": "“दो दिन में कॉकरोच वापस आ गए। *एक* star।” बच्चे बोले, “पापा, *फिर* से!”",
+   "scene": "On the phone one golden star, father reads with a hero voice and a shadow play on the wall. The little ones jump on the matchbox."
+  },
+  {
+   "id": "b3",
+   "who": "कॉकरोच पापा, पिंटू",
+   "say": "और नीचे पिंटू का जवाब, “*झूठ!* गंदगी आपके घर में है!”",
+   "scene": "Pintu in his van, red face, types with one finger so hard that the phone smokes. Cut: the cockroaches clap with all six legs."
+  },
+  {
+   "id": "b4",
+   "who": "कॉकरोच पापा",
+   "say": "नया customer वही जवाब पढ़ता, और phone *रख* देता। हमारी *सात* पुश्तें इसी रसोई में पलीं।",
+   "scene": "A row of kitchens, in every one a hand reaches for the phone, reads, puts it down. Then a wall of family photos in tiny golden frames, seven generations with moustaches."
+  },
+  {
+   "id": "b5",
+   "who": "कॉकरोच पापा",
+   "say": "फिर एक रात पिंटू ने वही review, Claude AI की एक free *skill* को दिखाया।",
+   "scene": "Pintu alone on the step of his van, blue light on his face. Father watches from a drain with opera glasses. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b6",
+   "who": "कॉकरोच पापा",
+   "say": "उसने कहा, ये जवाब वो customer पढ़ेगा, जो *कल* आएगा। उसी के लिए *लिखो*।",
+   "scene": "Behind the one angry reader a door opens, a long queue of quiet people stands there and reads over the shoulder. Real page with marker on \"not for the reviewer\"."
+  },
+  {
+   "id": "b7",
+   "who": "कॉकरोच पापा",
+   "say": "तो *ग़लती* मानो, उसी की बात दोहराकर। फिर बताओ, अब क्या *बदला*।",
+   "scene": "The angry words fall off the screen like dead leaves, two clean lines grow. Real page with marker on \"acknowledge the specific failure without excuses, state the fix made\"."
+  },
+  {
+   "id": "b8",
+   "who": "पिंटू",
+   "say": "“आपने सही कहा, मुझसे *नाली* छूट गई थी। अब सातवें दिन मैं ख़ुद *देखने* आता हूँ।”",
+   "scene": "Pintu speaks into the camera, cap in his hand. The camera dives to the drain he forgot, his torch shines straight into father's face."
+  },
+  {
+   "id": "b9",
+   "who": "कॉकरोच पापा",
+   "say": "और review हटाने के बदले *discount* मत दो, Google में *मना* है।",
+   "scene": "A hand offers a note to a golden star, a barrier comes down between them. Small text: Google Maps की policy."
+  },
+  {
+   "id": "b10",
+   "who": "कॉकरोच पापा",
+   "say": "नया जवाब पढ़कर मेरी *मूँछें* काँप गईं। ये आदमी तो *शरीफ़* निकला।",
+   "scene": "Close: his antennas shake, the glasses slide down, the phone falls on his foot. Behind him the first phone rings, then a second, a third."
+  },
+  {
+   "id": "b11",
+   "who": "कॉकरोच पापा",
+   "say": "नाम है, *Review* *Response* *Writer*, GitHub पर free है।",
+   "scene": "A spray cloud blows the black bar away. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b12",
+   "who": "कॉकरोच पापा",
+   "say": "जाते-जाते मैंने भी review लिखा। “काम *बहुत* अच्छा। हमें घर छोड़ना पड़ा। *एक* star।”",
+   "scene": "A bus stop in the morning mist. The whole family with tiny suitcases and the framed photos. Father types, posts it, and one star appears in the sky above the bus."
+  },
+  {
+   "id": "b13",
+   "who": "कॉकरोच पापा",
+   "say": "पूरा setup नीचे लिखा है। जिसे bad review पर *ग़ुस्सा* आता है, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The bus drives off, six small faces in the back window wave. Pintu waves back politely with his cap. Name: @vipulsingh_ai."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "The response is for every prospect who reads it, not for the reviewer",
+   "where": "https://github.com/onewave-ai/claude-skills/blob/main/review-response-writer/SKILL.md (first paragraph), read 2026-12-27"
+  },
+  {
+   "claim": "Acknowledge the specific failure without excuses, state the fix, take it offline; no coupons in public; never argue",
+   "where": "https://github.com/onewave-ai/claude-skills/blob/main/review-response-writer/SKILL.md (Workflow 2, Rules), read 2026-12-27"
+  },
+  {
+   "claim": "Offering incentives for revising or removing a negative review is not allowed",
+   "where": "https://support.google.com/contributionpolicy/answer/7400114 (seen as a search result, the page does not open here), read 2026-12-27"
+  },
+  {
+   "claim": "Steps to reply: Business Profile, Read reviews, Reply; needs a verified profile; reply is public and the reviewer gets a notification",
+   "where": "https://support.google.com/business/answer/3474050 (seen as a search result, the page does not open here), read 2026-12-27"
+  },
+  {
+   "claim": "Free: MIT license",
+   "where": "https://github.com/onewave-ai/claude-skills/blob/main/LICENSE, read 2026-12-27"
+  }
+ ],
+ "cast": [
+  {
+   "name": "कॉकरोच पापा",
+   "look": "new, tells the story: brown and shiny but friendly, round reading glasses, small night cap, two long antennas like a proud moustache"
+  },
+  {
+   "name": "His six children",
+   "look": "new, small part: in a matchbox bed"
+  },
+  {
+   "name": "पिंटू",
+   "look": "new, pest control: about 28, orange overall with too many pockets, spray tank on the back, cap, very fast fingers"
+  }
+ ]
+}

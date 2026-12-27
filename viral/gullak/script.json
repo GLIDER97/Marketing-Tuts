@@ -1,0 +1,148 @@
+{
+ "title": "उसने एक message 60 बार क्यों मिटाया? 😳",
+ "language": "hi",
+ "label": "“Sir, payment…” और delete",
+ "lead": "Hook 1: a hungry money box. In four seconds everybody understands that work was done and no money came, without the word payment.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The object truth",
+   "label": "60 दिन से भूखी गुल्लक",
+   "say": "मैं तारा की गुल्लक हूँ, और साठ दिन से भूखी हूँ।"
+  },
+  {
+   "shape": "Instant recognition",
+   "label": "“Sir, payment…” और delete",
+   "say": "“Sir, payment” लिखकर आपने भी कितनी बार मिटाया है?"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "अपना ही पैसा माँगने में शर्म?",
+   "say": "काम पूरा किया, फिर पैसे माँगने में शर्म हमें क्यों आती है?"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "गुल्लक",
+   "say": "मैं तारा की *गुल्लक* हूँ, और साठ दिन से *भूखी* हूँ।",
+   "scene": "Close: a round clay money box on a desk, the slot is her mouth, thin and dry. A spider has built a web across it. Her stomach growls so loud that a pen rolls away."
+  },
+  {
+   "id": "b2",
+   "who": "गुल्लक",
+   "say": "तारा ने एक bakery का *logo* बनाया। Logo दुकान पर चमक रहा है, पंद्रह हज़ार अब तक नहीं आए।",
+   "scene": "A bakery at night, the golden sign with a smiling loaf goes on, people take photos. Across the street Tara eats dry biscuits under exactly this light."
+  },
+  {
+   "id": "b3",
+   "who": "गुल्लक",
+   "say": "हर रात वो लिखती, “Sir, *payment*…” और शर्म से *मिटा* देती। साठ रात, साठ बार।",
+   "scene": "Her thumb over the phone, blue light. The words grow and vanish, grow and vanish, behind her the window turns night, day, night, faster and faster. The number 60."
+  },
+  {
+   "id": "b4",
+   "who": "गुल्लक",
+   "say": "फिर उसने बक़ाया वाली list, Claude AI की एक free *skill* को दे दी।",
+   "scene": "The money box throws her last coin against the slot: clink. Tara looks up, takes a breath, drops a small list into the laptop. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b5",
+   "who": "गुल्लक",
+   "say": "उसने customers *तीन* हिस्सों में बाँटे। Time पर देने वाले, कभी-कभी late, और *हमेशा* late।",
+   "scene": "Cards with drawn faces fly into three wooden trays: green, yellow, red. In the red tray one face already sleeps. Real page with marker on \"gentle for good customers, firm for repeat late payers\"."
+  },
+  {
+   "id": "b6",
+   "who": "गुल्लक, तारा",
+   "say": "पहले को *प्यार* से। “शायद ये bill नज़र से छूट गया।”",
+   "scene": "A paper boat with a small flower swims to the green tray. The baker takes it out of flour."
+  },
+  {
+   "id": "b7",
+   "who": "गुल्लक, तारा",
+   "say": "तीसरे को *तारीख़* के साथ। “शुक्रवार तक भेज दीजिए।”",
+   "scene": "A calendar page is nailed next to the sleeping face, he wakes up. No shouting, only the date in big red."
+  },
+  {
+   "id": "b8",
+   "who": "गुल्लक",
+   "say": "हर message में bill number, रक़म, कितने दिन हुए, और पैसे भेजने का *एक* रास्ता।",
+   "scene": "Four clean lines build up on a message, one after the other, then one button. Real page with marker on \"One call to action per email\"."
+  },
+  {
+   "id": "b9",
+   "who": "गुल्लक",
+   "say": "और जिसने अभी-अभी पैसे दिए, उसका नाम list से *बाहर*।",
+   "scene": "One card jumps out of the tray and bows. Real page with marker on \"Never include a customer who paid\"."
+  },
+  {
+   "id": "b10",
+   "who": "गुल्लक",
+   "say": "तारा ने आँखें बंद कीं, और *send* दबाया।",
+   "scene": "Everything holds still. One finger, one eye half open. The money box holds her breath too. The arrow flies out of the window over the city."
+  },
+  {
+   "id": "b11",
+   "who": "गुल्लक, bakery वाले sir",
+   "say": "दो मिनट में sir का जवाब आया। “अरे, पहले *बता* देतीं!”",
+   "scene": "The baker, flour on the nose, slaps his forehead and a white cloud comes out. Tara falls backwards on her chair, legs in the air: sixty nights for this."
+  },
+  {
+   "id": "b12",
+   "who": "गुल्लक",
+   "say": "नाम है, *Invoice* *Chase*, Claude बनाने वाली company का, GitHub पर free है।",
+   "scene": "The spider pulls the black bar away like a curtain. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b13",
+   "who": "गुल्लक",
+   "say": "पंद्रह हज़ार आ गए। पर *UPI* से। मैं अब भी *भूखी* हूँ।",
+   "scene": "The phone says ting. Tara dances. The money box waits with a wide open mouth, looks at the phone, looks into the camera, closes the mouth."
+  },
+  {
+   "id": "b14",
+   "who": "गुल्लक",
+   "say": "पूरा setup नीचे लिखा है। जिसका पैसा कहीं *अटका* है, उसे भेजिए। और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "At last Tara throws in one coin, the money box chews it with closed eyes like a fine dinner. Name: @vipulsingh_ai."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Gentle for good customers, firm for repeat late payers; three scores",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/SKILL.md (description, step 3) and reference/tone-matching.md, read 2026-12-27"
+  },
+  {
+   "claim": "Works without connected programs: a list as a file is enough",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/SKILL.md (No connectors at all), read 2026-12-27"
+  },
+  {
+   "claim": "One call to action; number, amount, due date, days, one way to pay",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/reference/tone-matching.md, read 2026-12-27"
+  },
+  {
+   "claim": "Never include a customer who paid in the last 14 days; nothing goes out without the owner",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/SKILL.md (Approval gates), read 2026-12-27"
+  },
+  {
+   "claim": "Made by Anthropic, Apache License 2.0",
+   "where": "https://github.com/anthropics/knowledge-work-plugins, read 2026-12-27"
+  }
+ ],
+ "cast": [
+  {
+   "name": "गुल्लक",
+   "look": "new, tells the story: a round clay money box, the slot is the mouth, two painted eyes, always hungry"
+  },
+  {
+   "name": "तारा",
+   "look": "new, logo designer: about 25, a paint brush holds her hair, big round yellow glasses, striped shirt, colour on the fingers"
+  },
+  {
+   "name": "Bakery वाले sir",
+   "look": "new, helper: friendly, white cap, flour on the nose"
+  }
+ ]
+}

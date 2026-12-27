@@ -1,0 +1,47 @@
+{
+ "free": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/negotiation-concession-planner/SKILL.md",
+  "width": 372,
+  "from": "Unilateral discounting",
+  "to": "no exceptions.",
+  "mark": [
+   "teaches the buyer the next ask is also free"
+  ]
+ },
+ "lists": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/negotiation-concession-planner/SKILL.md",
+  "width": 372,
+  "from": "Write two separate lists",
+  "to": "demand in exchange",
+  "mark": [
+   "Write two separate lists"
+  ]
+ },
+ "scope": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/negotiation-concession-planner/SKILL.md",
+  "width": 372,
+  "from": "Operational rule:",
+  "to": "without removing scope",
+  "mark": [
+   "never reduce price without removing scope"
+  ]
+ },
+ "ifthen": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/negotiation-concession-planner/SKILL.md",
+  "width": 372,
+  "from": "Write the conditional line",
+  "to": "Never plan an unconditional give",
+  "mark": [
+   "If you can do X, then we can consider Y."
+  ]
+ },
+ "name": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/negotiation-concession-planner/SKILL.md",
+  "width": 372,
+  "from": "Concession Planner",
+  "to": "Produce a pre-call concession plan",
+  "mark": [
+   "Concession Planner"
+  ]
+ }
+}
