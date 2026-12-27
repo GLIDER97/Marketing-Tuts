@@ -1,0 +1,38 @@
+{
+ "side": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md",
+  "width": 372,
+  "from": "If the document does not make it obvious",
+  "to": "in the summary",
+  "mark": [
+   "Reviewing from the wrong side inverts every red flag"
+  ]
+ },
+ "red": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md",
+  "width": 372,
+  "from": "Red flags (push back before signing)",
+  "to": "alternative language",
+  "mark": [
+   "push back before signing"
+  ]
+ },
+ "missing": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md",
+  "width": 372,
+  "from": "Flag what's missing",
+  "to": "unfavorable terms",
+  "mark": [
+   "Flag what's missing, not just what's there."
+  ]
+ },
+ "name": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md",
+  "width": 372,
+  "from": "Contract Review",
+  "to": "Two standing jobs",
+  "mark": [
+   "Contract Review"
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "title": "शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵",
+ "language": "hi",
+ "label": "2 दिन बचे, phone बंद",
+ "lead": "Hook 1: the worst moment in one sentence. The second surprise follows after five seconds: the one who tells it is a line that does not exist.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The worst moment",
+   "label": "2 दिन बचे, phone बंद",
+   "say": "शादी में दो दिन हैं, और दूल्हे वालों का phone बंद है।"
+  },
+  {
+   "shape": "The object truth",
+   "label": "जो लिखा ही नहीं गया",
+   "say": "मैं वो line हूँ, जो contract में लिखी ही नहीं गई।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "3 बार पढ़ा, फिर भी फँसे",
+   "say": "Contract तीन बार पढ़कर भी लोग कहाँ फँसते हैं?"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "वो line",
+   "say": "शादी में दो दिन हैं, और दूल्हे वालों का phone *बंद* है।",
+   "scene": "A huge wedding hall at night, half built, wind in the cloth. Alia stands alone in the middle, phone at the ear. The lights go out one by one."
+  },
+  {
+   "id": "b2",
+   "who": "वो line",
+   "say": "ग़लती मेरी है। मैं वो line हूँ, जो contract में लिखी ही *नहीं* गई।",
+   "scene": "A white contract as big as a wall. Between line 4 and line 5 there is a gap, and in the gap sits a small see-through figure made of dots. It lifts a hand."
+  },
+  {
+   "id": "b3",
+   "who": "वो line",
+   "say": "पर आख़िर में, मैं ही सारे पैसे *बचाऊँगी*।",
+   "scene": "TEASE. For a blink the dots fill with golden ink, she stands like a hero with a cape. Then she is see-through again and looks at her hands."
+  },
+  {
+   "id": "b4",
+   "who": "वो line",
+   "say": "आलिया wedding planner है। पाँच सौ कुर्सियाँ लगीं, सब उसके *अपने* पैसे से।",
+   "scene": "The camera flies backwards over endless rows of gold chairs. On every chair lies one of her notes, a wind takes them."
+  },
+  {
+   "id": "b5",
+   "who": "वो line",
+   "say": "चलिए *पीछे*, sign करने वाले दिन पर।",
+   "scene": "Time runs back: chairs fly into the truck, flowers close to buds, the moon goes backwards, night becomes a bright afternoon at a table with sweets."
+  },
+  {
+   "id": "b6",
+   "who": "वो line",
+   "say": "आलिया ने contract *तीन* बार पढ़ा था। सब ठीक लगा।",
+   "scene": "Her magnifying glass glides over the lines, one, two, three times. Each time it jumps over the gap, the dotted figure waves and shouts without a sound."
+  },
+  {
+   "id": "b7",
+   "who": "वो line",
+   "say": "जो लिखा है, वो सब पढ़ते हैं। जो *नहीं* लिखा, उसे कौन ढूँढे?",
+   "scene": "REHOOK. All letters on the wall go dark, only the empty gap glows. The camera dives into the gap, black."
+  },
+  {
+   "id": "b8",
+   "who": "वो line",
+   "say": "अगली बार उसने contract, Claude AI की एक free *skill* को दिया।",
+   "scene": "A new contract, a new table, morning. She drops it into the laptop like into a scanner. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b9",
+   "who": "वो line",
+   "say": "पहला सवाल, आप किस *तरफ़* हैं?",
+   "scene": "The table turns like a stage, two chairs, one light swings between them. Real page with marker on \"Reviewing from the wrong side inverts every red flag\"."
+  },
+  {
+   "id": "b10",
+   "who": "वो line",
+   "say": "हरा, ठीक। पीला, बात करो। *लाल*, पहले बदलो, फिर sign।",
+   "scene": "A traffic light grows out of the paper, lines are coloured under it. Real page with marker on \"push back before signing\"."
+  },
+  {
+   "id": "b11",
+   "who": "वो line",
+   "say": "और सबसे ऊपर लाल में, *मैं*! Advance कितना, और शादी रुकी तो पैसा किसका?",
+   "scene": "The gap turns red, the dots fill, she is seen for the first time and cries for joy. Real page with marker on \"Flag what's missing, not just what's there\". Small text: ये क़ानूनी सलाह नहीं है।"
+  },
+  {
+   "id": "b12",
+   "who": "वो line",
+   "say": "और लिखने के *शब्द* भी दिए।",
+   "scene": "A pen writes a clean new line into the gap. She lies down in it like in a soft bed, it fits exactly."
+  },
+  {
+   "id": "b13",
+   "who": "वो line",
+   "say": "नाम है, *Contract* *Review*, Claude बनाने वाली company का, GitHub पर free है।",
+   "scene": "She pushes the black bar off the page from inside. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b14",
+   "who": "वो line",
+   "say": "इस बार फिर phone बंद हुआ। आलिया चाय पीती रही। Advance *आ* चुका था।",
+   "scene": "The same hall, the same night, the phone dies. Alia sips. The door flies open: the father of the groom dances in with a charger in his hand, only the battery was empty."
+  },
+  {
+   "id": "b15",
+   "who": "वो line",
+   "say": "पूरा setup नीचे लिखा है। जो बिना पढ़े *sign* करता है, उसे भेजिए।",
+   "scene": "The line, now in fat golden ink, leans on line 4 with a tiny tea cup. Name: @vipulsingh_ai."
+  },
+  {
+   "id": "b16",
+   "who": "वो line",
+   "say": "अगली reel में, वो level *चार* तक कैसे पहुँचा?",
+   "scene": "PUSH. The paper tears at the corner, behind it big square game lights: LEVEL 1. A coin falls."
+  },
+  {
+   "id": "b17",
+   "who": "वो line",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "She underlines the follow button and lies down below it."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Works with a pasted text or a file, no connected program needed",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md (Quick start, step 1), read 2026-12-28"
+  },
+  {
+   "claim": "Asks which side you are on: \"Reviewing from the wrong side inverts every red flag\"",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md (step 2), read 2026-12-28"
+  },
+  {
+   "claim": "Red, yellow, green; red = push back before signing; suggests the words",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md (step 4), read 2026-12-28"
+  },
+  {
+   "claim": "Flag what is missing, not just what is there; never legal advice",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md (Approval gates), read 2026-12-28"
+  },
+  {
+   "claim": "Made by Anthropic, Apache License 2.0",
+   "where": "https://github.com/anthropics/knowledge-work-plugins, read 2026-12-28"
+  }
+ ],
+ "cast": [
+  {
+   "name": "वो line",
+   "look": "new, tells the story: a small figure made of dots, see-through, big hopeful eyes; when she is written at last, she is fat golden ink"
+  },
+  {
+   "name": "आलिया",
+   "look": "new, wedding planner: about 32, sharp short haircut, walkie-talkie and tape on the belt, violet suit, safety pins all along the collar, sneakers"
+  },
+  {
+   "name": "दूल्हे के पापा",
+   "look": "new, helper, last picture only: pink turban, always dancing, never charges his phone"
+  }
+ ]
+}

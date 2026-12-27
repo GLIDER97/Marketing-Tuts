@@ -1,0 +1,57 @@
+{
+ "voice": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/outreach-composer/SKILL.md",
+  "width": 372,
+  "from": "Pasted examples",
+  "to": "they were happy with",
+  "mark": [
+   "ask for three emails they were happy with"
+  ]
+ },
+ "rough": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/lead-triage/SKILL.md",
+  "width": 372,
+  "from": "Paste or upload the lead list",
+  "to": "run the same",
+  "mark": [
+   "even a rough list works"
+  ]
+ },
+ "pack": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/README.md",
+  "width": 372,
+  "from": "One plugin that gives Claude",
+  "to": "plain English",
+  "mark": [
+   "44 skills",
+   "a router that understands plain English"
+  ]
+ },
+ "quiet": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/smb-router/SKILL.md",
+  "width": 372,
+  "from": "Win back quiet customers",
+  "to": "engage",
+  "mark": [
+   "Win back quiet customers"
+  ]
+ },
+ "gate": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/README.md",
+  "width": 372,
+  "from": "and it picks the right skill",
+  "to": "without your say-so",
+  "mark": [
+   "nothing sends, posts, or gets paid without your say-so"
+  ]
+ },
+ "name": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/README.md",
+  "width": 372,
+  "from": "Small Business",
+  "to": "By Anthropic",
+  "mark": [
+   "Small Business"
+  ]
+ }
+}

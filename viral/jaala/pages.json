@@ -1,0 +1,47 @@
+{
+ "buzz": {
+  "url": "https://github.com/brianrwagner/ai-marketing-skills/blob/main/linkedin-profile-optimizer/SKILL.md",
+  "width": 372,
+  "from": "is always replaceable",
+  "to": "not just a note",
+  "mark": [
+   "says nothing"
+  ]
+ },
+ "score": {
+  "url": "https://github.com/brianrwagner/ai-marketing-skills/blob/main/linkedin-profile-optimizer/SKILL.md",
+  "width": 372,
+  "from": "Score each of the following sections",
+  "to": "what's failing",
+  "mark": [
+   "on a scale of 1–10"
+  ]
+ },
+ "line": {
+  "url": "https://github.com/brianrwagner/ai-marketing-skills/blob/main/linkedin-profile-optimizer/SKILL.md",
+  "width": 372,
+  "from": "Variant A",
+  "to": "specific audience]",
+  "mark": [
+   "[specific outcome they create for their specific audience]"
+  ]
+ },
+ "fake": {
+  "url": "https://github.com/brianrwagner/ai-marketing-skills/blob/main/linkedin-profile-optimizer/SKILL.md",
+  "width": 372,
+  "from": "No fabrication:",
+  "to": "what to add",
+  "mark": [
+   "don't invent them"
+  ]
+ },
+ "name": {
+  "url": "https://github.com/brianrwagner/ai-marketing-skills/blob/main/linkedin-profile-optimizer/SKILL.md",
+  "width": 372,
+  "from": "LinkedIn Profile Optimizer",
+  "to": "in 15 minutes",
+  "mark": [
+   "LinkedIn Profile Optimizer"
+  ]
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "title": "दुकानदार ने सिर्फ़ उसका message क्यों पढ़ा? 👀",
+ "language": "hi",
+ "label": "Page खुल ही नहीं रहा…",
+ "lead": "Hook 1: everybody has looked at this turning circle and got angry. Nobody ever heard it speak.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The object truth",
+   "label": "Page खुल ही नहीं रहा…",
+   "say": "मैं page का घूमता गोला हूँ, और मुझे चक्कर आ रहे हैं।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "20 message, 0 जवाब",
+   "say": "आपका पहला message customer बिना पढ़े delete क्यों कर देता है?"
+  },
+  {
+   "shape": "Instant recognition",
+   "label": "“Sir, सब करते हैं!”",
+   "say": "“Sir, website, app, SEO, सब करते हैं!” ये message आपने भी delete किया है।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "गोला",
+   "say": "मैं page का घूमता *गोला* हूँ, और मुझे चक्कर आ रहे हैं।",
+   "scene": "Close: a white page, in the middle a thin ring with a gap turns and turns. Two dizzy eyes sit inside, the cheeks go green, he holds on to the edge of the page."
+  },
+  {
+   "id": "b2",
+   "who": "गोला",
+   "say": "जूतों की दुकान की website। Customer मुझे देखता है, और *भाग* जाता है।",
+   "scene": "Seen from inside the phone: a woman looks in, taps her foot, looks at the watch. Then only a cloud of dust and one shoe stay behind."
+  },
+  {
+   "id": "b3",
+   "who": "गोला",
+   "say": "पर आख़िर में दुकानदार एक message पढ़कर, ख़ुद *phone* करेगा।",
+   "scene": "TEASE. A shop full of shoes at dusk. On the counter an old red telephone under a glass cover, a golden light falls on it. It shakes once, then the picture is pulled away."
+  },
+  {
+   "id": "b4",
+   "who": "गोला, message",
+   "say": "रोज़ बीस message आते हैं। “Sir, app, SEO, सब करते हैं!” सब *delete*।",
+   "scene": "Twenty paper planes with the same wide smile land on the counter and shout all at once. A broom sweeps them into a shoe box, the lid shuts."
+  },
+  {
+   "id": "b5",
+   "who": "गोला",
+   "say": "उनमें web developer *देव* भी था। जवाब, ज़ीरो।",
+   "scene": "One plane sticks out of the box. The camera flies back along its way: Dev on a roof at night with a laptop, cold tea, a string of old cables around the neck."
+  },
+  {
+   "id": "b6",
+   "who": "गोला",
+   "say": "फिर उसने Claude AI की एक free *skill* से पूछा।",
+   "scene": "The laptop lights up his face. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b7",
+   "who": "गोला",
+   "say": "वो बोली, *एक* कमी चुनो, जो मालिक अपने phone पर देख ले।",
+   "scene": "A long list of faults hangs from the roof like washing. Scissors cut, one single line stays. Real page with marker on \"They can see it in ten seconds\"."
+  },
+  {
+   "id": "b8",
+   "who": "गोला",
+   "say": "जिससे customer भागें, और जो जल्दी *ठीक* हो।",
+   "scene": "Two stamps hit the line that is left. Real page with marker on \"It loses customers\" and \"You can fix it in days\"."
+  },
+  {
+   "id": "b9",
+   "who": "गोला",
+   "say": "और वो कमी निकली, *मैं*!",
+   "scene": "Dev holds up his phone. The circle turns, sees the giant face, stops, points at itself: me? Police light, a flash like a police photo."
+  },
+  {
+   "id": "b10",
+   "who": "गोला",
+   "say": "उसने मेरा screenshot लिया। पर skill बोली, अभी मत *भेजो*। क्यों?",
+   "scene": "REHOOK. The photo with the circle is already on the paper plane. A red hand grabs the plane in the air. Everything holds still, one second."
+  },
+  {
+   "id": "b11",
+   "who": "गोला",
+   "say": "भेजोगे, तो बात ख़त्म। *पूछोगे*, तो बात शुरू।",
+   "scene": "Left: the plane lands, the lid shuts. Right: a closed envelope with a small window, a curious eye comes closer. Real page with marker on \"Want me to send the screenshot?\" asks for a reply."
+  },
+  {
+   "id": "b12",
+   "who": "देव",
+   "say": "“आपकी website मेरे phone पर *बारह* second में खुली। Screenshot भेजूँ?”",
+   "scene": "Dev speaks into the camera, short and calm. The two lines stand on a message, nothing else on it. Behind him twelve small stopwatches."
+  },
+  {
+   "id": "b13",
+   "who": "गोला, दुकानदार",
+   "say": "दुकानदार ने मुझे देखा, और सीधा phone किया। “कब *आओगे*?”",
+   "scene": "The shop owner opens his own website, waits, the shoe horn in his mouth sinks. The glass cover flies off, the red telephone is in his hand."
+  },
+  {
+   "id": "b14",
+   "who": "गोला",
+   "say": "नाम है, *Pitch* *the* *Fix*, GitHub पर free है।",
+   "scene": "The circle rolls over the black bar and wipes it away. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b15",
+   "who": "गोला",
+   "say": "अब page झट से खुलता है, और मैं *बेरोज़गार* हूँ।",
+   "scene": "The page opens at once, shoes shine. The circle sits on a park bench in the evening with a small suitcase, turns once out of habit, and feeds a pigeon."
+  },
+  {
+   "id": "b16",
+   "who": "गोला",
+   "say": "पूरा setup नीचे लिखा है। जिसके message का जवाब नहीं *आता*, उसे भेजिए।",
+   "scene": "On the bench, he writes on a piece of cardboard: need work, can turn. Name: @vipulsingh_ai."
+  },
+  {
+   "id": "b17",
+   "who": "गोला",
+   "say": "अगली reel में, सब महेश जी से *छुपते* क्यों हैं?",
+   "scene": "PUSH. Behind the bench a green door shuts with a bang. A brass eye in the door looks left, looks right."
+  },
+  {
+   "id": "b18",
+   "who": "गोला",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The circle rolls to the follow button and rests on it: at last something that stands still."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "One problem; seen in ten seconds, loses customers, fixed in days, shown within about 30 days",
+   "where": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/pitch-the-fix/SKILL.md (Phase 1), read 2026-12-28"
+  },
+  {
+   "claim": "No link and no picture in the first message; \"Want me to send the screenshot?\" asks for a reply, not a meeting",
+   "where": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/pitch-the-fix/SKILL.md (Phase 4), read 2026-12-28"
+  },
+  {
+   "claim": "Two follow-ups, then stop; never sends by itself; no fake personal lines",
+   "where": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/pitch-the-fix/SKILL.md (Phases 4 and 5), read 2026-12-28"
+  },
+  {
+   "claim": "MIT licence",
+   "where": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/LICENSE, read 2026-12-28"
+  }
+ ],
+ "cast": [
+  {
+   "name": "गोला",
+   "look": "new, tells the story: a thin ring with a gap that always turns, two dizzy eyes in the middle, green cheeks, small hands"
+  },
+  {
+   "name": "देव",
+   "look": "new, web developer: about 26, big curly hair, green check shirt over a grey T-shirt, old cables around the neck like a garland, a cup of cold tea"
+  },
+  {
+   "name": "दुकानदार",
+   "look": "new, helper, shoe shop owner: about 55, round, white kurta with a brown waistcoat, a steel shoe horn behind the ear"
+  }
+ ]
+}

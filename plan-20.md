@@ -29,7 +29,7 @@ The owner: "i want you to create total 20new reels". **Status: approved by the o
 |---|---|---|---|---|---|---|
 | 16 | Web developer, देव | the turning circle of a page that does not load | दुकानदार ने सिर्फ़ उसका message क्यों पढ़ा? 👀 | First message about one broken thing, with a picture as proof (topic 5) | `pitch-the-fix`, boringmarketer/boring-marketing-skills | 203,675 (6x) https://youtube.com/shorts/aMNflnmlg6U, 466,153 (99x) https://youtube.com/shorts/nPdlnmIHvVY |
 | 17 | Insurance agent, महेश जी | the peephole in the door | उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪 | Ask the right questions, do not talk about the product first | `sales-discovery-questions`, mbfinotti/sales-skills | 110,828 (894x, small channel) https://youtube.com/shorts/VcCwRGoF1UE |
-| 18 | Wedding planner, आलिया | the last empty chair, and the story runs backwards | शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵 | Find the missing advance in the contract before you start (not legal advice) | `contract-review`, anthropics/knowledge-work-plugins | 114,764 (13x) https://youtube.com/shorts/zBmwrkZxAA4 |
+| 18 | Wedding planner, आलिया | the line that is missing in the contract, and the story goes back in time | शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵 | Find the missing advance in the contract before you start (not legal advice) | `contract-review`, anthropics/knowledge-work-plugins | 114,764 (13x) https://youtube.com/shorts/zBmwrkZxAA4 |
 | 19 | Accountant, चिंतन | the voice of a video game | वो level 4 तक कैसे पहुँचा? 🎮 | 4 levels of using Claude for sales (topic 10) | the whole `small-business` pack, anthropics/knowledge-work-plugins | 345,005 (595x) https://youtube.com/shorts/D43pOTW_JAI |
 | 20 | Social media manager, ज़ोया | her own forgotten page, full of cobwebs | सबका page चला, उसका क्यों नहीं? 🕸️ | Her own profile says in one line who she helps | `linkedin-profile-optimizer`, brianrwagner/ai-marketing-skills | 73,855 (7x) https://youtube.com/shorts/oDaixpTfUHk |
 
@@ -58,7 +58,8 @@ The owner: "i want you to create total 20new reels". **Status: approved by the o
 
 ## To check before the script
 - Reels 11 to 15: all five tools are read in full and tested (`tool-test.md` in each folder). `pricing` is written mostly for software, `canvas-design` has no Hindi letters: both are said in the texts.
-- Reel 19: can the pack be used on Claude's free plan? If not, say so in the reel or show the single skills.
+- Reels 16 to 20: all five tools are read and tested (`tool-test.md` in each folder). Reel 18 is told by the missing line of the contract, not by an empty chair (too near to reel 1).
+- Reel 19, the free plan: Claude's help pages say plugins and skills are on every plan, but the guide of this pack names Pro, Max or Team. Not tested on a free account. The reel shows "किस plan में चलेगा, नीचे लिखा है", and the text gives a free way by pasting.
 - Reels 6, 9, 13, 18: made for connected programs, but the texts say an uploaded file or pasted text is enough. Test exactly this way.
 - Reels 7 and 8: written for the USA. Test with an Indian shop and WhatsApp.
 - Reel 24: India's rules for unwanted sales calls.

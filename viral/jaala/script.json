@@ -1,0 +1,172 @@
+{
+ "title": "सबका page चला, उसका क्यों नहीं? 🕸️",
+ "language": "hi",
+ "label": "6 साल से कोई नहीं आया",
+ "lead": "Hook 1: one sentence, one joke, and everybody thinks of their own forgotten profile.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The object truth",
+   "label": "6 साल से कोई नहीं आया",
+   "say": "मैं ज़ोया की profile हूँ, और यहाँ से मकड़ी भी बोर होकर चली गई।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "“Passionate expert” मतलब?",
+   "say": "आपकी profile पर “passionate expert” पढ़कर customer वापस क्यों चला जाता है?"
+  },
+  {
+   "shape": "The contrast",
+   "label": "11 page चमके, अपना नहीं",
+   "say": "जो सबका page चलाती है, उसी का page बंद पड़ा था।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "ज़ोया की profile",
+   "say": "मैं ज़ोया की *profile* हूँ, और यहाँ से मकड़ी भी बोर होकर चली गई।",
+   "scene": "A dark forgotten room, dust, cobwebs. In a frame on the wall lives an old photo of Zoya, six years younger, crooked cap, two fingers up. A spider with a tiny suitcase leaves and shuts the door."
+  },
+  {
+   "id": "b2",
+   "who": "ज़ोया की profile",
+   "say": "आज एक बड़ा customer आया, मुझे देखा, और *लौट* गया।",
+   "scene": "A ray of light, the door opens. The photo quickly wipes the dust off its cap and smiles. A man in the door looks, yawns, the light goes out again."
+  },
+  {
+   "id": "b3",
+   "who": "ज़ोया की profile",
+   "say": "पर आख़िर में वही customer, *एक* line पढ़कर वापस आएगा।",
+   "scene": "TEASE. In the dust on the floor his footprints lead out. The footprints turn around by themselves and come back."
+  },
+  {
+   "id": "b4",
+   "who": "ज़ोया की profile",
+   "say": "ज़ोया social media manager है। सबके page चमकाए, और मुझ पर *जाले*।",
+   "scene": "Next door eleven bright stages, music, crowds. Zoya runs from one to the other with eleven phones on her belt. At the end of the row one black window."
+  },
+  {
+   "id": "b5",
+   "who": "ज़ोया की profile",
+   "say": "मेरे माथे पर लिखा था, “Creative, passionate, results-driven *expert*।” मतलब, कुछ नहीं।",
+   "scene": "Four big shining word signs on the forehead of the photo, one after the other falls off, behind them nothing but wall. Real page with marker on \"Results-driven\" says nothing."
+  },
+  {
+   "id": "b6",
+   "who": "ज़ोया की profile",
+   "say": "फिर ज़ोया ने मुझे, Claude AI की एक free *skill* को दिखाया।",
+   "scene": "Zoya at last alone, ring light off, takes the frame from the wall and pushes it into the laptop. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b7",
+   "who": "ज़ोया की profile",
+   "say": "मुझे number मिले। पचास में से *बारह*।",
+   "scene": "The photo sits in a school bench, the paper comes back with a red 12/50. Real page with marker on \"Score each of the following sections on a scale of 1–10\"."
+  },
+  {
+   "id": "b8",
+   "who": "ज़ोया की profile",
+   "say": "पर असली झटका अगला सवाल था। आप *किसे* बुलाना चाहती हैं?",
+   "scene": "REHOOK. A single lamp swings over an empty chair. The question comes down from the dark as big letters."
+  },
+  {
+   "id": "b9",
+   "who": "ज़ोया, ज़ोया की profile",
+   "say": "“*सबको*!” और यही ग़लती थी।",
+   "scene": "Zoya throws her arms wide. Outside a huge crowd walks past, all look at the sign \"for everybody\", nobody stops."
+  },
+  {
+   "id": "b10",
+   "who": "ज़ोया की profile",
+   "say": "फिर बनी एक line। मैं कौन, *किसके* लिए, और उसे क्या मिलेगा।",
+   "scene": "Three light bulbs on one wire go on, one after the other. Real page with marker on \"[Role/Title] who [specific outcome they create for their specific audience]\"."
+  },
+  {
+   "id": "b11",
+   "who": "ज़ोया",
+   "say": "“छोटे *cafe* का Instagram मैं सँभालती हूँ, ताकि मालिक kitchen सँभाले।”",
+   "scene": "Zoya says it into the camera and paints the line in yellow over the door. The room gets a new wall colour with every word."
+  },
+  {
+   "id": "b12",
+   "who": "ज़ोया की profile",
+   "say": "और झूठा number, एक भी *नहीं*।",
+   "scene": "A balloon with \"1000% growth\" wants to come in through the window, she lets the air out. Real page with marker on \"don't invent them\"."
+  },
+  {
+   "id": "b13",
+   "who": "ज़ोया की profile",
+   "say": "वही customer लौटा। वो एक *cafe* चलाता था।",
+   "scene": "The footprints come back. The same man, he takes off the coat, under it an apron with flour and a coffee pot in the hand. He reads the line and laughs."
+  },
+  {
+   "id": "b14",
+   "who": "ज़ोया की profile",
+   "say": "नाम है, *LinkedIn* *Profile* *Optimizer*, GitHub पर free है।",
+   "scene": "She pulls the black bar off like an old cobweb. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b15",
+   "who": "ज़ोया की profile",
+   "say": "अब यहाँ भीड़ है। मकड़ी भी लौट आई, उसे अपना *page* चलवाना है।",
+   "scene": "The bright room full of cafe owners. Last in the queue the spider with the tiny suitcase, she shows her web: a page, 0 followers."
+  },
+  {
+   "id": "b16",
+   "who": "ज़ोया की profile",
+   "say": "पूरा setup नीचे लिखा है। जिसकी profile पर *जाले* हैं, उसे भेजिए।",
+   "scene": "The photo in the frame now wears a new cap and waves a feather duster. Name: @vipulsingh_ai."
+  },
+  {
+   "id": "b17",
+   "who": "ज़ोया की profile",
+   "say": "अगली reel में, free में साठ लोग आए, फिर *ज़ीरो* क्यों?",
+   "scene": "PUSH. A rolled yoga mat rolls through the picture, opens, and it is empty."
+  },
+  {
+   "id": "b18",
+   "who": "ज़ोया की profile",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The spider presses the follow button with all eight legs."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Score each section 1 to 10, total out of 50; most profiles get 3 to 6 at first",
+   "where": "https://github.com/brianrwagner/ai-marketing-skills/blob/main/linkedin-profile-optimizer/SKILL.md (Section 1), read 2026-12-28"
+  },
+  {
+   "claim": "Asks who you want to attract, be specific",
+   "where": "https://github.com/brianrwagner/ai-marketing-skills/blob/main/linkedin-profile-optimizer/SKILL.md (Step 1), read 2026-12-28"
+  },
+  {
+   "claim": "Headline: role, who, and which result for whom",
+   "where": "https://github.com/brianrwagner/ai-marketing-skills/blob/main/linkedin-profile-optimizer/SKILL.md (Section 2, Variant A), read 2026-12-28"
+  },
+  {
+   "claim": "\"Results-driven\" says nothing; invented numbers are not allowed",
+   "where": "https://github.com/brianrwagner/ai-marketing-skills/blob/main/linkedin-profile-optimizer/SKILL.md (Step 2 and Guardrails), read 2026-12-28"
+  },
+  {
+   "claim": "Works on Claude.ai by pasting SKILL.md; MIT licence",
+   "where": "https://github.com/brianrwagner/ai-marketing-skills/blob/main/linkedin-profile-optimizer/SKILL.md (Compatibility) and https://github.com/brianrwagner/ai-marketing-skills, read 2026-12-28"
+  }
+ ],
+ "cast": [
+  {
+   "name": "ज़ोया की profile",
+   "look": "new, tells the story: her own old photo in a frame, six years younger, crooked cap, two fingers up, a bit jealous and very chatty"
+  },
+  {
+   "name": "ज़ोया",
+   "look": "new, social media manager: about 27, two hair buns, yellow raincoat jacket, eleven phones on a belt, a ring light on the back like wings"
+  },
+  {
+   "name": "Cafe वाला and the spider",
+   "look": "new, helpers: the man in a long coat with an apron under it; a spider with a tiny suitcase, no voice"
+  }
+ ]
+}

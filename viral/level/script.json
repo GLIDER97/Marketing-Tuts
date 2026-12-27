@@ -1,0 +1,164 @@
+{
+ "title": "वो level 4 तक कैसे पहुँचा? 🎮",
+ "language": "hi",
+ "label": "GAME OVER, customer: 0",
+ "lead": "Hook 1: two words that everybody knows, and an accountant is the last person we expect in a game.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "Pattern break",
+   "label": "GAME OVER, customer: 0",
+   "say": "Game over! चिंतन के पास हिसाब हज़ारों, नया customer एक भी नहीं।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "आप किस level पर हैं?",
+   "say": "Claude AI से sales के चार level हैं, आप किस पर अटके हैं?"
+  },
+  {
+   "shape": "Instant recognition",
+   "label": "“एक message लिख दो”",
+   "say": "“एक message लिख दो।” सब यहीं से शुरू करते हैं, और यहीं रुकते हैं।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "Game की आवाज़",
+   "say": "*Game* *over!* चिंतन के पास हिसाब हज़ारों, नया customer *एक* भी नहीं।",
+   "scene": "A dark office, towers of files to the ceiling. One tower falls on Chintan. Big square letters slam into the room: GAME OVER."
+  },
+  {
+   "id": "b2",
+   "who": "Game की आवाज़",
+   "say": "मैं game की आवाज़ हूँ। चिंतन accountant है, और *तीन* जान बची हैं।",
+   "scene": "An old red joystick with two eyes on its knob and a tiny crown jumps on the desk, the voice of the game. Chintan crawls out of the paper, three hearts light up over his neat parting."
+  },
+  {
+   "id": "b3",
+   "who": "Game की आवाज़",
+   "say": "Level चार पर, उसके *एक* वाक्य से पूरी team खड़ी होगी।",
+   "scene": "TEASE. Far away, behind three gates, a dark stage. Dozens of small helpers stand in the shadow and wait. The gate shuts."
+  },
+  {
+   "id": "b4",
+   "who": "Game की आवाज़, चिंतन",
+   "say": "*Level* *one*। “Claude, customer के लिए message लिखो।” मिला वही, जो सबको मिलता है।",
+   "scene": "Gate one. Out of a machine falls a grey letter, exactly the same one as for the ten people in the queue behind him. One heart goes out."
+  },
+  {
+   "id": "b5",
+   "who": "Game की आवाज़",
+   "say": "*Level* *two*। अपने तीन पुराने message दिखाए। अब जवाब *उसकी* आवाज़ में था।",
+   "scene": "Gate two. He feeds three old letters into the machine, it puts on his glasses and his tie and speaks like him. Real page with marker on \"ask for three emails they were happy with\"."
+  },
+  {
+   "id": "b6",
+   "who": "Game की आवाज़",
+   "say": "*Level* *three*। एक skill, मतलब AI को काम सिखाने वाली *file*।",
+   "scene": "Gate three. A single card flies into his hand and becomes a small helper in a yellow helmet. The name on the card is under a black bar."
+  },
+  {
+   "id": "b7",
+   "who": "Game की आवाज़",
+   "say": "उसने list पढ़कर बताया, पहला phone *किसे* करना है।",
+   "scene": "The helper runs along a wall of names, throws arrows, one name lights up on top. Real page with marker on \"even a rough list works\"."
+  },
+  {
+   "id": "b8",
+   "who": "Game की आवाज़",
+   "say": "पर एक skill, एक काम। कौन सी *कब*, ये कौन बताएगा?",
+   "scene": "REHOOK. Now hundreds of cards rain down, he stands up to the knees in cards, turns around, no idea. The last heart blinks."
+  },
+  {
+   "id": "b9",
+   "who": "Game की आवाज़",
+   "say": "*Level* *four*। पूरा pack, चवालीस skills, और एक router, जो सही वाली *चुनता* है।",
+   "scene": "The last gate opens, light. The dark stage from the start: forty-four small helpers, in front a friendly station master with a flag. Real page with marker on \"44 skills\". Small text: किस plan में चलेगा, नीचे लिखा है।"
+  },
+  {
+   "id": "b10",
+   "who": "चिंतन, Game की आवाज़",
+   "say": "“पुराने customer *चुप* हैं।” बस इतना कहा, और सही skill ख़ुद खड़ी हो गई।",
+   "scene": "He whispers one sentence. The station master lifts the flag, one helper steps out of the forty-four with a bunch of flowers and old photos. Real page with marker on \"Win back quiet customers\"."
+  },
+  {
+   "id": "b11",
+   "who": "Game की आवाज़",
+   "say": "पर भेजने से पहले, हर बार *पूछा*।",
+   "scene": "A giant red button. The helper stands next to it, hands behind the back, and looks at Chintan. Real page with marker on \"nothing sends, posts, or gets paid without your say-so\"."
+  },
+  {
+   "id": "b12",
+   "who": "Game की आवाज़",
+   "say": "नाम है, *Small* *Business*, Claude बनाने वाली company का, GitHub पर free है।",
+   "scene": "The black bar breaks into coins. Real GitHub page, big name, yellow marker."
+  },
+  {
+   "id": "b13",
+   "who": "Game की आवाज़",
+   "say": "चिंतन जीत गया। इनाम में पाँच नए customer, और उनके पाँच सौ *bill*।",
+   "scene": "Confetti, trumpets, five happy people lift him up. Then a shadow: five new towers of files fall on him, exactly as in the first picture. A hand comes out: thumb up."
+  },
+  {
+   "id": "b14",
+   "who": "Game की आवाज़",
+   "say": "पूरा setup नीचे लिखा है। जो level *one* पर है, उसे भेजिए।",
+   "scene": "The joystick counts down 9, 8, 7 on a continue screen. Name: @vipulsingh_ai."
+  },
+  {
+   "id": "b15",
+   "who": "Game की आवाज़",
+   "say": "अगली reel में, सबका page चला, उसका क्यों *नहीं*?",
+   "scene": "PUSH. A spider lets itself down from the top of the screen and spins a web over the score."
+  },
+  {
+   "id": "b16",
+   "who": "Game की आवाज़",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "A square hand presses the follow button like the start button of a game."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "44 skills and a router that understands plain English; nothing sends, posts or gets paid without your say-so",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/README.md, read 2026-12-28"
+  },
+  {
+   "claim": "Asks for three emails you were happy with, to learn your voice",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/outreach-composer/SKILL.md (step 1), read 2026-12-28"
+  },
+  {
+   "claim": "Ranks leads from a CSV export or a rough list",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/lead-triage/SKILL.md (No HubSpot?), read 2026-12-28"
+  },
+  {
+   "claim": "\"Win back quiet customers\" goes to reactivate",
+   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/smb-router/SKILL.md (routing table), read 2026-12-28"
+  },
+  {
+   "claim": "Plugins and skills are on the free plan too; code execution must be on for skills",
+   "where": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude-cowork and https://support.claude.com/en/articles/12512180-use-skills-in-claude, read 2026-12-28"
+  },
+  {
+   "claim": "The guide for this pack names Pro, Max or Team",
+   "where": "https://claude.com/resources/tutorials/how-to-install-the-claude-for-small-business-plugin (seen only as a search result, the page itself did not open), read 2026-12-28"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Game की आवाज़",
+   "look": "new, tells the story: an old red joystick, two eyes on the round knob, a tiny crown, very excited, leans in every direction when it talks"
+  },
+  {
+   "name": "चिंतन",
+   "look": "new, accountant: about 30, parting drawn with a ruler, half sweater with a tie, a calculator in a holster like a cowboy, very polite"
+  },
+  {
+   "name": "44 helpers and the station master",
+   "look": "new, small part: little round workers with yellow helmets, one shape in many colours; the station master with a flag is the router"
+  }
+ ]
+}
