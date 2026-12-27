@@ -13,6 +13,7 @@ for l in V['lines']:
     for k in range(1, len(ph)):                                        # the real pause that is closest to where the pause should be
         want = d * sum(n[:k]) / tot; c = [x for x in si if x[1] > cut[-1] + .2 and abs(x[1] - want) < 1.1]
         cut.append(min(c, key=lambda x: abs(x[1] - want))[1] if c else want)
+    if 'at' in l: cut = l['at'][:]                                       # "at" = the phrase times by hand, when the real pause was not found
     cut.append(d); L[l['id']] = {'a': round(t, 3), 'b': round(t + d, 3), 'p': [round(t + x, 3) for x in cut[:-1]], 'rec': os.path.exists(f)}
     for k, p in enumerate(ph):
         cs = [c.strip() for c in p.split('/')]; w = [len(plain(c)) for c in cs]; x = cut[k]
