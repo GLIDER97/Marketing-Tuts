@@ -14,9 +14,10 @@ def rec(l):
     except urllib.error.HTTPError as e: return l['id'], f'ERROR {e.code} {e.read()[:200]}'
     os.makedirs(reel + '/voice', exist_ok=True); [open(f, 'wb').write(b) for f in (raw, kept)]; return cut(l, raw, wav)
 def cut(l, raw, wav):
-    # cut the silence at both ends, set the speed, same loudness for every line
+    # cut the silence at both ends, set the speed, same loudness for every line. "pitch" in voice.json (for one speaker or one line) = higher or lower voice, for things that talk
+    q = l.get('pitch', V.get('pitch', {}).get(l['who'], 1))
     end = 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03'
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', raw, '-af', f"{end},areverse,{end},areverse,atempo={l.get('speed', 1)},highpass=f=80,loudnorm=I=-16:TP=-2:LRA=7", '-ar', '48000', '-ac', '1', wav], check=True)
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', raw, '-af', f"aresample=48000,{end},areverse,{end},areverse,asetrate={round(48000 * q)},aresample=48000,atempo={l.get('speed', 1) / q:.4f},highpass=f=80,loudnorm=I=-16:TP=-2:LRA=7", '-ar', '48000', '-ac', '1', wav], check=True)
     d = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', wav], capture_output=True, text=True).stdout.strip()
     return l['id'], f'{float(d):.2f}s'
 L = [l for l in V['lines'] if l['id'] in want]; n = sum(len(l['say']) for l in L if len(sys.argv) > 2 or not os.path.exists(f"{reel}/voice/{l['id']}.mp3")); print(n, 'letters to pay, about $%.3f' % (n * .08 / 1000))

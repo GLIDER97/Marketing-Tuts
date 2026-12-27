@@ -1,0 +1,23 @@
+{
+ "cast": {"box": "lily", "tara": "jessica", "sir": "will"},
+ "pitch": {"box": 1.1},
+ "lines": [
+  {"id": "1", "who": "box", "say": "[hungry, weak, dramatic, comic] मैं तारा की गुल्लक हूँ, और साठ दिन से भूखी हूँ।", "cap": "मैं तारा की/गुल्लक हूँ,|और साठ दिन से/भूखी हूँ।", "at": [0, 1.84], "gap": 0.25, "speed": 1.08},
+  {"id": "2", "who": "box", "say": "[storyteller, brisk, then annoyed] तारा ने एक बेकरी का लोगो बनाया। लोगो दुकान पर चमक रहा है, पंद्रह हज़ार अब तक नहीं आए।", "cap": "तारा ने एक/bakery का logo/बनाया।|Logo दुकान पर/चमक रहा है,|15,000/अब तक नहीं आए।", "gap": 0.35, "speed": 1.08},
+  {"id": "3", "who": "box", "say": "[imitating a shy voice, then sighing, brisk] हर रात वो लिखती, सर, पेमेंट, और शर्म से मिटा देती। साठ रात, साठ बार।", "cap": "हर रात वो लिखती,|“Sir, payment…”|और शर्म से/मिटा देती।|साठ रात,/साठ बार।", "gap": 0.35, "speed": 1.08},
+  {"id": "4", "who": "box", "say": "[hopeful, brisk] फिर उसने बक़ाया वाली लिस्ट, क्लॉड ए आई की एक फ़्री स्किल को दे दी।", "cap": "फिर उसने/बक़ाया वाली list|Claude AI की/एक free skill को/दे दी।", "gap": 0.4, "speed": 1.08},
+  {"id": "5", "who": "box", "say": "[clear, helpful, counting] उसने कस्टमर्स तीन हिस्सों में बाँटे। टाइम पर देने वाले, कभी-कभी लेट, और हमेशा लेट।", "cap": "उसने customers/तीन हिस्सों में/बाँटे।|Time पर देने वाले,|कभी-कभी late,|और हमेशा late।", "gap": 0.35, "speed": 1.08},
+  {"id": "6a", "who": "box", "say": "[soft, sweet] पहले को, प्यार से।", "cap": "पहले को/प्यार से।", "gap": 0.35, "speed": 1.08},
+  {"id": "6b", "who": "tara", "say": "[polite, kind, young woman] शायद ये बिल नज़र से छूट गया।", "cap": "“शायद ये bill/नज़र से छूट गया।”", "gap": 0.2, "speed": 1.04},
+  {"id": "7a", "who": "box", "say": "[firm, clear] तीसरे को, तारीख़ के साथ।", "cap": "तीसरे को/तारीख़ के साथ।", "gap": 0.35, "speed": 1.08},
+  {"id": "7b", "who": "tara", "say": "[calm, firm, friendly, young woman] शुक्रवार तक भेज दीजिए।", "cap": "“शुक्रवार तक/भेज दीजिए।”", "gap": 0.2, "speed": 1.04},
+  {"id": "8", "who": "box", "say": "[clear, helpful, brisk, counting] हर मैसेज में बिल नंबर, रक़म, कितने दिन हुए, और पैसे भेजने का एक रास्ता।", "cap": "हर message में/bill number,|रक़म,|कितने दिन हुए,|और पैसे भेजने का/एक रास्ता।", "gap": 0.35, "speed": 1.08},
+  {"id": "9", "who": "box", "say": "[brisk, cheerful] और जिसने अभी-अभी पैसे दिए, उसका नाम लिस्ट से बाहर।", "cap": "और जिसने अभी-अभी/पैसे दिए,|उसका नाम/list से बाहर।", "gap": 0.35, "speed": 1.08},
+  {"id": "10", "who": "box", "say": "[tense, almost whispering] तारा ने आँखें बंद कीं, और सेंड दबाया।", "cap": "तारा ने/आँखें बंद कीं,|और send दबाया।", "gap": 0.45, "speed": 1.04},
+  {"id": "11a", "who": "box", "say": "[surprised, fast] दो मिनट में सर का जवाब आया।", "cap": "दो मिनट में/sir का जवाब आया।", "gap": 0.7, "speed": 1.08},
+  {"id": "11b", "who": "sir", "say": "[very friendly, surprised, laughing a little, warm man] अरे, पहले बता देतीं!", "cap": "“अरे, पहले/बता देतीं!”", "gap": 0.2, "speed": 1.0},
+  {"id": "12", "who": "box", "say": "[proud announcement] नाम है, इनवॉइस चेज़। क्लॉड बनाने वाली कंपनी का, गिटहब पर फ़्री है।", "cap": "नाम है,/Invoice Chase,|Claude बनाने वाली/company का,|GitHub पर free है।", "gap": 0.7, "speed": 1.08},
+  {"id": "13", "who": "box", "say": "[overjoyed, then deflated and offended, comic] पंद्रह हज़ार आ गए! पर, यू पी आई से। मैं अब भी भूखी हूँ।", "cap": "15,000 आ गए!|पर UPI से।|मैं अब भी/भूखी हूँ।", "at": [0, 1.83, 3.93], "gap": 0.4, "speed": 1.05},
+  {"id": "14", "who": "box", "say": "[happy, chewing, friendly, brisk] पूरा सेटअप नीचे लिखा है। जिसका पैसा कहीं अटका है, उसे भेजिए। और ए आई से सेल्स और बिज़नेस बढ़ाने के लिए, फ़ॉलो कीजिए।", "cap": "पूरा setup/नीचे लिखा है।|जिसका पैसा/कहीं अटका है,|उसे भेजिए।|और AI से/sales और business/बढ़ाने के लिए/follow कीजिए।", "gap": 0.8, "speed": 1.08}
+ ]
+}

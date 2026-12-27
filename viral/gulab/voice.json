@@ -1,0 +1,21 @@
+{
+ "cast": {"gulab": "callum", "aunty": "bella", "customer": "george"},
+ "pitch": {"gulab": 1.1},
+ "lines": [
+  {"id": "1", "who": "gulab", "say": "[shocked, dramatic, fast] कस्टमर बोला, दाम कम कीजिए। और आंटी ने प्लेट से, मेरा भाई उठा लिया!", "cap": "Customer बोला,|“दाम कम कीजिए,”|और आंटी ने/प्लेट से|मेरा भाई/उठा लिया!", "at": [0, 0.87, 2.14, 3.38], "gap": 0.25, "speed": 1.08},
+  {"id": "2", "who": "gulab", "say": "[proud, then small and sad, comic] मैं गुलाब जामुन हूँ। इस प्लेट पर, हम चार भाई थे।", "cap": "मैं गुलाब जामुन हूँ।|इस प्लेट पर|हम चार भाई थे।", "gap": 0.35, "speed": 1.08},
+  {"id": "3", "who": "gulab", "say": "[storyteller, brisk, a little sorry for her] पिछली शादी में मधु आंटी ने हर बार कहा, चलो, ठीक है। और ख़ाली भगोना लेकर घर लौटीं।", "cap": "पिछली शादी में/मधु आंटी ने/हर बार कहा,|“चलो, ठीक है।”|और ख़ाली भगोना/लेकर घर लौटीं।", "gap": 0.35, "speed": 1.08},
+  {"id": "4", "who": "gulab", "say": "[wise, brisk, then greedy voice on the last words] क्योंकि मुफ़्त में दिया डिस्काउंट, एक ही बात सिखाता है। और माँगो!", "cap": "क्योंकि मुफ़्त में/दिया discount|एक ही बात/सिखाता है,|“और माँगो।”", "gap": 0.35, "speed": 1.08},
+  {"id": "5", "who": "gulab", "say": "[hopeful, brisk storyteller] इस बार आंटी एक रात पहले बैठीं, क्लॉड ए आई की एक फ़्री स्किल के साथ।", "cap": "इस बार आंटी/एक रात पहले बैठीं,|Claude AI की/एक free skill/के साथ।", "gap": 0.4, "speed": 1.08},
+  {"id": "6", "who": "gulab", "say": "[clear, helpful, brisk] पहले बनीं दो लिस्ट। मैं क्या दूँगी, और बदले में क्या लूँगी।", "cap": "पहले बनीं/दो list।|मैं क्या दूँगी,|और बदले में/क्या लूँगी।", "gap": 0.35, "speed": 1.08},
+  {"id": "7", "who": "gulab", "say": "[serious, a little proud] फिर वो दाम, जिसके नीचे सिर्फ़ नमस्ते है।", "cap": "फिर वो दाम,|जिसके नीचे/सिर्फ़ नमस्ते है।", "gap": 0.35, "speed": 1.08},
+  {"id": "8", "who": "gulab", "say": "[important, clear, then nervous] और एक नियम। दाम घटेगा, तो प्लेट से कुछ हटेगा।", "cap": "और एक नियम।|दाम घटेगा,|तो प्लेट से/कुछ हटेगा।", "gap": 0.35, "speed": 1.08},
+  {"id": "9a", "who": "customer", "say": "[friendly, cheeky, older man bargaining] चाट काउंटर भी लगा दीजिए।", "cap": "“चाट counter भी/लगा दीजिए।”", "gap": 0.4, "speed": 1.08},
+  {"id": "9b", "who": "aunty", "say": "[calm, warm, very sure of herself] अगर एडवांस आज, तो चाट मेरी तरफ़ से।", "cap": "“अगर advance आज,|तो चाट/मेरी तरफ़ से।”", "gap": 0.3, "speed": 1.02},
+  {"id": "10a", "who": "gulab", "say": "[tense, scared, faster and faster] कस्टमर ने फिर मुँह खोला। आंटी का हाथ मेरी तरफ़ आया, और वो चिल्लाया,", "cap": "Customer ने/फिर मुँह खोला।|आंटी का हाथ/मेरी तरफ़ आया,|और वो चिल्लाया,", "at": [0, 1.5, 3.08], "gap": 0.4, "speed": 1.08},
+  {"id": "10b", "who": "customer", "say": "[shouting in panic] रुकिए! दाम ठीक है!", "cap": "“रुकिए!|दाम ठीक है।”", "gap": 0.12, "speed": 1.0},
+  {"id": "11", "who": "gulab", "say": "[proud announcement] नाम है, कन्सेशन प्लैनर। गिटहब पर फ़्री है।", "cap": "नाम है,/Concession Planner,|GitHub पर free है।", "gap": 0.5, "speed": 1.08},
+  {"id": "12", "who": "gulab", "say": "[relieved and happy, then suddenly small and frightened] उस दिन आंटी का दाम बच गया। मैं, नहीं बचा।", "cap": "उस दिन आंटी का/दाम बच गया।|मैं|नहीं बचा।", "gap": 0.5, "speed": 1.04},
+  {"id": "13", "who": "gulab", "say": "[friendly, a little resigned, comic] पूरा सेटअप नीचे लिखा है। जो हर बार, चलो, ठीक है, बोल देता है, उसे भेजिए। और ए आई से सेल्स और बिज़नेस बढ़ाने के लिए, फ़ॉलो कीजिए।", "cap": "पूरा setup/नीचे लिखा है।|जो हर बार/“चलो, ठीक है”/बोल देता है,|उसे भेजिए।|और AI से/sales और business/बढ़ाने के लिए/follow कीजिए।", "at": [0, 1.79, 5.6, 6.7], "gap": 1.3, "speed": 1.08}
+ ]
+}

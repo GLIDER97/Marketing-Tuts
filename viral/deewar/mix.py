@@ -1,0 +1,35 @@
+# python3 viral/deewar/mix.py   voice + effects + music, on the same moments as main.js -> work/deewar/reel-14.mp4
+import sys, json; sys.path.insert(0, 'parts'); from sound import *; from tunes import *; from finish import finish
+W = 'work/deewar'; J = json.load(open(W + '/time.json')); L = J['lines']; end = J['end']; p = lambda i, k=0: L[i]['p'][k]; a = lambda i: L[i]['a']; b = lambda i: L[i]['b']
+V, F, M = Track(end), Track(end), Track(end)
+for k, l in L.items(): V.add(l['a'], room(read(f'{W}/voice/{k}.wav'), .92, .1) if k not in ('2b', '5b') else read(f'{W}/voice/{k}.wav'))
+s = F.add; B = Band(M, 100)
+def crumble(n=14): return put(*[(i * .045 * (1 + i / 14), click(500 + 900 * rng.random(), .05, 90) * (.7 - i * .03)) for i in range(n)])
+def roll(d=.4): return fade(filt(noise(d), 'band', [500, 2600]) * (.6 + .4 * np.sin(2 * np.pi * 26 * T(d))) * .5, .04, .1)
+def whistle(): return put(*[(q, fade(np.sin(2 * np.pi * np.cumsum(hz(m) * (1 + .01 * np.sin(2 * np.pi * 6 * T(d)))) / SR) * .12, .02, .05)) for q, m, d in ((0, 88, .16), (.2, 91, .16), (.4, 93, .34), (.8, 91, .16), (1.0, 88, .3))])
+def boing(f=240): t = T(.35); return np.sin(2 * np.pi * np.cumsum(f * (1 + .4 * np.sin(2 * np.pi * 11 * t) * np.exp(-6 * t))) / SR) * np.exp(-9 * t) * .5
+def door_(): return put((0, creak(.35) * .7), (.32, thud(110, .15) * .5))
+def coin(): return put((0, bell(96, .5) * .6), (.16, bell(96, .3) * .4), (.27, bell(96, .2) * .25))
+def scrape(): return fade(filt(noise(.5), 'band', [1400, 6000]) * .5, .03, .08)
+s(.1, crumble(), .7); s(.12, pop(200), .6); s(.2, pop(240), .5); s(1.2, crumble(8), .3); w = p('1', 1) - .06; s(w + .1, creak(.4), .2); s(3.35, whistle(), .7)
+w = a('2a') - .08; s(w + 1.1, stamp(), .4); w = p('2a', 1) - .06; s(w, whistle(), .5); [s(w + .1 + i * .24, thud(110, .1), .35) for i in range(3)]; w = a('2b') - .06; [s(w + i * .45, boing(220 + 30 * (i % 2)), .35) for i in range(4)]; s(w + .3, pop(420), .35); s(11.05, thud(48, .7), .8); s(11.4, stamp(), .4); s(11.1, crumble(8), .3)
+w = a('3') - .08; [s(w + .14 + i * .24, slap(), .4) for i in range(5)]; w = p('3', 1) - .06; s(w + .15, flutter(.4), .4); w = p('3', 2) - .06; s(w + .22, coin(), .7); s(w + .45, coin(), .3)
+w = a('4') - .08; [s(w + i * .42, clunk(), .5) for i in range(3)]; [s(18.3 + i * .2, stamp(), .3) for i in range(3)]; w = a('5a') - .08; s(w + .1, keys(.7, 9), .4); s(w + .9, pop(480), .4); w = a('5b') - .06; s(w + .15, pop(360), .45)
+w = a('6') - .08; s(w + .2, creak(.25), .35); s(w + .3, pop(260), .4); s(w + .9, stamp(), .35); w = p('6', 1) - .06; s(w, slap(), .4); s(w + .2, sweep := fade(np.sin(2 * np.pi * np.cumsum(260 + 500 * T(.8)) / SR) * .14, .05, .2), .8); s(w + 1.0, bell(84, .9), .35)
+w = a('7') - .08; [s(w + i * .2, boing(180 + 60 * i), .4) for i in range(3)]; w = p('7', 1) - .06; s(w, roll(1.1), .4)
+for k in (2, 3): w = p('7', k) - .06; s(w + .14, roll(.32), .9); s(w + .42, stamp(), .45)
+w = p('7', 4) - .06; s(w, put(*[(i * .13, thud(130, .08)) for i in range(6)]), .35); s(w + .85, roll(.35), .9); s(w + 1.18, stamp(), .5); s(w + 1.2, sparkle(), .35)
+w = a('8') - .08; s(w, slap(), .4); s(w + .2, scratch(.4, 4), .4); [s(37.85 + i * .16, thud(120, .15), .5) for i in range(3)]
+for k in (1, 2, 3): w = p('8', k) - .06; s(w + .06, door_(), .3); s(w + .35, bell(76 + 4 * k, .8), .12)
+s(p('8', 3) + .3, sparkle(84), .15); s(p('8', 3) + .8, stamp(), .2); w = a('9') - .08; s(w + .1, thud(60, .4), .6); s(w + .75, creak(.5), .4); w = p('9', 1) - .06; s(w, slap(), .4); s(w + .1, scratch(.35, 4), .4)
+w = a('10') - .08; s(w, buzz(), .25); w = p('10', 1) - .06; [s(w + .1 + i * .08, slap(), .3) for i in range(3)]; w = p('10', 2) - .06; s(w + .05, boing(420), .45); s(w + .1, thud(60, .4), .5); w = p('10', 3) - .06; s(w + .1, whoosh(.5, 700), .3); s(w + .75, clunk(), .6); s(w + .8, stamp(), .45)
+w = a('11') - .1; s(w + .35, roll(.65), 1.0); s(w + 1.0, sparkle(), .5); w = p('11', 1) - .06; s(w, slap(), .4); s(w + .15, scratch(.25, 3), .4); s(w + .1, pop(460), .35); s(w + .4, pop(520), .35)
+w = p('12', 1) - .06; s(w + 1.45, scrape(), .9); s(w + 1.95, clunk(), .4); s(p('12', 3), stamp(), .3); s(p('12', 3) + .8, creak(.2), .25)
+w = a('13') - .1; s(w + .05, scrape(), .35); w = p('13', 1) - .06; s(w + .2, sweep[::-1], .5); w = p('13', 2) - .06; s(w + .3, whoosh(.55, 2300), .6); w = p('13', 3) - .08; s(w + .5, slap(), .4); s(w + 1.0, slap(), .4); s(69.4, roll(.8), .6); s(69.5, stamp(), .4); s(70.3, sparkle(84), .3)
+# music: a gossip on tiptoe, wood and hands
+R = (48, 53, 50, 55); K = dict(kind='wood', roots=R); G = (0, 7, 4, 9, 0, 7, 5, 9, -5, 2, -1, 4, 0, 4, 7, 12)
+B.sneak(.05, 3.2, 48, .9, G); B.drive(3.3, p('2a', 1) - .1, g=.85, **K); B.drive(p('2a', 1) - .06, 11.0, g=.95, **K); B.bed(11.05, 1.6, 43, g=1.0); B.drive(a('3') - .06, p('3', 1) - .1, g=.9, **K); B.bed(p('3', 1) - .06, 2.2, 45, g=.8)
+B.sneak(a('4') - .06, a('5a') - .1, 48, .8, G); B.drive(a('5a') - .06, a('5b') - .1, g=.8, **K); B.bed(a('5b') - .06, 1.9, 50, g=.7); B.sneak(a('6') - .06, p('6', 1) - .1, 48, .8, G); B.drive(p('6', 1) - .06, a('8') - .1, g=.9, **K); B.drive(a('8') - .06, a('10') - .1, g=.75, **K); B.song(p('8', 3) - .06, ((72, .5), (76, .5), (79, 1)), .05)
+B.sneak(a('10') - .06, p('10', 2) - .1, 48, .8, G); B.bed(p('10', 2) - .06, 1.5, 45, g=.9); B.sneak(p('10', 3) - .06, a('11') - .15, 48, 1.0, G); B.bed(a('11') - .1, .8, 55, 16); B.ring(a('11') + .9, (48, 60, 64, 67, 72), 1.8); B.drive(p('11', 1) - .06, a('12') - .15, g=.85, **K)
+B.sneak(a('12') - .1, p('12', 1) + 1.3, 45, .7, top=0); B.drive(a('13') - .1, end - 1.0, g=.95, **K); B.song(p('13', 3) - .06, ((72, 1), (76, 1), (79, 1), (76, .5), (74, .5), (72, 1)), .09); B.last(end)
+finish(W, V, F, M, L, end, 'reel-14.mp4', fx=.36, music=.037)
