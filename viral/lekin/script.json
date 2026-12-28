@@ -1,0 +1,178 @@
+{
+ "title": "उसका एक शब्द customer को क्यों भगाता था? 😳",
+ "language": "hi",
+ "label": "फिर से मुँह से निकल गया",
+ "lead": "Hook 1: something jumps out of a mouth and the customer runs. You do not know what it is until the second line.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "Instant recognition",
+   "label": "फिर से मुँह से निकल गया",
+   "say": "हरि ने मुँह खोला, मैं कूदा, और customer भाग गया।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "आप सही थे, customer गया",
+   "say": "आप सही होते हैं, फिर भी customer चला क्यों जाता है?"
+  },
+  {
+   "shape": "The object truth",
+   "label": "मैं ज़ुबान पर रहता हूँ",
+   "say": "मैं एक शब्द हूँ, और मैं रोज़ आपका sale तोड़ता हूँ।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "लेकिन",
+   "say": "हरि ने मुँह खोला, मैं *कूदा*, और customer भाग गया।",
+   "scene": "A sunny balcony full of dead plants. Hari opens his mouth, something small and red shoots out on two springs and hits the picture. Behind it a customer runs, only her slippers stay."
+  },
+  {
+   "id": "b2",
+   "who": "लेकिन",
+   "say": "मेरा नाम है, *लेकिन*।",
+   "scene": "The red thing brakes, turns to us and dusts itself off: a round little word with boxing gloves, its name in big letters on the belly."
+  },
+  {
+   "id": "b3",
+   "who": "लेकिन",
+   "say": "पर आज वो मुझे निगलेगा, और बड़ा *काम* पाएगा।",
+   "scene": "TEASE. Dark, wet, warm: seen from inside the mouth, the teeth close like a gate. Behind them, for one blink, a whole green roof garden in the sun."
+  },
+  {
+   "id": "b4",
+   "who": "Customer, हरि",
+   "say": "“मेरे यहाँ पौधे मर जाते हैं।” “*लेकिन* मेरे पौधे बढ़िया हैं!”",
+   "scene": "She holds up a brown stick in a pot. He holds a fat green plant against it. Between them the red word stands with fists up, like a referee who hits both."
+  },
+  {
+   "id": "b5",
+   "who": "Customer, हरि",
+   "say": "“Time नहीं है।” “*लेकिन* पानी तो दो minute का है!”",
+   "scene": "A second customer. The word jumps, bounces from the wall and pushes her backwards out of the picture. Stopwatch."
+  },
+  {
+   "id": "b6",
+   "who": "लेकिन",
+   "say": "हरि हर बार *सही* था, और ख़ाली हाथ।",
+   "scene": "Evening. He pushes his cart home, full to the top, nothing sold. On his chest a small medal: RIGHT. A leaf falls."
+  },
+  {
+   "id": "b7",
+   "who": "लेकिन",
+   "say": "फिर Claude AI की एक free *skill* ने कहा, जवाब मत दो।",
+   "scene": "He sits between his plants with a torch in the mouth, the phone lights his face. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b8",
+   "who": "लेकिन",
+   "say": "Customer के आख़िरी *शब्द*, सवाल बनाकर लौटा दो।",
+   "scene": "A sentence hangs in the air like fruit. He picks only the last words, bends them into a question mark and hands them back. Real page with marker on \"Repeat the last 1-3 words\"."
+  },
+  {
+   "id": "b9",
+   "who": "लेकिन",
+   "say": "ये तो *तोता* भी करता है! Customer रुकेगा?",
+   "scene": "REHOOK. A parrot lands on his hat and looks at us, head to one side. The red word lies on the back and laughs."
+  },
+  {
+   "id": "b10",
+   "who": "लेकिन, Customer",
+   "say": "सुबह फिर, “पौधे मर जाते हैं।” मैं कूदा, हरि ने मुझे *निगल* लिया।",
+   "scene": "The first balcony, the same brown stick. The springs bend, the word flies, the teeth snap shut. Gulp. A round bump goes down his throat."
+  },
+  {
+   "id": "b11",
+   "who": "हरि, लेकिन",
+   "say": "“मर जाते हैं?” और फिर *चुप*।",
+   "scene": "He says it softly, as a question, and closes his mouth. A clock ticks. She has already turned to go, and stops."
+  },
+  {
+   "id": "b12",
+   "who": "Customer",
+   "say": "“हाँ! गर्मी में हम *गाँव* जाते हैं, सब सूख जाता है।”",
+   "scene": "She sits down on an upside-down pot. Behind her the balcony turns into a hot June: suitcases, a locked house, and the plants look after the taxi."
+  },
+  {
+   "id": "b13",
+   "who": "लेकिन",
+   "say": "दिक़्क़त पौधे की नहीं, *छुट्टियों* की थी।",
+   "scene": "Seen from inside his stomach through the navel like a window: the word sits there in the dark and understands it too. Its gloves sink."
+  },
+  {
+   "id": "b14",
+   "who": "हरि, लेकिन",
+   "say": "“तब पानी *मैं* दूँ?” साल भर का काम पक्का।",
+   "scene": "She throws him her balcony key. Twelve calendar pages turn green one after the other. Drops of water run in the light."
+  },
+  {
+   "id": "b15",
+   "who": "लेकिन",
+   "say": "नाम है, *Mirroring*। Skill है, *Never* *Split* *the* *Difference*, GitHub पर free।",
+   "scene": "ANSWER. The parrot pulls the cloth from a mirror, in it stands the big name. Then the real GitHub page, yellow marker."
+  },
+  {
+   "id": "b16",
+   "who": "लेकिन, Customer",
+   "say": "आज मैं *customer* के मुँह से निकला। “लेकिन छत भी तो है!”",
+   "scene": "The balcony is a jungle. She opens her mouth, and the red word flies out, with flowers in place of gloves, and points up: the big empty roof from the start."
+  },
+  {
+   "id": "b17",
+   "who": "लेकिन",
+   "say": "पूरा setup नीचे लिखा है। जो हर बात पर *लेकिन* बोलता है, उसे भेजिए।",
+   "scene": "On the roof, the word waters a small pot. On the pot: @vipulsingh_ai."
+  },
+  {
+   "id": "b18",
+   "who": "लेकिन",
+   "say": "अगली reel में, उसके जाने के बाद घर में *क्या* हुआ?",
+   "scene": "PUSH. From the roof down through a kitchen window: a family at the table, a woman with a yellow helmet leaves. The old fridge in the corner opens one eye."
+  },
+  {
+   "id": "b19",
+   "who": "लेकिन",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The parrot says it with us, the red word hits the follow button with its glove."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Mirroring: \"Repeat the last 1-3 words ... the other person said\", as a question, then let them talk",
+   "where": "https://github.com/guia-matthieu/clawfu-skills/blob/main/skills/sales/never-split-difference/SKILL.md (Step 2), read 2026-12-28"
+  },
+  {
+   "claim": "Follow-up questions make people like the asker more; too many or rude ones can do harm (Huang and others 2017)",
+   "where": "https://www.hks.harvard.edu/centers/cpl/publications/it-doesnt-hurt-ask-question-asking-increases-liking (summary), read 2026-12-28"
+  },
+  {
+   "claim": "Showing that you heard the other side makes a message more persuasive (Yeomans and others 2020)",
+   "where": "https://www.hks.harvard.edu/publications/conversational-receptiveness-improving-engagement-opposing-views (summary), read 2026-12-28"
+  },
+  {
+   "claim": "MIT licence",
+   "where": "https://github.com/guia-matthieu/clawfu-skills, read 2026-12-28"
+  }
+ ],
+ "cast": [
+  {
+   "name": "लेकिन",
+   "look": "new, tells the story: a small round red word on two springs, its name in white letters on the belly, boxing gloves, one broken tooth"
+  },
+  {
+   "name": "हरि",
+   "look": "new, gardener: about 30, straw hat with a small real plant growing on it, green shirt with rolled sleeves, earth on the cheeks, a push cart full of plants"
+  },
+  {
+   "name": "Balcony वाली madam",
+   "look": "new, helper: about 50, short silver hair, big orange glasses, always a dry brown stick in a pot in the hand"
+  },
+  {
+   "name": "तोता",
+   "look": "new, a few moments: a green parrot who sits on the hat"
+  }
+ ]
+}

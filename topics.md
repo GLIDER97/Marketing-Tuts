@@ -1,7 +1,7 @@
 # Topics
 
 ## New topics, 28 December 2026: how people buy, and how to sell to them
-**Waits for the owner's yes.** The owner wants to train viewers to sell more and grow their business with entertaining stories (their words are in `CLAUDE.md`, "Topic").
+**Approved with the new plan (28 December 2026).** The owner wants to train viewers to sell more and grow their business with entertaining stories (their words are in `CLAUDE.md`, "Topic").
 
 **How it was checked:** 50 free YouTube searches on this day, 2,150 new Shorts from the last 180 days (India, Hindi search). "x" is the views against that channel's own normal Short. Claude read titles and numbers, and could not watch the videos. It proves the topic, not our story. A very high x on a small channel is one lucky video.
 

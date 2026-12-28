@@ -6,6 +6,9 @@
 ## YouTube description (3 hashtags)
 घंटी बजी, और पूरा घर sofa के पीछे छुप गया! 🚪 महेश जी ने बस एक सवाल बदला, और उसी घर ने उन्हें चाय पर बुलाया। Claude AI की एक free skill से अपने सवाल बनाइए।
 
+आज का अभ्यास (5 minute):
+अपना "कल को कुछ हो गया तो" वाला सवाल काटिए। उसकी जगह एक सवाल लिखिए जो सच में हो चुकी बात पूछे, और "कब" से बने। आज के अगले customer से वही पूछिए, फिर चुप रहिए।
+
 पूरा setup:
 1. लिखिए: आप क्या बेचते हैं, किसे, और मुलाक़ात कितनी देर की है
 2. GitHub पर खोलिए: github.com/mbfinotti/sales-skills, फिर skills, फिर sales-discovery-questions, फिर SKILL.md
@@ -31,12 +34,14 @@ Insurance सिर्फ़ licence वाला agent बेचे, और व
 कहानी के लोग काल्पनिक हैं। Skill और web page असली हैं।
 
 AI से sales और business बढ़ाने के लिए follow कीजिए, और ये video उसे भेजिए जो डराकर बेचता है।
-अगली video में: शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵
+अगली video में: उसने एक ही customer को 47 घर क्यों दिखाए? 😵
 
 #ClaudeAI #Sales #InsuranceAgent
 
 ## Instagram text
 घंटी बजी, और पूरा घर sofa के पीछे! 🚪
+
+आज का अभ्यास: डर वाला एक सवाल काटिए, और उसकी जगह वो पूछिए जो सच में हो चुका है।
 
 पूरा setup, free:
 1. GitHub पर खोजिए: mbfinotti sales-skills, फिर skills, sales-discovery-questions, SKILL.md
@@ -50,7 +55,7 @@ AI से sales और business बढ़ाने के लिए follow क�
 ध्यान रहे: Insurance सिर्फ़ licence वाला agent बेचे, और वही बताए जो policy में लिखा है। नाम, बीमारी या report chat में मत डालिए। कहानी के लोग काल्पनिक हैं। Skill और web page असली हैं।
 
 ये उसे भेजिए जो डराकर बेचता है 👇
-अगली reel में: शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵
+अगली reel में: उसने एक ही customer को 47 घर क्यों दिखाए? 😵
 AI से sales और business बढ़ाने के लिए follow कीजिए: @vipulsingh_ai
 
 #ClaudeAI #Sales #InsuranceAgent #SmallBusiness #AIHindi

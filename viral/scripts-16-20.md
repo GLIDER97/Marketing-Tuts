@@ -1,4 +1,6 @@
-# Scripts 16 to 20, for your yes
+# Scripts 16 to 20 (older list)
+
+**The new list is `scripts-17-21.md`** (28 December 2026). Reel 16 is made. Below, the scripts of the wedding planner, the accountant and the social media manager are kept for later, they are not reels 18 to 20 any more.
 
 **New: our story plus TRAP.** T = tease the payoff, R = rehook, A = answer late, P = push to the next reel. The letters stand at the lines.
 
@@ -101,7 +103,7 @@ Nothing is recorded or drawn yet. **Bold** lines are spoken, the small line belo
    Ding dong. The same picture as at the start: father, mother, grandmother, boy, dog tail, and in the middle Mahesh ji with a tea cup and a biscuit in the mouth.
 16. **पूरा setup नीचे लिखा है। जो डराकर बेचता है, उसे भेजिए।** (दरवाज़े की आँख)  
    From behind the sofa a hand puts a small sign on top. Name: @vipulsingh_ai.
-17. **P** **अगली reel में, शादी से दो दिन पहले phone क्यों बंद हुआ?** (दरवाज़े की आँख)  
+17. **P** **अगली reel में, उसने एक customer को सैंतालीस घर क्यों दिखाए?** (दरवाज़े की आँख)  
    The eye looks out into the dark corridor. A single gold wedding chair stands there, on it a phone that goes black.
 18. **और AI से sales और business बढ़ाने के लिए follow कीजिए।** (दरवाज़े की आँख)  
    The brass eye blinks at the viewer, its lid falls like a shop shutter, on it the follow button.

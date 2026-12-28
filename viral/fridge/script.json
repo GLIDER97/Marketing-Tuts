@@ -1,0 +1,188 @@
+{
+ "title": "उसके जाने के बाद घर में क्या हुआ? 👀",
+ "language": "hi",
+ "label": "शशश… अब असली बात सुनो",
+ "lead": "Hook 1: the sale dies one floor above her, and she does not know. The viewer knows more than Neha from the first second.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The private moment",
+   "label": "शशश… अब असली बात सुनो",
+   "say": "नेहा नीचे उतरी, और ऊपर उसका sale मर गया।"
+  },
+  {
+   "shape": "Instant recognition",
+   "label": "“घर पर पूछकर बताता हूँ”",
+   "say": "“घर पर पूछकर बताता हूँ।” ये सुनते ही आप समझ जाते हैं, गया।"
+  },
+  {
+   "shape": "The object truth",
+   "label": "मैं सब सुनता हूँ",
+   "say": "मैं fridge हूँ, और मैं वो सुनता हूँ जो customer आपको कभी नहीं बताता।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "Fridge",
+   "say": "नेहा नीचे उतरी, और ऊपर उसका sale *मर* गया।",
+   "scene": "The house cut open like a doll house. Below, Neha skips down the stairs with a yellow helmet and a big smile. Above, in the kitchen, a hand puts her card under a hot tea glass."
+  },
+  {
+   "id": "b2",
+   "who": "Fridge",
+   "say": "मैं उस घर का *fridge* हूँ, मैंने सब सुना।",
+   "scene": "The old green fridge in the corner opens one eye, a magnet like a mango. Cold mist comes out of the lower door. He whispers."
+  },
+  {
+   "id": "b3",
+   "who": "Fridge",
+   "say": "पर आज एक *काग़ज़* दादाजी से हाँ करवाएगा।",
+   "scene": "TEASE. A sheet of paper flutters through the dark kitchen like a moth and searches for a place. On its back a light, the front we do not see."
+  },
+  {
+   "id": "b4",
+   "who": "Fridge, अनिल जी",
+   "say": "अनिल जी को solar पसंद था, पर “घर पर *पूछकर* बताता हूँ।”",
+   "scene": "An hour before, on the sunny roof: his eyes shine, Neha shows the sky with both arms. Then the sentence falls, and a cloud moves over the sun."
+  },
+  {
+   "id": "b5",
+   "who": "Fridge, दादाजी",
+   "say": "रात को दादाजी बोले, “ख़राब हुआ तो? बारिश में? पैसे *वापस* कब?”",
+   "scene": "Dinner. Grandfather hits the table three times with his rolled newspaper. Each question lands as a stone in Anil ji's plate."
+  },
+  {
+   "id": "b6",
+   "who": "Fridge",
+   "say": "जवाब नेहा के पास थे, और नेहा *जा* *चुकी* *थी*।",
+   "scene": "Anil ji opens her mouth, nothing. The empty fifth chair. Far away in the city, Neha on a scooter, a bag full of answers on her back."
+  },
+  {
+   "id": "b7",
+   "who": "Fridge, दादाजी",
+   "say": "“तो *रहने* *दो*।” नेहा को बस message मिला, सोचकर बताएँगे।",
+   "scene": "The light over the table goes out. Neha at her window looks at the phone, one single line. She smiles, she still believes it."
+  },
+  {
+   "id": "b8",
+   "who": "Fridge",
+   "say": "उसने Claude AI की एक free *skill* को सब बताया।",
+   "scene": "Late, her desk under a bulb, rolls of roof plans. The phone lights her face. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b9",
+   "who": "Fridge",
+   "say": "वो बोली, असली salesperson आप नहीं, *अनिल* *जी* हैं।",
+   "scene": "The yellow helmet rises from Neha's head, flies over the roofs and lands on Anil ji in the kitchen. He looks up at it, scared. Real page with marker on \"Arm your champion to sell for you\"."
+  },
+  {
+   "id": "b10",
+   "who": "Fridge",
+   "say": "तो उन्हें क्या दें? Discount? *Gift*?",
+   "scene": "REHOOK. The fridge guesses and pulls things out of his own belly: a cake with a percent sign, a box with a bow. He shakes his head each time. Silence."
+  },
+  {
+   "id": "b11",
+   "who": "Fridge",
+   "say": "एक पन्ना, दादाजी के तीन सवाल और उनके *जवाब*।",
+   "scene": "The sheet from the start turns around: three questions, three short answers, one clear next step. Nothing else on it. Real page with marker on \"Answers the questions their boss will ask\"."
+  },
+  {
+   "id": "b12",
+   "who": "Fridge",
+   "say": "नेहा ने उसे मेरे माथे पर *चिपका* दिया।",
+   "scene": "Slap. The mango eye crosses. She puts a magnet on it and salutes him, he salutes with the door."
+  },
+  {
+   "id": "b13",
+   "who": "Fridge",
+   "say": "फिर वही सवाल। अनिल जी ने मेरी तरफ़ *इशारा* किया।",
+   "scene": "The same dinner, the same newspaper. Anil ji goes on eating and only points with his spoon. The camera flies along the spoon to the paper."
+  },
+  {
+   "id": "b14",
+   "who": "Fridge",
+   "say": "दादाजी ने चश्मा लगाया, और *दो* *बार* पढ़ा।",
+   "scene": "Seen from the fridge: a huge old eye behind thick glass, so close that it fogs. It goes left, right. Then the glasses come off slowly."
+  },
+  {
+   "id": "b15",
+   "who": "Fridge",
+   "say": "नाम है, *Sales* *Enablement*। आप जाओ, जवाब वहीं *रहे*।",
+   "scene": "ANSWER. The fridge door swings open, light like from a treasure, in it stands the big name in ice."
+  },
+  {
+   "id": "b16",
+   "who": "Fridge",
+   "say": "इसी नाम की skill, GitHub पर *free*।",
+   "scene": "Real GitHub page, the black bar melts and drips away, yellow marker."
+  },
+  {
+   "id": "b17",
+   "who": "Fridge",
+   "say": "अब दादाजी पड़ोसियों को मेरा *माथा* पढ़वाते हैं।",
+   "scene": "Panels shine on the roof. In the kitchen a queue of neighbours, grandfather in front with Neha's yellow helmet, he taps on the paper like a teacher. The fridge is very proud."
+  },
+  {
+   "id": "b18",
+   "who": "Fridge",
+   "say": "पूरा setup नीचे लिखा है। जिसका customer *पूछकर* बताता है, उसे भेजिए।",
+   "scene": "A second sheet hangs next to the first one. On it: @vipulsingh_ai."
+  },
+  {
+   "id": "b19",
+   "who": "Fridge",
+   "say": "अगली reel में, ताला खुलते ही *झगड़ा* क्यों हुआ?",
+   "scene": "PUSH. At night the front door shakes. The camera flies to the lock: a big old padlock opens its eyes and is angry."
+  },
+  {
+   "id": "b20",
+   "who": "Fridge",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "Magnet letters on the fridge push themselves together to the follow button."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "\"Need to check with my boss\": ask what would help them make the case, and give them one page",
+   "where": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/references/objection-library.md (Quick-Reference Table, Authority), read 2026-12-28"
+  },
+  {
+   "claim": "One page: \"Champion internal selling: Arm your champion to sell for you\"",
+   "where": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/SKILL.md (One-Pagers), read 2026-12-28"
+  },
+  {
+   "claim": "\"Written in the champion's voice, not yours. Answers the questions their boss will ask\"",
+   "where": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/references/one-pager-templates.md (Champion Enablement One-Pager), read 2026-12-28"
+  },
+  {
+   "claim": "Only claims you can defend; no invented numbers",
+   "where": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/SKILL.md (Claims Reps Can Defend), read 2026-12-28"
+  },
+  {
+   "claim": "MIT licence",
+   "where": "https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE, read 2026-12-28"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Fridge",
+   "look": "new, tells the story: old mint green fridge with round corners, two magnets as eyes (a mango and a small train), the long handle is the nose, the lower door the mouth, cold mist when he talks"
+  },
+  {
+   "name": "नेहा",
+   "look": "new, solar installer: about 29, yellow helmet, short hair, blue overall with a tool belt, a white stripe of sun cream on the nose"
+  },
+  {
+   "name": "अनिल जी",
+   "look": "new, helper, the customer: about 45, neat short hair, small moustache, checked house shirt, reading glasses pushed up on the head"
+  },
+  {
+   "name": "दादाजी",
+   "look": "new, helper: about 75, white moustache, brown shawl, thick glasses on a string, a rolled newspaper"
+  }
+ ]
+}

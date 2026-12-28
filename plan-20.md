@@ -7,15 +7,15 @@ The owner: "i want you to create total 20new reels". **Status: approved by the o
 **Titles are working titles.** Every business, main person and storyteller is new.
 
 ## Change of 28 December 2026: reels 17 to 25 with the new topics
-**Waits for the owner's yes.** Why: the owner wants to train viewers to sell and grow their business (their words are in `CLAUDE.md`, "Topic"). Facts and view counts are in `topics.md`. Reels 6 to 16 do not change. Every title is a working title.
+**Approved by the owner ("Approve the new plan", 28 December 2026).** Why: the owner wants to train viewers to sell and grow their business (their words are in `CLAUDE.md`, "Topic"). Facts and view counts are in `topics.md`. Reels 6 to 16 do not change. Every title is a working title.
 
 | Reel | Field | Business, person | Who tells the story | Working title | What people learn to do | Helper (free, to test before the script) |
 |---|---|---|---|---|---|---|
-| 17 | Consultative Selling | Insurance agent, महेश जी | the eye in the door | उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪 | Ask about what really happened, name your product last | `sales-discovery-questions`, tested. **Script is ready,** only the line about the next reel changes |
-| 18 | Behavioral Economics | Property dealer, राजन | the lift that carries them up every time | उसने एक ही customer को 47 घर क्यों दिखाए? 😵 | A stopping rule: when to ask the deciding question and when to let go | `marketing-psychology` |
-| 19 | Consumer Behavior | Laundry, पम्मी जी | a sock that lost its partner | उसने 2 मोहर मुफ़्त में क्यों दीं? 🤨 | A small head start brings the customer back | Claude makes the card and its words |
-| 20 | Persuasive Communication | Gardener, हरि | the word "लेकिन" that jumps out of his mouth | उसका एक शब्द customer को क्यों भगाता था? 😳 | First say back the customer's worry, then ask, then answer | `influence` |
-| 21 | Sales Enablement | Solar panels, नेहा | the fridge, it hears what the family says after she leaves | उसके जाने के बाद घर में क्या हुआ? 👀 | "घर पर पूछकर बताता हूँ": one page that answers the family's 3 questions | `sales-enablement` |
+| 17 | Consultative Selling | Insurance agent, महेश जी | the eye in the door | उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪 | Ask about what really happened, name your product last | `sales-discovery-questions`, tested. **Script is ready,** its line about the next reel is changed (`viral/ghanti/`) |
+| 18 | Behavioral Economics | Property dealer, राजन | the lift that carries them up every time | उसने एक ही customer को 47 घर क्यों दिखाए? 😵 | A stopping rule: when to ask the deciding question and when to let go | `deal-red-flags`, tested. Script ready: `viral/lift/` |
+| 19 | Consumer Behavior | Laundry, पम्मी जी | a sock that lost its partner | उसने 2 मोहर मुफ़्त में क्यों दीं? 🤨 | A small head start brings the customer back | `marketing-psychology`, tested. Script ready: `viral/moza/` |
+| 20 | Persuasive Communication | Gardener, हरि | the word "लेकिन" that jumps out of his mouth | उसका एक शब्द customer को क्यों भगाता था? 😳 | First say back the customer's last words as a question, then be quiet | `never-split-difference`, tested. Script ready: `viral/lekin/` |
+| 21 | Sales Enablement | Solar panels, नेहा | the fridge, it hears what the family says after she leaves | उसके जाने के बाद घर में क्या हुआ? 👀 | "घर पर पूछकर बताता हूँ": one page that answers the family's 3 questions | `sales-enablement`, tested. Script ready: `viral/fridge/` |
 | 22 | Consumer Psychology | Locksmith, उस्ताद जी | the lock | ताला 1 मिनट में खुला, फिर झगड़ा क्यों हुआ? 🔒 | Show and tell the work before you say the price (never work slowly on purpose) | `marketing-psychology` or a prompt |
 | 23 | Behavioral Economics | Yoga teacher, अमन | the empty mat | Free में 60 लोग, फिर ज़ीरो क्यों? 😳 | An offer people pay for, not a free class | `offers` |
 | 24 | Consultative Selling | Translator, मीरा | the subtitles, they show what the customer really thinks | उसने customer का सच कैसे पढ़ा? 😲 | Listen: who talks more in your sales call? | `sales-call-review` (ask before recording) |
