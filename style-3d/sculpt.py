@@ -2,8 +2,8 @@
 # .venv/bin/python style-3d/sculpt.py [part ...]    1 unit = half a head. She looks to +z, y is up, the middle of the head is 0,0,0.
 import sys, os, json, numpy as np
 from concurrent.futures import ProcessPoolExecutor
-from skimage.measure import marching_cubes
-OUT = os.path.join(os.path.dirname(__file__), '..', 'work', 'style-3d', 'mesh'); F = np.float32
+from skimage.measure import marching_cubes; from fast_simplification import simplify
+LIGHT = os.environ.get('LIGHT', '1') == '1'; OUT = os.path.join(os.path.dirname(__file__), '..', 'work', 'style-3d', 'mesh2' if LIGHT else 'mesh'); F = np.float32
 v = lambda *a: np.array(a, F)
 ln = lambda p: np.sqrt((p * p).sum(-1))
 def ell(p, c, r): q = (p - v(*c)) / v(*r); k = ln(q); g = ln(q / v(*r)); return k * (k - 1) / np.maximum(g, 1e-5)
@@ -85,11 +85,14 @@ PARTS = {  # name: (shape, box, size of the grid, colour, shape that makes the s
  'collar': (collar, (-.65, .65, -2.1, -1.35, -.7, .7), .0125, const('#d98a1c'), lambda p: np.minimum(np.minimum(collar(p), top(p)), head(p))),
  'apron': (apron, (-1.3, 1.3, -5.9, -1.45, -1.05, .95), .021, const('#3c3570'), lambda p: np.minimum(apron(p), top(p)))}
 for k in HANDS: PARTS['hand_' + k] = (lambda p, k=k: hand(p, **HANDS[k])[0], (-.45, .6, -.35, 1.15, -.35, .75), .012, handcol(k), None)
+KEEP = {'head': .3, 'hair': 1, 'bun': 1, 'coll': .3, 'hand': .3}  # part of the triangles that stays
 def build(name):
     f, b, h, col, occ = PARTS[name]; occ = occ or f; ax = [np.arange(b[i], b[i + 1], h, F) for i in (0, 2, 4)]; X, Y = np.meshgrid(ax[1], ax[2], indexing='ij')
     vol = np.stack([f(np.stack([np.full_like(X, x), X, Y], -1)) for x in ax[0]]); V, T, _, _ = marching_cubes(vol, 0); V = (V * h + v(b[0], b[2], b[4])).astype(F)
     def grad(p, e=.006): return np.stack([f(p + v(*(e * (i == j) for j in range(3)))) - f(p - v(*(e * (i == j) for j in range(3)))) for i in range(3)], -1) / (2 * e)
     for _ in range(2): g = grad(V); V = V - np.clip(f(V), -h, h)[:, None] * g / np.maximum((g * g).sum(-1, keepdims=True), .2)
+    if LIGHT and KEEP.get(name[:4], .15) < 1:  # fewer triangles where the shape is flat: every triangle smaller than a pixel costs drawing time and nobody sees it
+        V, T = simplify(V, T, 1 - KEEP.get(name[:4], .15)); g = grad(V); V = (V - np.clip(f(V), -h, h)[:, None] * g / np.maximum((g * g).sum(-1, keepdims=True), .2)).astype(F)
     n = grad(V); n /= np.maximum(ln(n), 1e-6)[:, None]; a = np.ones(len(V), F)
     for d, w in ((.03, .5), (.08, .4), (.18, .32), (.36, .2)): a -= w * np.clip(d - occ(V + n * d), 0, d) / d
     a = np.clip(a, .12, 1); c = col(V, n); c = c * a[:, None] ** (v(.75, 1.05, 1.1) if name[:4] in ('head', 'hand') else v(1, 1, 1))

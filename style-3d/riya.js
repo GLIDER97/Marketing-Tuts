@@ -23,8 +23,8 @@ export function mat(o, { col = '', nor = '', rough = '', def = {}, uni = {} } = 
 const HAIRF = (B, A, U2) => `vec3 d_=O-vec3(${B});float f_=atan(dot(d_,vec3(${U2})),d_.x);float fz_=f_*90.;float fine_=n1_(f_*90.+n3_(O*3.)*2.)*.55+n1_(f_*230.)*.45;`;
 const BUNF = (B, A, U2) => `vec3 d_=O-vec3(${B})-vec3(${A})*.2;float hh=dot(d_,vec3(${A})),xx=d_.x,yy=dot(d_,vec3(${U2})),rr=length(vec2(xx,yy)),aa=atan(yy,xx);float s_=hh<.2?atan(hh,rr-.27)*2.+aa*3.:atan(hh-.27,rr-.12)*2.-aa*2.;float fz_=s_*22.;float fine_=n1_(s_*22.)*.55+n1_(s_*60.)*.45;`;
 const HC = `diffuseColor.rgb*=.55+.95*fine_;diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.30,.10,.16),smoothstep(.62,.95,fine_)*.35);`;
-let J, BIN, FACE;
-export async function load() { [J, BIN] = await Promise.all([fetch('/work/style-3d/mesh/riya.json').then(r => r.json()), fetch('/work/style-3d/mesh/riya.bin').then(r => r.arrayBuffer())]); FACE = new Float32Array(BIN, J.face[0], J.face[1]); }
+const DIR = `/work/style-3d/${new URLSearchParams(location.search).get('mesh') || 'mesh2'}/`; let J, BIN, FACE;
+export async function load() { [J, BIN] = await Promise.all([fetch(DIR + 'riya.json').then(r => r.json()), fetch(DIR + 'riya.bin').then(r => r.arrayBuffer())]); FACE = new Float32Array(BIN, J.face[0], J.face[1]); }
 const part = k => { const P = J.parts[k], g = new THREE.BufferGeometry(); for (const [a, n] of [['p', 'position'], ['n', 'normal'], ['c', 'color']]) g.setAttribute(n, new THREE.BufferAttribute(new Float32Array(BIN, ...P[a]).slice(), 3)); g.setIndex(new THREE.BufferAttribute(new Uint32Array(BIN, ...P.i), 1)); return g; };
 // front of the face: how far forward is the skin at x, y
 export const face = (x, y) => { const u = clamp((x + .75) / 1.5) * 75, v = clamp((y + 1.1) / 1.9) * 95, i = Math.min(74, u | 0), j = Math.min(94, v | 0), a = u - i, b = v - j, q = (i, j) => FACE[j * 76 + i]; return lerp(lerp(q(i, j), q(i + 1, j), a), lerp(q(i, j + 1), q(i + 1, j + 1), a), b); };
