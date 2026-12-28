@@ -25,14 +25,14 @@ F, M = St(), St(); s, m = F.add, M.add
 # 1 the lights go on one after another, from the middle of the frame to both sides, then a warm hum
 for i in range(9): s(.0 + i * .036, click(1500 + 130 * i, .04, 95), .5, -.09 * i, .3); s(.0 + i * .036, click(1560 + 130 * i, .04, 95), .5, .09 * i, .3)
 s(0, sub(70, 50, .5), .5); t = T(END); hum = (np.sin(2 * np.pi * 100 * t) + .4 * np.sin(2 * np.pi * 200 * t) + .15 * np.sin(2 * np.pi * 300 * t)) * .011 + filt(noise(END), 'band', [150, 900]) * .012; g = np.ones(N); g[int((TB + .24) * SR):int((TB + .62) * SR)] = .4; g[int((TC - .32) * SR):int((TC + .08) * SR)] = 0; s(0, hum * g, 1, 0, .4)
-s(1.18, sweep(.44, 400, 3800), 1.5, .7, .1, -.6); s(1.44, sparkle(86), .42, .45, .3); s(1.3, cloth(.24), .6, -.5); s(1.5, thud(58, .4), .55)
+s(1.18, sweep(.44, 400, 3800), 1.15, .7, .1, -.6); s(1.44, sparkle(86), .42, .45, .3); s(1.3, cloth(.24), .6, -.5); s(1.5, thud(58, .4), .55)
 # 2 the reflection stops copying: glass creaks, bulbs flicker, sleeves, the eyebrow has its own small note
 for i in range(4): s(TB + .24 + i * .1, zap(.045 + .02 * (i % 2)), .7, -.6 + .4 * i, .3)
 s(TB + .14, cloth(.2), .35, .6); s(TB + .52, cloth(.22), .35, .7); s(TB + .3, shimmer(.9, 70), .35, -.1, .7); s(TB + .6, cloth(.36, 11), 1.1, -.1); s(TB + .84, thud(74, .22), .7, -.1); s(TB + .68, sweep(.32, 300, 1900), .8, -.5, .1, .1); s(TB + .9, pluck(76, .5), .5, .2); s(TB + .97, pluck(81, .6), .5, .2)
 # 3 breath in, silence, then she comes out of the glass
-r = rev(shimmer(1.0, 72)) * np.linspace(0, 1, SR) ** 2; s(TC - .98, r[:int(.92 * SR)], 1.0, 0, .4); s(TC + .06, sweep(.36, 260, 5200, 1.4), 2.3, 0, .1); s(TC + .12, sub(120, 36, 1.0), 1.5); s(TC + .13, shimmer(1.7, 76), .85, .1, .6)
+r = rev(shimmer(1.0, 72)) * np.linspace(0, 1, SR) ** 2; s(TC - .98, r[:int(.92 * SR)], 1.0, 0, .4); s(TC + .06, sweep(.36, 260, 5200, 1.4), 2.3, 0, .1); s(TC + .12, sub(120, 36, .6), 1.4); s(TC + .13, shimmer(1.7, 76), .5, .1, .6)
 for i in range(7): s(TC + .2 + i * .07 + .02 * (i % 2), np.sin(2 * np.pi * (520 + 160 * i) * T(.07) * (1 + 3 * T(.07))) * env(.07, .003, 40), .3, (-1) ** i * .6, .5)
-s(TC + .3, cloth(.2), .7)
+s(TC + .02, cloth(.2), .7)
 # 4 the shock: a slap of strings, the brush leaves her hand and turns
 hit = put((0, thud(48, .9) * 1.2), (0, clap() * .6), (0, sum(pluck(n, 1.2, .7) for n in (50, 56, 62, 68)) * .32)); s(TD + .08, hit, 1.0); s(TD + .04, sweep(.34, 500, 4200), 1.4, .5, .1, -.4); s(TD + .1, cloth(.2), .8)
 for i in range(8): s(TD + .16 + i * .135 + .004 * i * i, sweep(.1, 900, 2400, 1), .75 - .04 * i, .4 + .05 * i, .2)
@@ -51,7 +51,7 @@ for i in range(3): m(TE + .5 + i * .16, pluck((57, 56, 45)[i], .9, .4), .5, -.1,
 v = np.zeros((len(F.x), 2))
 for k in ('1a', '1b', '1c'):
     x = read(f'work/sheesha/voice/{k}.wav'); i = int(L[k]['a'] * SR); n = len(x)
-    if k == '1c': h = filt(x, 'band', [700, 6000]); v[i:i + n] += (x * 1.2)[:, None]; [v.__setitem__((slice(i + int(d * SR), i + int(d * SR) + n), c), v[i + int(d * SR):i + int(d * SR) + n, c] + h * q) for d, c, q in ((.021, 0, .34), (.034, 1, .34), (.09, 0, .2), (.12, 1, .2), (.2, 0, .1), (.23, 1, .1))]
+    if k == '1c': h = filt(x, 'band', [700, 6000]); v[i:i + n] += (x * 1.36)[:, None]; [v.__setitem__((slice(i + int(d * SR), i + int(d * SR) + n), c), v[i + int(d * SR):i + int(d * SR) + n, c] + h * q) for d, c, q in ((.021, 0, .34), (.034, 1, .34), (.09, 0, .2), (.12, 1, .2), (.2, 0, .1), (.23, 1, .1))]
     else: v[i:i + n] += (x * (1.0 if k == '1a' else 1.05))[:, None]
 fx, mu = F.x + hall(F.w) * 1.1, M.x + hall(M.w, 1.2); e = np.convolve(np.abs(v).max(1), np.ones(4800) / 4800, 'same'); d = np.clip(e / (np.percentile(e[e > 1e-3], 60)), 0, 1)[:, None]; low = 1 - .87 * d; mu *= 1 - .72 * d
 vn, fn = v[:N], (fx * .44 * low + mu * .34)[:N]; db = lambda x: 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)
