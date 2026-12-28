@@ -1,0 +1,43 @@
+# python3 viral/gola/mix.py   voice + effects + music, on the same moments as main.js -> work/gola/reel-16.mp4
+import sys, json; sys.path.insert(0, 'parts'); from sound import *; from tunes import *; from finish import finish
+W = 'work/gola'; J = json.load(open(W + '/time.json')); L = J['lines']; end = J['end']; p = lambda i, k=0: L[i]['p'][k]; a = lambda i: L[i]['a']; b = lambda i: L[i]['b']
+V, F, M = Track(end), Track(end), Track(end)
+for k, l in L.items(): V.add(l['a'], read(f'{W}/voice/{k}.wav') if k != '13b' else filt(read(f'{W}/voice/{k}.wav'), 'band', [260, 3900]) * 1.25)
+s = F.add; B = Band(M, 104)
+def spin(d=1.2, f=3.2): t = T(d); return fade(np.sin(2 * np.pi * np.cumsum(330 + 90 * np.sin(2 * np.pi * f * t)) / SR) * .10, .1, .2)
+def wobble(d=1.3): t = T(d); return fade(np.sin(2 * np.pi * np.cumsum(260 + 120 * np.sin(2 * np.pi * 4.2 * t) - 60 * t) / SR) * .16, .05, .3)
+def boing(f=240): t = T(.35); return np.sin(2 * np.pi * np.cumsum(f * (1 + .4 * np.sin(2 * np.pi * 11 * t) * np.exp(-6 * t))) / SR) * np.exp(-9 * t) * .5
+def ringg(d=.9): t = T(d); return fade((np.sin(2 * np.pi * 1180 * t) + .7 * np.sin(2 * np.pi * 1480 * t)) * (.5 + .5 * np.sign(np.sin(2 * np.pi * 21 * t))) * .16, .01, .08)
+def step(n=6, d=.11): return put(*[(i * d, thud(130, .08) * (1 - i * .09)) for i in range(n)])
+def paper_(d=.3): return flutter(d) * .9
+def snip(): return put((0, click(4200, .05, 70)), (.07, click(3000, .05, 80) * .8))
+def tickt(n, d=.16): return put(*[(i * d, tick(i % 2 == 0)) for i in range(n)])
+def slide(up=1, d=.5): t = T(d); f = 300 + 700 * (t / d if up else 1 - t / d); return fade(np.sin(2 * np.pi * np.cumsum(f) / SR) * .12, .03, .1)
+def bang(): return put((0, thud(58, .5) * 1.2), (0, clap() * .9), (.02, click(500, .1, 40)), (.16, click(1800, .05, 90) * .3))
+s(.05, spin(2.3), .55); w = p('1', 1) - .06; s(w, wobble(1.5), .8); s(w + .1, sparkle(88), .12)
+w = a('2') - .08; s(w, whoosh(.25, 1800), .3); s(w + .3, spin(1.3), .3); w = p('2', 1) - .08; s(w + .3, pop(420), .3); s(w + .35, tickt(6), .5); w = p('2', 2) - .08; s(w + .05, step(7, .085), .6); s(w + .08, whoosh(.45, 2200), .4); s(w + .85, thud(120, .12), .35)
+w = a('3') - .08; s(w, soft(72, 1.5, .2), .12); s(w + .05, pop(500), .25); w = p('3', 0) + 1.45; s(w, paper_(.3), .35); w = p('3', 1) - .06; s(w, ringg(.95), .32); s(w + .98, whoosh(.35, 3200), .5)
+w = a('4') - .08; [s(w + i * .15 - .02, paper_(.16), .22) for i in range(11)]; s(w + .1, stamp(), .25); w = p('4', 1) - .06; [s(w + q, boing(300 + 60 * i), .3) for i, q in enumerate((.05, .57, .97))]; w = p('4', 2) - .06; [s(w + i * .035, pop(380 + 20 * i), .16) for i in range(12)]
+w = p('4', 3) - .06; s(w, scratch(.42, 5), .7); s(w + .5, bang(), .55); s(w + .7, stamp(), .4); w = a('5') - .06; s(w + .02, slide(1, .25), .5)
+w = p('5', 0) + .54; s(w, keys(1.2, 11), .3); s(w + .1, stamp(), .2); s(w + 1.3, stamp(), .2); w = p('5', 1) - .06; s(w + .3, thud(46, .8), .8); s(w + .3, slide(0, .6), .4)
+w = a('6') - .08; s(w + .1, keys(.8, 8), .25); w = p('6', 0) + 1.31; s(w, ping(), .22); s(w + .45, pop(480), .35)
+w = a('7') - .08; s(w, creak(.4), .15); [s(w + q, snip(), .5) for q in (.86, .98, 1.1, 1.22, 1.34)]; s(w + 1.5, bell(84, .8), .18); w = p('7', 2) - .06; s(w, slap(), .35); s(w + .25, scratch(.3, 4), .35); s(w + 1.46, whoosh(.2, 2000), .25); s(w + 1.6, tickt(7), .5); s(w + 1.96, stamp(), .3)
+w = a('8') - .08; s(w, slap(), .3); s(w + .1, step(14, .1), .4); s(w + .3, scratch(.25, 3), .35); w = p('8', 1) - .06; s(w + .3, scratch(.25, 3), .35); s(w + .6, stamp(), .4)
+w = a('9') - .06; s(w, whoosh(.4, 900), .35); s(w + .3, spin(1.0), .3); s(35.42, put((0, creak(.3)), (.28, clunk())), .3); s(35.77, pop(600), .3); s(35.3, charge(.95), .5); s(36.34, flash(), .75)
+w = a('10') - .06; s(w + .02, slap(), .4); w = p('10', 0) + 1.12; s(w, paper_(.35), .3); w = p('10', 1) - .06; s(w, whoosh(.3, 2600), .35); s(w + .38, slap(), .6); s(w + .38, thud(56, .5), .7); s(w + .92, stamp(), .4); w = p('10', 3) - .06; s(w + .05, boing(380), .35)
+w = a('11') - .08; s(w, whoosh(.45, 2000), .35); s(w + .9, bang(), .55); s(w + 1.3, stamp(), .35); w = p('11', 2) - .06; s(w, slap(), .3); s(w + .05, slide(1, .3), .4); s(w + 1.0, sparkle(), .25)
+w = a('12') - .08; s(w + .1, pop(440), .35); w = p('12', 1) - .06; [s(w + i * .085, tick(i % 2 == 0), .9) for i in range(12)]; s(w + 1.05, tickt(3), .5); w = p('12', 2) - .08; s(w, paper_(.25), .35); s(w + .35, scratch(.3, 2), .3)
+w = a('13') - .06; s(w, spin(.9), .3); s(w, tickt(5), .4); w = p('13', 0) + .88; s(w + .05, thud(48, .7), .9); w = p('13', 1) - .06; s(w + .08, whoosh(.4, 2800), .5); s(w + .1, bell(91, .8), .15); s(w + .78, clunk(), .4); s(w + .95, put((0, click(1800, .05, 70)), (.12, click(1200, .05, 70))), .5)
+s(53.98, ringg(.45) * .8, .3); s(54.0, boing(420), .3)
+w = a('14') - .1; s(w + .3, slide(1, .7), .7); s(w + .3, whoosh(.6, 1500), .3); s(w + 1.0, sparkle(), .5); w = p('14', 1) - .06; s(w, slap(), .4); s(w + .15, scratch(.2, 3), .4); s(w + .1, pop(460), .3); s(w + .4, pop(520), .3)
+w = a('15') - .08; s(w + .1, spin(.4), .3); s(w + .55, pop(300), .6); s(w + .57, sparkle(86), .4); w = p('15', 0) + 1.15; s(w, sparkle(79), .2); w = p('15', 1) - .06; s(w, boing(200), .5); s(w + .05, slide(0, .6), .5); s(w + .75, thud(80, .3), .5); w = p('15', 2) - .06; s(w + .75, spin(.5, 2), .4); s(w + .3, put((0, click(700, .06, 40)), (.12, click(620, .06, 40))), .2)
+w = a('16') - .1; s(w + .05, thud(100, .2), .4); s(w + .85, pop(480), .35); w = p('16', 1) - .06; s(w + .3, stamp(), .25); w = p('16', 2) - .06; s(w + .25, whoosh(.5, 2300), .5)
+w = a('17') - .06; s(w, creak(.2), .3); s(w + .3, bang(), .8); s(w + .5, stamp(), .2); s(w + .75, click(1600, .06, 60), .5); w = p('17', 1) - .06; s(w + .5, creak(.15), .15); s(w + 1.05, creak(.15), .15); s(w + 1.68, put((0, click(1500, .06, 60)), (.02, thud(120, .1) * .5)), .7)
+w = a('18') - .06; s(w, whoosh(.6, 1500), .35); s(w + .55, slap(), .35); s(w + .95, slap(), .35); s(72.15, slide(1, .55), .5); s(72.85, clunk(), .5); s(72.9, sparkle(84), .4); s(72.95, stamp(), .3)
+# music: a clock that turns, then a friendly walk
+R = (50, 55, 48, 57); K = dict(kind='wood', roots=R); G = (0, 7, 3, 7, 0, 8, 3, 7, -2, 5, 2, 5, 0, 3, 7, 12)
+B.sneak(.05, a('2') - .1, 50, 1.0, G); B.drive(a('2') - .06, p('2', 2) - .1, g=.8, **K); B.bed(p('2', 2) - .06, 1.2, 45, g=.9); B.bed(a('3') - .06, 2.5, 55, 16, g=.8); B.ring(p('3', 1) - .06, (55, 62, 67, 71), 1.2)
+B.drive(a('4') - .06, p('4', 3) - .1, g=.95, **K); B.sneak(a('5') - .06, p('5', 1) - .1, 50, .9, G); B.bed(p('5', 1) - .06, 1.6, 43, g=1.0); B.sneak(a('6') - .06, a('7') - .1, 53, .9, G); B.drive(a('7') - .06, a('9') - .1, g=.85, **K); B.sneak(a('9') - .06, 35.3, 48, 1.0, G)
+B.drive(a('10') - .06, p('10', 1) + .3, g=.85, **K); B.bed(p('10', 1) + .4, 2.0, 44, g=.8); B.sneak(a('11') - .06, a('12') - .1, 50, .9, G); B.drive(a('12') - .06, a('13') - .1, g=.8, **K); B.sneak(a('13') - .06, p('13', 1) - .1, 51, 1.0, G); B.drive(p('13', 1) - .06, a('14') - .15, g=1.0, **K); B.bed(a('14') - .1, .9, 55, 16); B.ring(a('14') + .9, (50, 62, 66, 69, 74), 1.8)
+B.drive(p('14', 1) - .06, p('15', 1) - .1, g=.9, **K); B.bed(p('15', 1) - .02, 2.2, 45, g=.8); B.drive(a('16') - .1, a('17') - .15, g=.8, **K); B.sneak(a('17') + .3, a('18') - .1, 45, 1.0, G); B.drive(a('18') - .06, end - 1.0, g=.95, **K); B.song(a('18') - .06, ((74, 1), (78, 1), (81, 1), (78, .5), (76, .5), (74, 1)), .09); B.last(end)
+finish(W, V, F, M, L, end, 'reel-16.mp4', fx=.36, music=.037)

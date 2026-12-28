@@ -1,0 +1,25 @@
+{
+ "cast": {"gola": "liam", "dev": "eric", "seth": "george"},
+ "pitch": {"gola": 1.1, "dev": 1.05, "seth": 0.94},
+ "lines": [
+  {"id": "1", "who": "gola", "say": "[dizzy, exhausted, comic] मैं पेज का घूमता गोला हूँ, और मुझे चक्कर आ रहे हैं।", "cap": "मैं page का/घूमता गोला हूँ,|और मुझे/चक्कर आ रहे हैं।", "gap": 0.2, "speed": 1.08},
+  {"id": "2", "who": "gola", "say": "[quick storyteller, a little hurt] जूतों की दुकान की वेबसाइट। कस्टमर मुझे देखता है, और भाग जाता है।", "cap": "जूतों की दुकान की/website।|Customer/मुझे देखता है,|और भाग जाता है।", "gap": 0.3, "speed": 1.08},
+  {"id": "3", "who": "gola", "say": "[secretive, promising] पर आख़िर में दुकानदार एक मैसेज पढ़कर, ख़ुद फ़ोन करेगा।", "cap": "पर आख़िर में/दुकानदार/एक message पढ़कर|ख़ुद phone करेगा।", "gap": 0.35, "speed": 1.08},
+  {"id": "4", "who": "gola", "say": "[mocking a pushy salesman, fast] रोज़ बीस मैसेज आते हैं। सर, ऐप, एस ई ओ, सब करते हैं! [flat] सब डिलीट।", "cap": "रोज़ बीस message/आते हैं।|“Sir, app, SEO,|सब करते हैं!”|सब delete।", "at": [0, 1.74, 3.3, 4.54], "gap": 0.35, "speed": 1.08},
+  {"id": "5", "who": "gola", "say": "[sympathetic] उनमें वेब डेवलपर देव भी था। जवाब, ज़ीरो।", "cap": "उनमें/web developer/देव भी था।|जवाब, ज़ीरो।", "gap": 0.35, "speed": 1.08},
+  {"id": "6", "who": "gola", "say": "[hopeful storyteller] फिर उसने क्लॉड ए आई की एक फ़्री स्किल से पूछा।", "cap": "फिर उसने/Claude AI की/एक free skill से/पूछा।", "gap": 0.35, "speed": 1.08},
+  {"id": "7", "who": "gola", "say": "[clear, important] वो बोली, एक कमी चुनो, जो मालिक अपने फ़ोन पर देख ले।", "cap": "वो बोली,|एक कमी चुनो,|जो मालिक/अपने phone पर/देख ले।", "gap": 0.35, "speed": 1.08},
+  {"id": "8", "who": "gola", "say": "[clear, brisk] जिससे कस्टमर भागें, और जो जल्दी ठीक हो।", "cap": "जिससे/customer भागें,|और जो जल्दी/ठीक हो।", "gap": 0.3, "speed": 1.08},
+  {"id": "9", "who": "gola", "say": "[slowly realising, shocked, comic] और वो कमी निकली, मैं!", "cap": "और वो कमी निकली|मैं!", "gap": 0.4, "speed": 1.02},
+  {"id": "10", "who": "gola", "say": "[tense, then puzzled] उसने मेरा स्क्रीनशॉट लिया। पर स्किल बोली, अभी मत भेजो। क्यों?", "cap": "उसने मेरा/screenshot लिया।|पर skill बोली,|अभी मत भेजो।|क्यों?", "gap": 0.45, "speed": 1.08},
+  {"id": "11", "who": "gola", "say": "[wise, clear] भेजोगे, तो बात ख़त्म। पूछोगे, तो बात शुरू।", "cap": "भेजोगे,|तो बात ख़त्म।|पूछोगे,|तो बात शुरू।", "gap": 0.5, "speed": 1.05},
+  {"id": "12", "who": "dev", "say": "[calm, friendly, honest young man] आपकी वेबसाइट मेरे फ़ोन पर, बारह सेकंड में खुली। स्क्रीनशॉट भेजूँ?", "cap": "“आपकी website/मेरे phone पर|12 second में खुली।|Screenshot भेजूँ?”", "gap": 0.45, "speed": 1.06},
+  {"id": "13", "who": "gola", "say": "[excited, rising] दुकानदार ने मुझे देखा, और सीधा फ़ोन किया।", "cap": "दुकानदार ने/मुझे देखा,|और सीधा/phone किया।", "gap": 0.4, "speed": 1.08},
+  {"id": "13b", "who": "seth", "say": "[loud on the phone, urgent, friendly older shopkeeper] कब आओगे?", "cap": "“कब आओगे?”", "gap": 0.2, "speed": 1.05},
+  {"id": "14", "who": "gola", "say": "[proud announcement] नाम है, पिच द फ़िक्स। गिटहब पर फ़्री है।", "cap": "नाम है,/Pitch the Fix,|GitHub पर free है।", "gap": 0.45, "speed": 1.08},
+  {"id": "15", "who": "gola", "say": "[happy, then sad and comic] अब पेज झट से खुलता है, और मैं, बेरोज़गार हूँ।", "cap": "अब page/झट से खुलता है,|और मैं|बेरोज़गार हूँ।", "gap": 0.45, "speed": 1.05},
+  {"id": "16", "who": "gola", "say": "[warm, friendly, brisk] पूरा सेटअप नीचे लिखा है। जिसके मैसेज का जवाब नहीं आता, उसे भेजिए।", "cap": "पूरा setup/नीचे लिखा है।|जिसके message का/जवाब नहीं आता,|उसे भेजिए।", "gap": 0.55, "speed": 1.08},
+  {"id": "17", "who": "gola", "say": "[mysterious, half whispering] अगली रील में, सब महेश जी से छुपते क्यों हैं?", "cap": "अगली reel में,|सब महेश जी से/छुपते क्यों हैं?", "gap": 0.4, "speed": 1.05},
+  {"id": "18", "who": "gola", "say": "[warm, friendly, brisk] और ए आई से सेल्स और बिज़नेस बढ़ाने के लिए, फ़ॉलो कीजिए।", "cap": "और AI से/sales और business/बढ़ाने के लिए/follow कीजिए।", "gap": 0.3, "speed": 1.08}
+ ]
+}
