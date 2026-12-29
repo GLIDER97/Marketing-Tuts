@@ -1,9 +1,10 @@
 # Learns from our own reels on YouTube. Free: one run costs about 3 of the 10,000 units a day, and no search.
 #   python3 tools/mynumbers.py                     public numbers of every posted reel, saved with the date in numbers/youtube.json
 #   python3 tools/mynumbers.py --studio <file.csv> also watch time, from the owner's export (YouTube Studio, Analytics, Advanced mode, Export).
-#                                                  That file is private: it stays in research/ (never in Git)
+#                                                  (.csv or the .zip that YouTube gives). Only videos of this month count, by the column "Video publish time";
+#                                                  another month: --month 2026-11. That file is private: it stays in research/ (never in Git)
 # The key can only read public numbers (views, likes, comments). Watch time needs the owner's login, so it comes from the export.
-import csv, glob, json, os, re, shutil, statistics as st, sys
+import csv, glob, json, os, re, statistics as st, sys, zipfile
 from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import yt
 ROOT = yt.ROOT; CHANNEL = '@circlebunch'; SAVE = f'{ROOT}/numbers/youtube.json'; PRIVATE = f'{ROOT}/research/studio.csv'
@@ -21,20 +22,43 @@ def reels():
         out[plain(t)] = {'reel': os.path.basename(d), 'first': re.sub(r'\*', '', (s.get('beats') or [{}])[0].get('say', ''))}
     return out
 
+def day_of(s):
+    """the date in "Video publish time", in the ways YouTube writes it"""
+    s = re.sub(r'\s+', ' ', (s or '').replace('Sept', 'Sep')).strip()
+    for f in ('%b %d, %Y', '%B %d, %Y', '%d %b %Y', '%d %B %Y', '%Y-%m-%d', '%d-%b-%Y', '%b %d %Y'):
+        try: return datetime.strptime(s, f)
+        except ValueError: pass
+
+def take(src):
+    """copies the export to the private place. From a zip it takes the table that has a row for every video"""
+    if zipfile.is_zipfile(src):
+        z = zipfile.ZipFile(src); data = next((b for n in z.namelist() if n.lower().endswith('.csv') and b'publish' in (b := z.read(n)).split(b'\n')[0].lower()), None)
+        if data is None: sys.exit('No table with "Video publish time" in this zip. It holds: ' + ', '.join(z.namelist()))
+    else: data = open(src, 'rb').read()
+    os.makedirs(os.path.dirname(PRIVATE), exist_ok=True); open(PRIVATE, 'wb').write(data)
+
 def studio():
     """video id -> watch numbers. The names of the columns change, so they are found by their words"""
     if not os.path.exists(PRIVATE): return {}
     rows = list(csv.DictReader(open(PRIVATE, encoding='utf-8-sig'))); out = {}
     if not rows: sys.exit('The export is empty.')
+    when = next((c for c in rows[0] if c and 'publish' in c.lower()), None)
+    if not when: sys.exit('No column "Video publish time" in this export. Its columns: ' + ', '.join(map(str, rows[0])))
+    month = sys.argv[sys.argv.index('--month') + 1] if '--month' in sys.argv else (datetime.now(timezone.utc) + timedelta(hours=5.5)).strftime('%Y-%m')
+    dated = [(r, day_of(r[when])) for r in rows]; odd = [r[when] for r, d in dated if (r[when] or '').strip() and not d]
+    if odd: sys.exit(f'{len(odd)} dates I cannot read, for example "{odd[0]}". Nothing was left out in silence, please fix day_of().')
+    rows = [r for r, d in dated if d and d.strftime('%Y-%m') == month]; print(f'Export: {sum(1 for _, d in dated if d)} videos, {len(rows)} of them published in {month}. Only these are used.\n')
+    if not rows: sys.exit('No video of this month in the file.')
     find = lambda *w: next((c for c in rows[0] if c and any(x in c.lower() for x in w)), None)
     cols = {'watched': find('percentage viewed'), 'stayed': find('stayed to watch', 'swiped'), 'seconds': find('average view duration')}; idc = find('content', 'video id') or list(rows[0])[0]
     if not cols['watched'] and not cols['stayed']: sys.exit('No watch time in this export. Its columns: ' + ', '.join(map(str, rows[0])))
     num = lambda s: None if not s or not re.search(r'\d', s) else sum(float(x) * 60 ** i for i, x in enumerate(reversed(s.split(':')))) if ':' in s else float(re.sub(r'[^\d.]', '', s))
     for r in rows: out[r[idc]] = {k: num(r.get(c)) if c else None for k, c in cols.items()}
+    print('Columns used:', ', '.join(f'{k} = "{c}"' for k, c in cols.items() if c), '\n')
     return out
 
 def main():
-    if '--studio' in sys.argv: os.makedirs(os.path.dirname(PRIVATE), exist_ok=True); src = sys.argv[sys.argv.index('--studio') + 1]; os.path.abspath(src) == PRIVATE or shutil.copy(src, PRIVATE)
+    if '--studio' in sys.argv: take(sys.argv[sys.argv.index('--studio') + 1])
     y = yt.api(); ch = yt.resolve_channel(y, CHANNEL); ids, tok = [], None
     while True:
         r = y.playlistItems().list(part='contentDetails', playlistId=ch['contentDetails']['relatedPlaylists']['uploads'], maxResults=50, pageToken=tok).execute(); ids += [i['contentDetails']['videoId'] for i in r['items']]; tok = r.get('nextPageToken')
@@ -49,6 +73,9 @@ def main():
     for v in ours:
         w = W.get(v['id'], {}); pc = lambda k: f"{w[k]:.0f}%" if w.get(k) is not None else '-'; young = v['age'] < OLD
         print(f"{v['reel']:14}{(now - timedelta(hours=v['age']) + timedelta(hours=5.5)).strftime('%d %b %H:%M'):16}{v['age']:4.0f}h{v['duration']:7}s{v['views']:7,}{'new' if young else f'{v['views'] / normal:.1f}x' if normal else '-':>8}{1000 * v['likes'] / v['views'] if v['views'] >= 100 else 0:12.0f}{pc('stayed'):>8}{pc('watched'):>9}   {v['first'][:46]}")
+    rest = sorted((v for v in V if v['id'] in W and v['id'] not in mine), key=lambda v: v['published'])
+    if rest: print('\nOther videos of this month:')
+    for v in rest: w = W[v['id']]; print(f"{v['published'][:10]}{v['duration']:6}s{v['views']:7,} views   stayed {w['stayed'] if w['stayed'] is not None else '-'}   watched {w['watched'] if w['watched'] is not None else '-'}   {v['title'][:50]}")
     n = sum(1 for v in ours if W.get(v['id'], {}).get('watched') is not None); missing = sorted(set(r['reel'] for r in R.values()) - {v['reel'] for v in ours}); print('\nNot found on the channel:', ', '.join(missing))
     print(f'\nReels with watch time: {n} of {ENOUGH}. ' + ('Enough to compare openings and lengths.' if n >= ENOUGH else 'Too few for a rule. Only look, do not conclude.'))
 
