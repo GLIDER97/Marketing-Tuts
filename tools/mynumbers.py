@@ -48,6 +48,8 @@ def studio():
     dated = [(r, day_of(r[when])) for r in rows]; odd = [r[when] for r, d in dated if (r[when] or '').strip() and not d]
     if odd: sys.exit(f'{len(odd)} dates I cannot read, for example "{odd[0]}". Nothing was left out in silence, please fix day_of().')
     rows = [r for r, d in dated if d and d.strftime('%Y-%m') == month]; print(f'Export: {sum(1 for _, d in dated if d)} videos, {len(rows)} of them published in {month}. Only these are used.\n')
+    wait = [r.get(next((c for c in r if c and 'title' in c.lower()), ''), '') for r, d in dated if not d and (r.get(next(iter(r))) or '').strip().lower() != 'total']
+    if wait: print('Without a publish time, so probably uploaded but not public yet:', *('  ' + w[:60] for w in wait), '', sep='\n')
     if not rows: sys.exit('No video of this month in the file.')
     find = lambda *w: next((c for c in rows[0] if c and any(x in c.lower() for x in w)), None)
     cols = {'watched': find('percentage viewed'), 'stayed': find('stayed to watch', 'swiped'), 'seconds': find('average view duration')}; idc = find('content', 'video id') or list(rows[0])[0]
@@ -69,11 +71,15 @@ def main():
     H = json.load(open(SAVE)) if os.path.exists(SAVE) else {}; day = now.strftime('%Y-%m-%d')
     for v in ours: H.setdefault(v['reel'], {'id': v['id'], 'posted': v['published'], 'seconds': v['duration'], 'days': {}})['days'][day] = [v['views'], v['likes'], v['comments']]
     os.makedirs(os.path.dirname(SAVE), exist_ok=True); json.dump(H, open(SAVE, 'w'), indent=1, ensure_ascii=False)
-    print(f"{len(ours)} of our {len(R)} reels are on the channel. A normal other Short there: {normal:,.0f} views\n"); print(f"{'reel':14}{'posted (India)':16}{'age':>5}{'length':>8}{'views':>7}{'normal':>8}{'likes/1000':>12}{'stayed':>8}{'watched':>9}")
+    print(f"{len(ours)} of our {len(R)} reels are on the channel. A normal other Short there: {normal:,.0f} views\n"); print(f"{'reel':14}{'posted (India)':16}{'age':>5}{'length':>8}{'views':>7}{'normal':>8}{'likes/1000':>12}{'stayed':>8}{'watched':>9}{'seconds':>9}")
     for v in ours:
         w = W.get(v['id'], {}); pc = lambda k: f"{w[k]:.0f}%" if w.get(k) is not None else '-'; young = v['age'] < OLD
-        print(f"{v['reel']:14}{(now - timedelta(hours=v['age']) + timedelta(hours=5.5)).strftime('%d %b %H:%M'):16}{v['age']:4.0f}h{v['duration']:7}s{v['views']:7,}{'new' if young else f'{v['views'] / normal:.1f}x' if normal else '-':>8}{1000 * v['likes'] / v['views'] if v['views'] >= 100 else 0:12.0f}{pc('stayed'):>8}{pc('watched'):>9}   {v['first'][:46]}")
+        print(f"{v['reel']:14}{(now - timedelta(hours=v['age']) + timedelta(hours=5.5)).strftime('%d %b %H:%M'):16}{v['age']:4.0f}h{v['duration']:7}s{v['views']:7,}{'new' if young else f'{v['views'] / normal:.1f}x' if normal else '-':>8}{1000 * v['likes'] / v['views'] if v['views'] >= 100 else 0:12.0f}{pc('stayed'):>8}{pc('watched'):>9}{w.get('seconds') or 0:8.0f}s   {v['first'][:46]}")
     rest = sorted((v for v in V if v['id'] in W and v['id'] not in mine), key=lambda v: v['published'])
+    big = [v for v in rest if v['views'] >= 200 and v['duration'] <= 180]
+    for n_, k in (('stayed', 'stayed'), ('watched', 'watched'), ('seconds', 'seconds')):
+        a, b = [W[v['id']][k] for v in ours if v['id'] in W and v['views'] >= 200 and W[v['id']][k] is not None], [W[v['id']][k] for v in big if W[v['id']][k] is not None]
+        if a and b: print(f'middle value of {n_}: our reels {st.median(a):.0f} ({len(a)}), other Shorts {st.median(b):.0f} ({len(b)}), both with 200 views or more')
     if rest: print('\nOther videos of this month:')
     for v in rest: w = W[v['id']]; print(f"{v['published'][:10]}{v['duration']:6}s{v['views']:7,} views   stayed {w['stayed'] if w['stayed'] is not None else '-'}   watched {w['watched'] if w['watched'] is not None else '-'}   {v['title'][:50]}")
     n = sum(1 for v in ours if W.get(v['id'], {}).get('watched') is not None); missing = sorted(set(r['reel'] for r in R.values()) - {v['reel'] for v in ours}); print('\nNot found on the channel:', ', '.join(missing))
