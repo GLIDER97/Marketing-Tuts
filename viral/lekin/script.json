@@ -63,56 +63,56 @@
   {
    "id": "b7",
    "who": "लेकिन",
-   "say": "फिर Claude AI की एक free *skill* ने कहा, जवाब मत दो।",
-   "scene": "He sits between his plants with a torch in the mouth, the phone lights his face. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+   "say": "फिर Claude AI की एक free *skill* बोली, customer के आख़िरी *शब्द* सवाल बनाकर लौटा दो।",
+   "scene": "He sits between his plants at night, the phone lights his face. A sentence hangs in the air like fruit, he picks only the last words and bends them into a question mark. One page, marker on \"Repeat the last 1-3 words\". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
   },
   {
    "id": "b8",
-   "who": "लेकिन",
-   "say": "Customer के आख़िरी *शब्द*, सवाल बनाकर लौटा दो।",
-   "scene": "A sentence hangs in the air like fruit. He picks only the last words, bends them into a question mark and hands them back. Real page with marker on \"Repeat the last 1-3 words\"."
-  },
-  {
-   "id": "b9",
    "who": "लेकिन",
    "say": "ये तो *तोता* भी करता है! Customer रुकेगा?",
    "scene": "REHOOK. A parrot lands on his hat and looks at us, head to one side. The red word lies on the back and laughs."
   },
   {
-   "id": "b10",
+   "id": "b9",
    "who": "लेकिन, Customer",
    "say": "सुबह फिर, “पौधे मर जाते हैं।” मैं कूदा, हरि ने मुझे *निगल* लिया।",
    "scene": "The first balcony, the same brown stick. The springs bend, the word flies, the teeth snap shut. Gulp. A round bump goes down his throat."
   },
   {
-   "id": "b11",
+   "id": "b10",
    "who": "हरि, लेकिन",
    "say": "“मर जाते हैं?” और फिर *चुप*।",
    "scene": "He says it softly, as a question, and closes his mouth. A clock ticks. She has already turned to go, and stops."
   },
   {
-   "id": "b12",
+   "id": "b11",
    "who": "Customer",
-   "say": "“हाँ! गर्मी में हम *गाँव* जाते हैं, सब सूख जाता है।”",
+   "say": "“हाँ! गर्मी में *गाँव* जाते हैं, सब सूख जाता है।”",
    "scene": "She sits down on an upside-down pot. Behind her the balcony turns into a hot June: suitcases, a locked house, and the plants look after the taxi."
   },
   {
-   "id": "b13",
+   "id": "b12",
    "who": "लेकिन",
    "say": "दिक़्क़त पौधे की नहीं, *छुट्टियों* की थी।",
    "scene": "Seen from inside his stomach through the navel like a window: the word sits there in the dark and understands it too. Its gloves sink."
   },
   {
-   "id": "b14",
+   "id": "b13",
    "who": "हरि, लेकिन",
    "say": "“तब पानी *मैं* दूँ?” साल भर का काम पक्का।",
    "scene": "She throws him her balcony key. Twelve calendar pages turn green one after the other. Drops of water run in the light."
   },
   {
+   "id": "b14",
+   "who": "लेकिन",
+   "say": "उनकी बात, *आईना* बनकर लौटाओ। नाम है, *Mirroring*।",
+   "scene": "ANSWER. The parrot pulls the cloth from a mirror. In it stands not the parrot but the customer, and she nods. The big name stands on the frame."
+  },
+  {
    "id": "b15",
    "who": "लेकिन",
-   "say": "नाम है, *Mirroring*। Skill है, *Never* *Split* *the* *Difference*, GitHub पर free।",
-   "scene": "ANSWER. The parrot pulls the cloth from a mirror, in it stands the big name. Then the real GitHub page, yellow marker."
+   "say": "Helper है, *Never* *Split* *the* *Difference*, GitHub पर free।",
+   "scene": "Real GitHub page, short. The parrot carries the black bar away in its beak, yellow marker."
   },
   {
    "id": "b16",

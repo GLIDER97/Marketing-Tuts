@@ -16,8 +16,9 @@
 > **अगला क़दम:** [दिन] को छत नापना, free। कोई सवाल: नेहा, [number]
 
 **What the skill really says, and the line in the reel**
-- "Champion internal selling — Arm your champion to sell for you": असली salesperson आप नहीं, अनिल जी हैं
-- "Written in the champion's voice, not yours. Answers the questions their boss will ask": दादाजी के तीन सवाल और उनके जवाब
+- "Champion internal selling — Arm your champion to sell for you": असली salesperson अनिल जी हैं
+- "Written in the champion's voice, not yours. Answers the questions their boss will ask": एक पन्ना, तीन सवाल, तीन जवाब
+- "Who's on the committee and what does each person care about?": "घर में कौन क्या पूछेगा?"
 - "One page, literally" and "Send within 24 hours"
 
 **No proof found:** in the topic check no short video with this idea had many views. So this reel is a test.

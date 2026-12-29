@@ -63,44 +63,44 @@
   {
    "id": "b7",
    "who": "लिफ़्ट",
-   "say": "रात को Claude AI की एक free *skill* ने सारी बातचीत पढ़ी।",
-   "scene": "He sits on the floor of the parked lift, shoes off, feet in a bucket. The phone lights his face. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+   "say": "फिर Claude AI की एक free *skill* बोली, अगले क़दम की *तारीख़* ही नहीं है।",
+   "scene": "Night. He sits on the floor of the parked lift, feet in a bucket, the phone lights his face. Messages rush through the lift like wind and stop on an empty calendar. One page, marker on \"its absence is the earliest stall warning\". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
   },
   {
    "id": "b8",
    "who": "लिफ़्ट",
-   "say": "उसने बस एक *तारीख़* ढूँढी, अगले क़दम की। मिली ही नहीं।",
-   "scene": "Hundreds of messages rush through the lift like wind, a small light searches between them and stops on an empty calendar. Real page \"No agreed next step with a date\", marker on \"its absence is the earliest stall warning\"."
-  },
-  {
-   "id": "b9",
-   "who": "लिफ़्ट",
-   "say": "फिर उसने एक सवाल दिया, जिससे साहब *भाग* भी सकते थे।",
+   "say": "अब वो सवाल पूछना था, जिससे साहब *भाग* भी सकते थे।",
    "scene": "REHOOK. The glowing paper from the start lands in his hand. He reads it, swallows. The lift lamp flickers. Next to him stands the customer and hums."
   },
   {
-   "id": "b10",
+   "id": "b9",
    "who": "राजन",
    "say": "“ये घर पसंद आए, तो booking किस *तारीख़* को करेंगे?”",
    "scene": "Morning, the 48th ride. He says it softly, looks him in the eyes, and closes his mouth. The key ring stops ringing."
   },
   {
-   "id": "b11",
+   "id": "b10",
    "who": "लिफ़्ट",
    "say": "मैं बीच में ही *अटक* गई। सब चुप।",
    "scene": "The number display shows 5, 6, 5, 6. From above: the small box hangs in the dark, one drop of sweat falls, plop."
   },
   {
-   "id": "b12",
+   "id": "b11",
    "who": "साहब",
    "say": "“Booking? मैं तो *टहलने* आता हूँ। Doctor ने बोला है!”",
    "scene": "He stretches one leg on the rail of the lift, very happy. Only now the camera shows him from head to foot: tracksuit, white sports shoes, water bottle, a step counter with a huge number."
   },
   {
+   "id": "b12",
+   "who": "लिफ़्ट",
+   "say": "नया नियम। तारीख़ नहीं, तो नया घर भी *नहीं*।",
+   "scene": "He takes the giant ring from his belt and hangs it on a nail in the lift. He stands up straight, ten centimetres taller. One single key stays in his hand."
+  },
+  {
    "id": "b13",
    "who": "लिफ़्ट",
-   "say": "नाम है, *Sunk* *Cost*। जो डूब गया, उसके पीछे और डुबाना।",
-   "scene": "ANSWER. Rajan stands on the edge of a well and throws key after key after a key that already fell in. The big name stands on the wall of the well. He opens his hand and steps back."
+   "say": "जो डूब गया, उसके पीछे और *डुबाना*। नाम है, *Sunk* *Cost*।",
+   "scene": "ANSWER. Back for a moment: Rajan stands on the edge of a well and throws key after key after a key that already fell in. The big name stands on the wall of the well. He opens his hand and steps back."
   },
   {
    "id": "b14",

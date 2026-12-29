@@ -22,9 +22,9 @@
 **Next action, only one:** ask the date question before flat 48. No date after that question: no new flat, keep the number, say it kindly.
 
 **What the skill really says, and the line in the reel**
-- "No agreed next step with a date ... its absence is the earliest stall warning": उसने बस एक तारीख़ ढूँढी, मिली ही नहीं
+- "No agreed next step with a date ... its absence is the earliest stall warning": अगले क़दम की तारीख़ ही नहीं है
 - For private people "is there an agreed, dated next step?" is the one question about the process
-- "Never on a flag count": one named reason decides, not a feeling
+- "Never on a flag count": one named reason decides, not a feeling. Rajan's rule "तारीख़ नहीं, तो नया घर भी नहीं" is our short form of it: no new flat, but the customer stays welcome
 
 **The science:** 98 measured effects together say that people really go on because of what they already spent (Roth, Robbert and Straus 2014, only the summary was read). The skill itself does not use the words "sunk cost".
 

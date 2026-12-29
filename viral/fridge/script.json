@@ -69,26 +69,26 @@
   {
    "id": "b8",
    "who": "Fridge",
-   "say": "उसने Claude AI की एक free *skill* को सब बताया।",
-   "scene": "Late, her desk under a bulb, rolls of roof plans. The phone lights her face. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+   "say": "फिर Claude AI की एक free *skill* बोली, असली salesperson *अनिल* *जी* हैं।",
+   "scene": "Late, her desk under a bulb, the phone lights her face. The yellow helmet rises from her head, flies over the roofs and lands on Anil ji in the kitchen. He looks up at it, scared. One page, marker on \"Arm your champion to sell for you\". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
   },
   {
    "id": "b9",
-   "who": "Fridge",
-   "say": "वो बोली, असली salesperson आप नहीं, *अनिल* *जी* हैं।",
-   "scene": "The yellow helmet rises from Neha's head, flies over the roofs and lands on Anil ji in the kitchen. He looks up at it, scared. Real page with marker on \"Arm your champion to sell for you\"."
-  },
-  {
-   "id": "b10",
    "who": "Fridge",
    "say": "तो उन्हें क्या दें? Discount? *Gift*?",
    "scene": "REHOOK. The fridge guesses and pulls things out of his own belly: a cake with a percent sign, a box with a bow. He shakes his head each time. Silence."
   },
   {
+   "id": "b10",
+   "who": "Fridge, नेहा",
+   "say": "नेहा ने पूछा, “घर में कौन *क्या* पूछेगा?”",
+   "scene": "On the stairs. Anil ji makes the face of grandfather, a rolled newspaper in the hand, and counts on three fingers. Neha writes, for the first time she does not talk."
+  },
+  {
    "id": "b11",
    "who": "Fridge",
-   "say": "एक पन्ना, दादाजी के तीन सवाल और उनके *जवाब*।",
-   "scene": "The sheet from the start turns around: three questions, three short answers, one clear next step. Nothing else on it. Real page with marker on \"Answers the questions their boss will ask\"."
+   "say": "एक पन्ना, तीन सवाल, तीन *जवाब*।",
+   "scene": "The sheet from the start turns around: three questions, three short answers, one clear next step. Nothing else on it."
   },
   {
    "id": "b12",
@@ -111,7 +111,7 @@
   {
    "id": "b15",
    "who": "Fridge",
-   "say": "नाम है, *Sales* *Enablement*। आप जाओ, जवाब वहीं *रहे*।",
+   "say": "आप जाओ, जवाब वहीं *रहे*। नाम है, *Sales* *Enablement*।",
    "scene": "ANSWER. The fridge door swings open, light like from a treasure, in it stands the big name in ice."
   },
   {

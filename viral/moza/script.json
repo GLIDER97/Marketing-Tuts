@@ -57,77 +57,71 @@
   {
    "id": "b6",
    "who": "मोज़ा",
-   "say": "उन्होंने Claude AI की एक free *skill* से पूछा, लोग लौटते क्यों नहीं?",
-   "scene": "Night, steam, one lamp. She sits between washing machines, the phone lights her face, the socks lean in to read. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+   "say": "फिर Claude AI की एक free *skill* बोली, मंज़िल *पास* दिखे, तो इंसान तेज़ चलता है।",
+   "scene": "Night, steam, the phone lights her face, the socks lean in to read. In the steam a tired walker sees a warm door close in front of him, his legs start to run. One page, marker on \"People accelerate effort as they approach a goal\". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
   },
   {
    "id": "b7",
-   "who": "मोज़ा",
-   "say": "वो बोली, मंज़िल *पास* दिखे, तो इंसान तेज़ चलता है।",
-   "scene": "A long dark road, a tired walker. A door with warm light appears close in front of him, his legs start to run. Real page with marker on \"People accelerate effort as they approach a goal\"."
-  },
-  {
-   "id": "b8",
    "who": "मोज़ा",
    "say": "सुबह पम्मी जी ने ख़ाने आठ से *दस* कर दिए! उल्टा क्यों?",
    "scene": "REHOOK. New cards fly out of the box, ten circles. All socks on the line scream. The line shakes, one faints."
   },
   {
-   "id": "b9",
+   "id": "b8",
    "who": "मोज़ा",
    "say": "फिर उन्होंने दो मोहर ख़ुद लगा दीं। *ठप*, *ठप*।",
    "scene": "The stamp comes down like a hammer in a hall. Thump, thump. The counter jumps, two round blue marks shine wet. Everything is quiet."
   },
   {
-   "id": "b10",
+   "id": "b9",
    "who": "पम्मी जी",
    "say": "“दो आपकी हो चुकीं। बस *आठ* और।”",
    "scene": "She pushes the card over the counter with two fingers and winks. The sleepy young customer looks at it, then at her, and puts it in front in his purse, not behind."
   },
   {
-   "id": "b11",
+   "id": "b10",
    "who": "मोज़ा",
    "say": "धुलाई वही आठ, पर अब card *शुरू* हो चुका था।",
    "scene": "Two cards side by side: left eight empty circles, dead grey. Right ten circles, two of them blue, a small footpath runs through them and has already begun."
   },
   {
-   "id": "b12",
+   "id": "b11",
    "who": "मोज़ा",
    "say": "इस बार card *जेब* में रहा। एक लौटा, फिर दूसरा, फिर वो भी।",
    "scene": "The shop door swings again, now faces come in. Stamp after stamp. Then two feet in the door: left a brown sock, right a bare ankle. The striped sock stops breathing."
   },
   {
-   "id": "b13",
+   "id": "b12",
    "who": "मोज़ा",
-   "say": "नाम है, *Goal* *Gradient*। मंज़िल पास, तो क़दम तेज़।",
+   "say": "मंज़िल पास, तो क़दम तेज़। नाम है, *Goal* *Gradient*।",
    "scene": "ANSWER. The stamp lands on the whole picture, in its blue print stands the big name."
   },
   {
-   "id": "b14",
+   "id": "b13",
    "who": "मोज़ा",
    "say": "Helper है, *Marketing* *Psychology*, GitHub पर free।",
    "scene": "Real GitHub page, the black bar is ironed away in one stroke, steam, yellow marker."
   },
   {
-   "id": "b15",
+   "id": "b14",
    "who": "मोज़ा",
    "say": "मैं घर पहुँचा, तो मेरा जोड़ीदार एक *हरे* मोज़े के साथ था।",
    "scene": "The drawer opens, warm light, slow music. His partner lies there, rolled up tight with a green sock. The green one looks up and says nothing."
   },
   {
-   "id": "b16",
+   "id": "b15",
    "who": "मोज़ा",
    "say": "पूरा setup नीचे लिखा है। जिसके customer *लौटते* नहीं, उसे भेजिए।",
    "scene": "The sock sits on the edge of the drawer, back to us, writes a letter on a washing label. Name: @vipulsingh_ai."
   },
   {
-   "id": "b17",
+   "id": "b16",
    "who": "मोज़ा",
    "say": "अगली reel में, उसका एक *शब्द* customer को क्यों भगाता था?",
    "scene": "PUSH. Through the window: a gardener with a straw hat opens his mouth. Something small and red jumps out on two springs."
   },
   {
-   "id": "b18",
+   "id": "b17",
    "who": "मोज़ा",
    "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
    "scene": "The stamp comes down one last time, its print is the follow button, wet and blue."

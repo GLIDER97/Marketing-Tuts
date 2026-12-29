@@ -2,7 +2,7 @@
 
 **New topics:** the hero of each story is one selling skill. AI is only the helper. T = tease the payoff, R = rehook, A = answer late, P = push to the next reel.
 
-Script 17 is the one you know, only its line about the next reel is new. Nothing is recorded or drawn yet. **Bold** lines are spoken, the small line below is the picture.
+Fixed on 29 December 2026: in every reel the selling skill has the big name, AI has only two short lines, and the simple Hindi comes before the English name. Nothing is recorded or drawn yet. **Bold** lines are spoken, the small line below is the picture.
 
 ## Reel 17: उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪
 
@@ -28,24 +28,24 @@ Script 17 is the one you know, only its line about the next reel is new. Nothing
    A long corridor of doors. He leans forward, the light turns blue, thunder, the plant next to him lets its leaves fall.
 5. **और हो जाता था। दरवाज़ा बंद।** (दरवाज़े की आँख)  
    Bang, bang, bang: the doors shut one after the other like dominoes, down the whole stairs. His tie is caught in the last one.
-6. **फिर एक रात, उन्होंने Claude AI की एक free skill खोली।** (दरवाज़े की आँख)  
-   He sits alone on the stairs, shoes next to him, the phone lights his face. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file.
-7. **वो बोली, कल का डर मत दिखाओ। बीता हुआ सच पूछो।** (दरवाज़े की आँख)  
-   He throws a cardboard thunder cloud down the stairs. In its place an old photo album opens. Real page with marker on "Past-specific over hypothetical".
-8. **और policy का नाम, सबसे आख़िर में।** (दरवाज़े की आँख)  
-   The thick files wait in a line at the very end of the corridor, numbered 9. Real page with marker on "the product enters only after the gap is established".
-9. **R** **अगले दिन फिर घंटी। पर सवाल नया था। कौन सा?** (दरवाज़े की आँख)  
+6. **फिर Claude AI की एक free skill बोली, कल का डर नहीं, बीता हुआ सच पूछो।** (दरवाज़े की आँख)  
+   He sits alone on the stairs, shoes next to him, the phone lights his face, and he throws a cardboard thunder cloud down the stairs. One page, marker on "Answers about real events are data". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file.
+7. **R** **अगले दिन फिर घंटी। पर सवाल नया था। कौन सा?** (दरवाज़े की आँख)  
    The family is already in the air on the way to the sofa and freezes. Outside he stands without the bag. He opens his mouth, no sound, the eye comes closer and closer.
-10. **“अस्पताल का bill आख़िरी बार कब भरा था?”** (महेश जी)  
+8. **“अस्पताल का bill आख़िरी बार कब भरा था?”** (महेश जी)  
    He says it softly, hands behind his back. Behind the sofa everybody slowly looks at the plaster arm of the boy.
-11. **अंदर से आवाज़ आई, “पिछले महीने। बेटे का हाथ टूटा था।”** (दरवाज़े की आँख, पापा)  
+9. **अंदर से आवाज़, “पिछले महीने। बेटे का हाथ टूटा था।”** (दरवाज़े की आँख, पापा)  
    The father comes up from behind the sofa, first the hair, then the eyes. The boy lifts the plaster, it is full of drawings.
-12. **फिर तीन छोटे सवाल। क्या हुआ, कितना लगा, किसका काम रुका?** (दरवाज़े की आँख)  
-   Three small steps down into a deep, warm room, one light goes on at each step. Real page with marker on "every meaningful answer earns 2-3 follow-ups".
-13. **रक़म customer ने ख़ुद बोली। और मैं ख़ुद खुल गई।** (दरवाज़े की आँख)  
-   The father speaks a number, it falls on the mat like a key. Chain, bolt and lock open by themselves, the whole door swings. Real page with marker on "Let the prospect say the number".
-14. **A** **नाम है, Discovery Questions, GitHub पर free है।** (दरवाज़े की आँख)  
-   The door opens a second time, behind it the real GitHub page. The black bar slides away like a bolt, big name, yellow marker.
+10. **फिर तीन छोटे सवाल। क्या हुआ, कितना लगा, किसका काम रुका?** (दरवाज़े की आँख)  
+   Three small steps down into a deep, warm room, one light goes on at each step.
+11. **रक़म customer ने ख़ुद बोली। और मैं ख़ुद खुल गई।** (दरवाज़े की आँख)  
+   The father speaks a number, it falls on the mat like a key. Chain, bolt and lock open by themselves, the whole door swings.
+12. **चाय आई। Policy का नाम, सबसे आख़िर में।** (दरवाज़े की आँख)  
+   The fifth cup from the start moves to him and steams. Only when it is empty he pulls one thin paper out of the bag. The thick files stay outside on the mat.
+13. **A** **पहले पूछो, फिर बेचो। नाम है, Consultative Selling।** (दरवाज़े की आँख)  
+   The eye turns like a lens, in it two pictures: left he talks and the door is shut, right he listens and the door is open. The big name stands on the door plate.
+14. **Helper है, Discovery Questions, GitHub पर free।** (दरवाज़े की आँख)  
+   Real GitHub page, short. The black bar slides away like a bolt, yellow marker.
 15. **फिर दूसरा agent आया। अब sofa के पीछे, महेश जी भी थे।** (दरवाज़े की आँख)  
    Ding dong. The same picture as at the start: father, mother, grandmother, boy, dog tail, and in the middle Mahesh ji with a tea cup and a biscuit in the mouth.
 16. **पूरा setup नीचे लिखा है। जो डराकर बेचता है, उसे भेजिए।** (दरवाज़े की आँख)  
@@ -81,20 +81,20 @@ Script 17 is the one you know, only its line about the next reel is new. Nothing
    Rajan leans his head on the mirror of the lift. Eight calendar pages stick to his back like stones, he can hardly stand up.
 6. **इसी बीच तीन असली customer सीढ़ियों से निकल गए।** (लिफ़्ट)  
    The lift is busy again, the doors shut in front of a family with a purse in the hand. They look at their watch and walk down the stairs, out into the light, one, two, three.
-7. **रात को Claude AI की एक free skill ने सारी बातचीत पढ़ी।** (लिफ़्ट)  
-   He sits on the floor of the parked lift, shoes off, feet in a bucket. The phone lights his face. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file.
-8. **उसने बस एक तारीख़ ढूँढी, अगले क़दम की। मिली ही नहीं।** (लिफ़्ट)  
-   Hundreds of messages rush through the lift like wind, a small light searches between them and stops on an empty calendar. Real page "No agreed next step with a date", marker on "its absence is the earliest stall warning".
-9. **R** **फिर उसने एक सवाल दिया, जिससे साहब भाग भी सकते थे।** (लिफ़्ट)  
+7. **फिर Claude AI की एक free skill बोली, अगले क़दम की तारीख़ ही नहीं है।** (लिफ़्ट)  
+   Night. He sits on the floor of the parked lift, feet in a bucket, the phone lights his face. Messages rush through the lift like wind and stop on an empty calendar. One page, marker on "its absence is the earliest stall warning". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file.
+8. **R** **अब वो सवाल पूछना था, जिससे साहब भाग भी सकते थे।** (लिफ़्ट)  
    The glowing paper from the start lands in his hand. He reads it, swallows. The lift lamp flickers. Next to him stands the customer and hums.
-10. **“ये घर पसंद आए, तो booking किस तारीख़ को करेंगे?”** (राजन)  
+9. **“ये घर पसंद आए, तो booking किस तारीख़ को करेंगे?”** (राजन)  
    Morning, the 48th ride. He says it softly, looks him in the eyes, and closes his mouth. The key ring stops ringing.
-11. **मैं बीच में ही अटक गई। सब चुप।** (लिफ़्ट)  
+10. **मैं बीच में ही अटक गई। सब चुप।** (लिफ़्ट)  
    The number display shows 5, 6, 5, 6. From above: the small box hangs in the dark, one drop of sweat falls, plop.
-12. **“Booking? मैं तो टहलने आता हूँ। Doctor ने बोला है!”** (साहब)  
+11. **“Booking? मैं तो टहलने आता हूँ। Doctor ने बोला है!”** (साहब)  
    He stretches one leg on the rail of the lift, very happy. Only now the camera shows him from head to foot: tracksuit, white sports shoes, water bottle, a step counter with a huge number.
-13. **A** **नाम है, Sunk Cost। जो डूब गया, उसके पीछे और डुबाना।** (लिफ़्ट)  
-   Rajan stands on the edge of a well and throws key after key after a key that already fell in. The big name stands on the wall of the well. He opens his hand and steps back.
+12. **नया नियम। तारीख़ नहीं, तो नया घर भी नहीं।** (लिफ़्ट)  
+   He takes the giant ring from his belt and hangs it on a nail in the lift. He stands up straight, ten centimetres taller. One single key stays in his hand.
+13. **A** **जो डूब गया, उसके पीछे और डुबाना। नाम है, Sunk Cost।** (लिफ़्ट)  
+   Back for a moment: Rajan stands on the edge of a well and throws key after key after a key that already fell in. The big name stands on the wall of the well. He opens his hand and steps back.
 14. **Helper है, Deal Red Flags, GitHub पर free।** (लिफ़्ट)  
    Real GitHub page, the black bar goes up like a lift door, big name, yellow marker.
 15. **साहब अब भी आते हैं। राजन उन्हें सीढ़ियाँ दिखाता है।** (लिफ़्ट)  
@@ -109,7 +109,7 @@ Script 17 is the one you know, only its line about the next reel is new. Nothing
 ## Reel 19: उसने 2 मोहर मुफ़्त में क्यों दीं? 🤨
 
 - **Business:** Laundry. **People learn:** A small honest head start brings the customer back (Consumer Behavior)
-- **Free helper, tested:** `marketing-psychology`. **Length:** about 80 seconds
+- **Free helper, tested:** `marketing-psychology`. **Length:** about 77 seconds
 - **People:** मोज़ा (new, tells the story: a red and cream striped sock, two different buttons as eyes, the opening on top is the mouth, a loose thread like hair); पम्मी जी (new, laundry owner: about 50, clothes pegs in the short curly hair, violet kurta, sleeves up, a heavy steam iron, strong arms); मालिक (new, helper, the sleepy customer: about 24, hair flat on one side, big T-shirt, never two equal socks); हरा मोज़ा (new, one moment only: a green sock with dots, very calm)
 
 **3 openings** (I recommend number 1)
@@ -130,31 +130,29 @@ Script 17 is the one you know, only its line about the next reel is new. Nothing
    Pammi ji, clothes pegs in the hair, deals cards like a champion. Close: a card with eight empty circles, white and cold.
 5. **लोगों ने card लिया, और उससे दाँत साफ़ किए।** (मोज़ा)  
    A man cleans his teeth with the corner of the card. One is under a wobbling table leg, one is a paper boat in the gutter.
-6. **उन्होंने Claude AI की एक free skill से पूछा, लोग लौटते क्यों नहीं?** (मोज़ा)  
-   Night, steam, one lamp. She sits between washing machines, the phone lights her face, the socks lean in to read. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file.
-7. **वो बोली, मंज़िल पास दिखे, तो इंसान तेज़ चलता है।** (मोज़ा)  
-   A long dark road, a tired walker. A door with warm light appears close in front of him, his legs start to run. Real page with marker on "People accelerate effort as they approach a goal".
-8. **R** **सुबह पम्मी जी ने ख़ाने आठ से दस कर दिए! उल्टा क्यों?** (मोज़ा)  
+6. **फिर Claude AI की एक free skill बोली, मंज़िल पास दिखे, तो इंसान तेज़ चलता है।** (मोज़ा)  
+   Night, steam, the phone lights her face, the socks lean in to read. In the steam a tired walker sees a warm door close in front of him, his legs start to run. One page, marker on "People accelerate effort as they approach a goal". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file.
+7. **R** **सुबह पम्मी जी ने ख़ाने आठ से दस कर दिए! उल्टा क्यों?** (मोज़ा)  
    New cards fly out of the box, ten circles. All socks on the line scream. The line shakes, one faints.
-9. **फिर उन्होंने दो मोहर ख़ुद लगा दीं। ठप, ठप।** (मोज़ा)  
+8. **फिर उन्होंने दो मोहर ख़ुद लगा दीं। ठप, ठप।** (मोज़ा)  
    The stamp comes down like a hammer in a hall. Thump, thump. The counter jumps, two round blue marks shine wet. Everything is quiet.
-10. **“दो आपकी हो चुकीं। बस आठ और।”** (पम्मी जी)  
+9. **“दो आपकी हो चुकीं। बस आठ और।”** (पम्मी जी)  
    She pushes the card over the counter with two fingers and winks. The sleepy young customer looks at it, then at her, and puts it in front in his purse, not behind.
-11. **धुलाई वही आठ, पर अब card शुरू हो चुका था।** (मोज़ा)  
+10. **धुलाई वही आठ, पर अब card शुरू हो चुका था।** (मोज़ा)  
    Two cards side by side: left eight empty circles, dead grey. Right ten circles, two of them blue, a small footpath runs through them and has already begun.
-12. **इस बार card जेब में रहा। एक लौटा, फिर दूसरा, फिर वो भी।** (मोज़ा)  
+11. **इस बार card जेब में रहा। एक लौटा, फिर दूसरा, फिर वो भी।** (मोज़ा)  
    The shop door swings again, now faces come in. Stamp after stamp. Then two feet in the door: left a brown sock, right a bare ankle. The striped sock stops breathing.
-13. **A** **नाम है, Goal Gradient। मंज़िल पास, तो क़दम तेज़।** (मोज़ा)  
+12. **A** **मंज़िल पास, तो क़दम तेज़। नाम है, Goal Gradient।** (मोज़ा)  
    The stamp lands on the whole picture, in its blue print stands the big name.
-14. **Helper है, Marketing Psychology, GitHub पर free।** (मोज़ा)  
+13. **Helper है, Marketing Psychology, GitHub पर free।** (मोज़ा)  
    Real GitHub page, the black bar is ironed away in one stroke, steam, yellow marker.
-15. **मैं घर पहुँचा, तो मेरा जोड़ीदार एक हरे मोज़े के साथ था।** (मोज़ा)  
+14. **मैं घर पहुँचा, तो मेरा जोड़ीदार एक हरे मोज़े के साथ था।** (मोज़ा)  
    The drawer opens, warm light, slow music. His partner lies there, rolled up tight with a green sock. The green one looks up and says nothing.
-16. **पूरा setup नीचे लिखा है। जिसके customer लौटते नहीं, उसे भेजिए।** (मोज़ा)  
+15. **पूरा setup नीचे लिखा है। जिसके customer लौटते नहीं, उसे भेजिए।** (मोज़ा)  
    The sock sits on the edge of the drawer, back to us, writes a letter on a washing label. Name: @vipulsingh_ai.
-17. **P** **अगली reel में, उसका एक शब्द customer को क्यों भगाता था?** (मोज़ा)  
+16. **P** **अगली reel में, उसका एक शब्द customer को क्यों भगाता था?** (मोज़ा)  
    Through the window: a gardener with a straw hat opens his mouth. Something small and red jumps out on two springs.
-18. **और AI से sales और business बढ़ाने के लिए follow कीजिए।** (मोज़ा)  
+17. **और AI से sales और business बढ़ाने के लिए follow कीजिए।** (मोज़ा)  
    The stamp comes down one last time, its print is the follow button, wet and blue.
 
 ## Reel 20: उसका एक शब्द customer को क्यों भगाता था? 😳
@@ -183,24 +181,24 @@ Script 17 is the one you know, only its line about the next reel is new. Nothing
    A second customer. The word jumps, bounces from the wall and pushes her backwards out of the picture. Stopwatch.
 6. **हरि हर बार सही था, और ख़ाली हाथ।** (लेकिन)  
    Evening. He pushes his cart home, full to the top, nothing sold. On his chest a small medal: RIGHT. A leaf falls.
-7. **फिर Claude AI की एक free skill ने कहा, जवाब मत दो।** (लेकिन)  
-   He sits between his plants with a torch in the mouth, the phone lights his face. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file.
-8. **Customer के आख़िरी शब्द, सवाल बनाकर लौटा दो।** (लेकिन)  
-   A sentence hangs in the air like fruit. He picks only the last words, bends them into a question mark and hands them back. Real page with marker on "Repeat the last 1-3 words".
-9. **R** **ये तो तोता भी करता है! Customer रुकेगा?** (लेकिन)  
+7. **फिर Claude AI की एक free skill बोली, customer के आख़िरी शब्द सवाल बनाकर लौटा दो।** (लेकिन)  
+   He sits between his plants at night, the phone lights his face. A sentence hangs in the air like fruit, he picks only the last words and bends them into a question mark. One page, marker on "Repeat the last 1-3 words". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file.
+8. **R** **ये तो तोता भी करता है! Customer रुकेगा?** (लेकिन)  
    A parrot lands on his hat and looks at us, head to one side. The red word lies on the back and laughs.
-10. **सुबह फिर, “पौधे मर जाते हैं।” मैं कूदा, हरि ने मुझे निगल लिया।** (लेकिन, Customer)  
+9. **सुबह फिर, “पौधे मर जाते हैं।” मैं कूदा, हरि ने मुझे निगल लिया।** (लेकिन, Customer)  
    The first balcony, the same brown stick. The springs bend, the word flies, the teeth snap shut. Gulp. A round bump goes down his throat.
-11. **“मर जाते हैं?” और फिर चुप।** (हरि, लेकिन)  
+10. **“मर जाते हैं?” और फिर चुप।** (हरि, लेकिन)  
    He says it softly, as a question, and closes his mouth. A clock ticks. She has already turned to go, and stops.
-12. **“हाँ! गर्मी में हम गाँव जाते हैं, सब सूख जाता है।”** (Customer)  
+11. **“हाँ! गर्मी में गाँव जाते हैं, सब सूख जाता है।”** (Customer)  
    She sits down on an upside-down pot. Behind her the balcony turns into a hot June: suitcases, a locked house, and the plants look after the taxi.
-13. **दिक़्क़त पौधे की नहीं, छुट्टियों की थी।** (लेकिन)  
+12. **दिक़्क़त पौधे की नहीं, छुट्टियों की थी।** (लेकिन)  
    Seen from inside his stomach through the navel like a window: the word sits there in the dark and understands it too. Its gloves sink.
-14. **“तब पानी मैं दूँ?” साल भर का काम पक्का।** (हरि, लेकिन)  
+13. **“तब पानी मैं दूँ?” साल भर का काम पक्का।** (हरि, लेकिन)  
    She throws him her balcony key. Twelve calendar pages turn green one after the other. Drops of water run in the light.
-15. **A** **नाम है, Mirroring। Skill है, Never Split the Difference, GitHub पर free।** (लेकिन)  
-   The parrot pulls the cloth from a mirror, in it stands the big name. Then the real GitHub page, yellow marker.
+14. **A** **उनकी बात, आईना बनकर लौटाओ। नाम है, Mirroring।** (लेकिन)  
+   The parrot pulls the cloth from a mirror. In it stands not the parrot but the customer, and she nods. The big name stands on the frame.
+15. **Helper है, Never Split the Difference, GitHub पर free।** (लेकिन)  
+   Real GitHub page, short. The parrot carries the black bar away in its beak, yellow marker.
 16. **आज मैं customer के मुँह से निकला। “लेकिन छत भी तो है!”** (लेकिन, Customer)  
    The balcony is a jungle. She opens her mouth, and the red word flies out, with flowers in place of gloves, and points up: the big empty roof from the start.
 17. **पूरा setup नीचे लिखा है। जो हर बात पर लेकिन बोलता है, उसे भेजिए।** (लेकिन)  
@@ -213,7 +211,7 @@ Script 17 is the one you know, only its line about the next reel is new. Nothing
 ## Reel 21: उसके जाने के बाद घर में क्या हुआ? 👀
 
 - **Business:** Solar panels. **People learn:** Leave one page that answers the family when you are gone (Sales Enablement)
-- **Free helper, tested:** `sales-enablement`. **Length:** about 80 seconds
+- **Free helper, tested:** `sales-enablement`. **Length:** about 79 seconds
 - **People:** Fridge (new, tells the story: old mint green fridge with round corners, two magnets as eyes (a mango and a small train), the long handle is the nose, the lower door the mouth, cold mist when he talks); नेहा (new, solar installer: about 29, yellow helmet, short hair, blue overall with a tool belt, a white stripe of sun cream on the nose); अनिल जी (new, helper, the customer: about 45, neat short hair, small moustache, checked house shirt, reading glasses pushed up on the head); दादाजी (new, helper: about 75, white moustache, brown shawl, thick glasses on a string, a rolled newspaper)
 
 **3 openings** (I recommend number 1)
@@ -238,21 +236,21 @@ Script 17 is the one you know, only its line about the next reel is new. Nothing
    Anil ji opens her mouth, nothing. The empty fifth chair. Far away in the city, Neha on a scooter, a bag full of answers on her back.
 7. **“तो रहने दो।” नेहा को बस message मिला, सोचकर बताएँगे।** (Fridge, दादाजी)  
    The light over the table goes out. Neha at her window looks at the phone, one single line. She smiles, she still believes it.
-8. **उसने Claude AI की एक free skill को सब बताया।** (Fridge)  
-   Late, her desk under a bulb, rolls of roof plans. The phone lights her face. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file.
-9. **वो बोली, असली salesperson आप नहीं, अनिल जी हैं।** (Fridge)  
-   The yellow helmet rises from Neha's head, flies over the roofs and lands on Anil ji in the kitchen. He looks up at it, scared. Real page with marker on "Arm your champion to sell for you".
-10. **R** **तो उन्हें क्या दें? Discount? Gift?** (Fridge)  
+8. **फिर Claude AI की एक free skill बोली, असली salesperson अनिल जी हैं।** (Fridge)  
+   Late, her desk under a bulb, the phone lights her face. The yellow helmet rises from her head, flies over the roofs and lands on Anil ji in the kitchen. He looks up at it, scared. One page, marker on "Arm your champion to sell for you". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file.
+9. **R** **तो उन्हें क्या दें? Discount? Gift?** (Fridge)  
    The fridge guesses and pulls things out of his own belly: a cake with a percent sign, a box with a bow. He shakes his head each time. Silence.
-11. **एक पन्ना, दादाजी के तीन सवाल और उनके जवाब।** (Fridge)  
-   The sheet from the start turns around: three questions, three short answers, one clear next step. Nothing else on it. Real page with marker on "Answers the questions their boss will ask".
+10. **नेहा ने पूछा, “घर में कौन क्या पूछेगा?”** (Fridge, नेहा)  
+   On the stairs. Anil ji makes the face of grandfather, a rolled newspaper in the hand, and counts on three fingers. Neha writes, for the first time she does not talk.
+11. **एक पन्ना, तीन सवाल, तीन जवाब।** (Fridge)  
+   The sheet from the start turns around: three questions, three short answers, one clear next step. Nothing else on it.
 12. **नेहा ने उसे मेरे माथे पर चिपका दिया।** (Fridge)  
    Slap. The mango eye crosses. She puts a magnet on it and salutes him, he salutes with the door.
 13. **फिर वही सवाल। अनिल जी ने मेरी तरफ़ इशारा किया।** (Fridge)  
    The same dinner, the same newspaper. Anil ji goes on eating and only points with his spoon. The camera flies along the spoon to the paper.
 14. **दादाजी ने चश्मा लगाया, और दो बार पढ़ा।** (Fridge)  
    Seen from the fridge: a huge old eye behind thick glass, so close that it fogs. It goes left, right. Then the glasses come off slowly.
-15. **A** **नाम है, Sales Enablement। आप जाओ, जवाब वहीं रहे।** (Fridge)  
+15. **A** **आप जाओ, जवाब वहीं रहे। नाम है, Sales Enablement।** (Fridge)  
    The fridge door swings open, light like from a treasure, in it stands the big name in ice.
 16. **इसी नाम की skill, GitHub पर free।** (Fridge)  
    Real GitHub page, the black bar melts and drips away, yellow marker.

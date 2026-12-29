@@ -57,56 +57,56 @@
   {
    "id": "b6",
    "who": "दरवाज़े की आँख",
-   "say": "फिर एक रात, उन्होंने Claude AI की एक free *skill* खोली।",
-   "scene": "He sits alone on the stairs, shoes next to him, the phone lights his face. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+   "say": "फिर Claude AI की एक free *skill* बोली, कल का डर नहीं, बीता हुआ *सच* पूछो।",
+   "scene": "He sits alone on the stairs, shoes next to him, the phone lights his face, and he throws a cardboard thunder cloud down the stairs. One page, marker on \"Answers about real events are data\". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
   },
   {
    "id": "b7",
-   "who": "दरवाज़े की आँख",
-   "say": "वो बोली, कल का डर मत दिखाओ। बीता हुआ *सच* पूछो।",
-   "scene": "He throws a cardboard thunder cloud down the stairs. In its place an old photo album opens. Real page with marker on \"Past-specific over hypothetical\"."
-  },
-  {
-   "id": "b8",
-   "who": "दरवाज़े की आँख",
-   "say": "और policy का नाम, सबसे *आख़िर* में।",
-   "scene": "The thick files wait in a line at the very end of the corridor, numbered 9. Real page with marker on \"the product enters only after the gap is established\"."
-  },
-  {
-   "id": "b9",
    "who": "दरवाज़े की आँख",
    "say": "अगले दिन फिर घंटी। पर सवाल *नया* था। कौन सा?",
    "scene": "REHOOK. The family is already in the air on the way to the sofa and freezes. Outside he stands without the bag. He opens his mouth, no sound, the eye comes closer and closer."
   },
   {
-   "id": "b10",
+   "id": "b8",
    "who": "महेश जी",
    "say": "“अस्पताल का bill आख़िरी बार *कब* भरा था?”",
    "scene": "He says it softly, hands behind his back. Behind the sofa everybody slowly looks at the plaster arm of the boy."
   },
   {
-   "id": "b11",
+   "id": "b9",
    "who": "दरवाज़े की आँख, पापा",
-   "say": "अंदर से आवाज़ आई, “पिछले महीने। बेटे का हाथ *टूटा* था।”",
+   "say": "अंदर से आवाज़, “पिछले महीने। बेटे का हाथ *टूटा* था।”",
    "scene": "The father comes up from behind the sofa, first the hair, then the eyes. The boy lifts the plaster, it is full of drawings."
+  },
+  {
+   "id": "b10",
+   "who": "दरवाज़े की आँख",
+   "say": "फिर तीन छोटे सवाल। क्या हुआ, कितना लगा, किसका काम *रुका*?",
+   "scene": "Three small steps down into a deep, warm room, one light goes on at each step."
+  },
+  {
+   "id": "b11",
+   "who": "दरवाज़े की आँख",
+   "say": "रक़म customer ने *ख़ुद* बोली। और मैं ख़ुद खुल गई।",
+   "scene": "The father speaks a number, it falls on the mat like a key. Chain, bolt and lock open by themselves, the whole door swings."
   },
   {
    "id": "b12",
    "who": "दरवाज़े की आँख",
-   "say": "फिर तीन छोटे सवाल। क्या हुआ, कितना लगा, किसका काम *रुका*?",
-   "scene": "Three small steps down into a deep, warm room, one light goes on at each step. Real page with marker on \"every meaningful answer earns 2-3 follow-ups\"."
+   "say": "चाय आई। Policy का नाम, सबसे *आख़िर* में।",
+   "scene": "The fifth cup from the start moves to him and steams. Only when it is empty he pulls one thin paper out of the bag. The thick files stay outside on the mat."
   },
   {
    "id": "b13",
    "who": "दरवाज़े की आँख",
-   "say": "रक़म customer ने *ख़ुद* बोली। और मैं ख़ुद खुल गई।",
-   "scene": "The father speaks a number, it falls on the mat like a key. Chain, bolt and lock open by themselves, the whole door swings. Real page with marker on \"Let the prospect say the number\"."
+   "say": "पहले पूछो, फिर बेचो। नाम है, *Consultative* *Selling*।",
+   "scene": "ANSWER. The eye turns like a lens, in it two pictures: left he talks and the door is shut, right he listens and the door is open. The big name stands on the door plate."
   },
   {
    "id": "b14",
    "who": "दरवाज़े की आँख",
-   "say": "नाम है, *Discovery* *Questions*, GitHub पर free है।",
-   "scene": "The door opens a second time, behind it the real GitHub page. The black bar slides away like a bolt, big name, yellow marker."
+   "say": "Helper है, *Discovery* *Questions*, GitHub पर free।",
+   "scene": "Real GitHub page, short. The black bar slides away like a bolt, yellow marker."
   },
   {
    "id": "b15",
