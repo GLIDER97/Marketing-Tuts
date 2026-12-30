@@ -14,3 +14,5 @@
 - The third sentence must be true, or it is fear selling.
 - Showing the work helped in five experiments with websites, not with craftsmen. So it is a good habit, not a promise.
 - Watch facts: one watchmaker laid a watch on the back of a phone, it ran about 75 seconds a day too fast, did not stop, and was right again after the machine. So the watch in the story runs fast, it does not stop.
+
+**30 December 2026:** the text for Claude is only an extra help in the caption, not in the video.

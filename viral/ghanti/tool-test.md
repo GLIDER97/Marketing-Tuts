@@ -29,3 +29,5 @@
 - No names, no illness, no reports of a family in the chat.
 - A sad story is not a trick. If they do not want to talk, thank them and go.
 - It works for other home visits too (interior, solar, coaching): in the text as an example, not tested.
+
+**New story, 30 December 2026:** the hero finds the question himself, at the cash window of a hospital. The skill is only an extra help in the text, it is not in the video any more.

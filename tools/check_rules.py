@@ -3,7 +3,7 @@
 Checks a script and its texts against "The guidelines for every reel" in CLAUDE.md. Run it before a script is shown, and again before a reel is sent.
 It cannot see if a story is good, only if a rule is broken. FIX = must be changed (exit code 1). LOOK = read it yourself."""
 import json, os, re, sys
-CTA = 'और AI से sales और business बढ़ाने के लिए follow कीजिए।'; SEC = .41  # seconds for one Hindi word, measured
+CTA = 'और AI से sales और business बढ़ाने के लिए follow कीजिए।'; SEC = .43  # seconds for one Hindi word with its pauses, measured on reel 18 (185 words, 79.8 s)
 AI = r'Claude|\bAI\b|Helper|GitHub|\bskill|\bprompt'
 bad = 0
 for r in sys.argv[1:]:
@@ -19,7 +19,11 @@ for r in sys.argv[1:]:
     if find('PUSH') != len(L) - 2 or 'अगली reel में' not in L[-2][0]: E.append('PUSH must be the line before the last one')
     if L[-1][0] != CTA: E.append('the last line is not the fixed one')
     if not any('पूरा setup नीचे लिखा है' in s and 'भेजिए' in s for s, _ in L): E.append('the setup and share line is missing')
-    if sum(n) > 200: E.append(f'too long: {sum(n)} words, about {T:.0f} s, the limit is 80')
+    if sum(n) > 187: E.append(f'too long: {sum(n)} words. 185 words of reel 18 ran 79.8 s, the limit is 80')
+    # told like the strong stories: by a person, and the people speak themselves
+    talk = [i + 1 for i, (s, _) in enumerate(L) if '“' in s]
+    if len(talk) < 4: E.append(f'people speak only in lines {talk}, at least 4 lines with their own words')
+    who = [b.get('who', '') for b in J['beats']]; main = max(set(who), key=who.count); K.append(f'is this a person, never a thing: {main}')
     # AI is only a tool
     ai = [i for i, (s, p) in enumerate(L[:-1]) if re.search(AI, s) or re.search(r'real GitHub page|^One page', p)]; i = find('ANSWER')
     if len(ai) > 1: E.append(f'AI is in {len(ai)} lines {[x + 1 for x in ai]}, only 1 is allowed (the last line does not count)')

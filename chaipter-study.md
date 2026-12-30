@@ -73,3 +73,15 @@ Not everything can be explained: the stories about a missing 5,000 and a candle 
 7. One reel a day at a fixed time, if enough finished reels are there.
 
 **What we keep:** 80 seconds, our speed, better drawings, a lesson with a setup to use the same day, honest numbers, fresh people.
+
+## 7. Read again on 30 December 2026, for the scripts
+The owner: "topics selection, hook, storytelling, etc. ... Chaipter ke top performing videos ke jese chahiye". The spoken words of 7 winners (2x or more) were read again from start to end.
+1. **A person tells it, never a thing.** In all 7 a storyteller or the hero speaks. Our scripts were told by a truck, a sock, a door. That costs one or two lines ("मैं ... हूँ") and a second story beside the first one.
+2. **The people speak themselves:** the cheap customer, the hero, the rival, a child or a customer who says the deciding sentence without knowing it.
+3. **Every line follows from the one before:** "फिर", "तभी", "उस रात", "अगले हफ़्ते". A viewer who looks away for a moment can come back. Our lines were often clever pieces without a bridge.
+4. **The way down has steps with numbers** (8, 6, 5 sold). At the lowest point something is given up: a board for sale, a job somewhere else.
+5. **One sentence that people want to repeat,** short and without difficult words. Ours in the new scripts: "डर दिखाओ, तो लोग भागते हैं। हाल पूछो, तो बताते हैं।"
+6. **The insult of the start comes back at the end,** turned around: "वरना ख़ाली ही लौटोगे" becomes his empty pocket.
+
+**Topics, counted again with 65 Shorts:** the ones above 2x are price stories (repair, design, editor, photographer, juice), a rival, one big client, a partner, a shop that changed. No AI in any of them. The one Short about AI got 0.5x, too many choices 0.8x.
+**What we cannot take over:** their winners run about 170 seconds, ours 80 at most (the owner's rule). So one lesson, one helper, one place less. Views are a clue, never a promise.

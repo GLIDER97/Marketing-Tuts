@@ -1,0 +1,152 @@
+{
+ "title": "उसने 2 मोहर मुफ़्त में क्यों दीं? 🤨",
+ "language": "hi",
+ "label": "₹10 सस्ता, फिर भी ख़ाली",
+ "lead": "Hook 1: cheaper and still empty. It goes against what every shop owner believes.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The impossible result",
+   "label": "₹10 सस्ता, फिर भी ख़ाली",
+   "say": "सामने वाली laundry दस रुपये सस्ती थी। फिर भी line पम्मी जी के यहाँ थी।"
+  },
+  {
+   "shape": "The rival speaks",
+   "label": "दुकान समेट ले!",
+   "say": "“दस रुपये सस्ता! पम्मी, दुकान समेट ले!”"
+  },
+  {
+   "shape": "The strange act",
+   "label": "दो मोहर, बिना पैसे के",
+   "say": "Customer ने एक रुपया नहीं दिया था, और उसने दो मोहर लगा दीं।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "कहानीकार",
+   "say": "सामने वाली laundry *दस* रुपये सस्ती थी। फिर भी line पम्मी जी के यहाँ।",
+   "scene": "A street with two laundries. Left a glittering sign: ₹140, empty, a man in a silver shirt yawns. Right an old sign: ₹150, a line around the corner."
+  },
+  {
+   "id": "b2",
+   "who": "कहानीकार",
+   "say": "पर दो महीने पहले, कहानी *उलटी* थी।",
+   "scene": "The line runs backwards across the street to the glittering shop. Pammi ji stands alone at her counter, pegs in the hair like clips."
+  },
+  {
+   "id": "b3",
+   "who": "चमकू भाई",
+   "say": "“दस रुपये *सस्ता*! पम्मी, दुकान *समेट* ले!”",
+   "scene": "His opening day: balloons, hair gel, a small loudspeaker on the belt. His voice blows her clothes line over."
+  },
+  {
+   "id": "b4",
+   "who": "कहानीकार",
+   "say": "पर यही चमकू भाई, एक दिन उनसे *सीखने* आएगा।",
+   "scene": "TEASE. For a blink he stands in the rain in front of her door with the loudspeaker switched off. Then the sun and the balloons are back."
+  },
+  {
+   "id": "b5",
+   "who": "कहानीकार",
+   "say": "पहले हफ़्ते hostel वाले उधर गए, फिर parlour, फिर पूरी *गली*।",
+   "scene": "Three groups cross the street with their bundles, each time more. Her door bell swings slower, then it stops."
+  },
+  {
+   "id": "b6",
+   "who": "कहानीकार",
+   "say": "पम्मी जी “दुकान *किराए* पर” का board लिख रही थीं, तभी एक बच्चा आया।",
+   "scene": "One bulb, the iron is cold. She paints the last letter. In the door a small boy with a school bag bigger than himself."
+  },
+  {
+   "id": "b7",
+   "who": "बच्चा",
+   "say": "“Aunty, टीचर ने *दो* star पहले ही दे दिए! अब बस *आठ* और!”",
+   "scene": "He holds up a page with ten boxes, in two of them a golden star. His front teeth are missing, he shines more than the stars."
+  },
+  {
+   "id": "b8",
+   "who": "कहानीकार",
+   "say": "वो उछलता हुआ homework करने बैठ गया। पम्मी जी ने board *फाड़* दिया।",
+   "scene": "He sits on a bundle of clothes and writes with his tongue out. She looks at the two stars, then at the stamp on her counter. The board tears, the bulb grows bright."
+  },
+  {
+   "id": "b9",
+   "who": "कहानीकार",
+   "say": "उन्होंने card छपवाया। दस मोहर पर एक धुलाई free। पर दो मोहर पहले ही *मुफ़्त*! क्यों?",
+   "scene": "REHOOK. A card with ten round boxes falls on the counter, big. Bang, bang: two pink stamps, before anybody has paid. The customer looks at her, everything holds still."
+  },
+  {
+   "id": "b10",
+   "who": "कहानीकार",
+   "say": "चमकू ने भी card निकाला, आठ मोहर का, *ख़ाली*। दोनों में धुलाई बाक़ी थीं *आठ*।",
+   "scene": "His card, gold and shining, eight boxes, all empty. Both cards side by side, a finger counts on both: 8 and 8."
+  },
+  {
+   "id": "b11",
+   "who": "कहानीकार",
+   "say": "फिर भी लोग पम्मी जी के यहाँ *लौटे*।",
+   "scene": "The gold cards become paper boats in the rain. The pink ones hang on fridges with a magnet. The line comes back across the street."
+  },
+  {
+   "id": "b12",
+   "who": "कहानीकार",
+   "say": "ख़ाली card जेब में *सो* जाता है। शुरू हुआ card, लोग *पूरा* करना चाहते हैं।",
+   "scene": "ANSWER. In a dark pocket the gold card snores. Beside it the pink one: a road with two footprints that already shine. Big words: शुरुआत आप करा दो."
+  },
+  {
+   "id": "b13",
+   "who": "कहानीकार, चमकू भाई, पम्मी जी",
+   "say": "चमकू भाई आए, “सिखा दो ना!” पम्मी जी हँसीं, “पहले दुकान *समेट* लूँ?”",
+   "scene": "The picture of the TEASE: rain, the loudspeaker is off. She lifts one eyebrow, laughs, and pushes a card to him with one finger. Two pink stamps are already on it."
+  },
+  {
+   "id": "b14",
+   "who": "कहानीकार",
+   "say": "पूरा setup नीचे लिखा है। जिसके customer *लौटते* नहीं, उसे भेजिए।",
+   "scene": "Morning sun through the steam, the boy sticks star number ten into his book. Name: @vipulsingh_ai."
+  },
+  {
+   "id": "b15",
+   "who": "कहानीकार",
+   "say": "अगली reel में, उसकी किताब free में *किसने* लिखी?",
+   "scene": "PUSH. Out of a washing machine comes a wet book. It opens, every page has another handwriting."
+  },
+  {
+   "id": "b16",
+   "who": "कहानीकार",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "A stamp falls on the follow button: it is stamp number three."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "People who got a head start of two stamps finished the card more often, although both groups needed eight more: one field study with 300 cards, no repeat found. No numbers in the reel",
+   "where": "https://ideas.repec.org/a/oup/jconrs/v32y2006i4p504-512.html, read as summary, 2026-12-30"
+  },
+  {
+   "claim": "₹80 against ₹60",
+   "where": "calculated in tool-test.md from our example: price ₹150, own cost ₹60"
+  },
+  {
+   "claim": "₹140, ₹150, ten stamps",
+   "where": "our example in a made-up story"
+  }
+ ],
+ "cast": [
+  {
+   "name": "पम्मी जी",
+   "look": "new, the hero, laundry: about 45, sleeves rolled up, pegs in the hair like clips, a measuring look over the glasses, pink stamp on a string"
+  },
+  {
+   "name": "चमकू भाई",
+   "look": "new, the one who stands against her: about 35, everything shines, silver shirt, hair gel, small loudspeaker on the belt"
+  },
+  {
+   "name": "बच्चा",
+   "look": "new, helper: about 7, school bag bigger than himself, front teeth missing"
+  }
+ ]
+}

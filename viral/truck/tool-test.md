@@ -14,3 +14,5 @@
 - Half price is only our example. Count your own extra cost first.
 - Say the condition openly, or full price customers feel cheated.
 - Goods of a stranger: look at the bill and papers. Used household goods need no e-way bill, other goods above ₹50,000 normally do. Read as summary only: check again before posting.
+
+**30 December 2026:** the text for Claude is only an extra help in the caption, not in the video.
