@@ -26,13 +26,13 @@ Nothing is recorded or drawn yet. **Bold** lines are spoken, the small line belo
    Hard cut: a huge half built wedding hall at night, wind in the cloth. Alia alone in the middle, the phone at her ear goes black.
 3. **मैं वो line हूँ, जो contract में लिखी नहीं गई।** (वो line)  
    A contract as big as a wall. Between line 4 and line 5 a gap, in it dots that nearly make a small face.
-4. **T** **पर आख़िर में, मामा जी मुझे सोने की pen से लिखेंगे।** (वो line)  
+4. **T** **पर आख़िर में, मामा जी मुझे सोने के pen से लिखेंगे।** (वो line)  
    The gold pen in his pocket glows for a blink. The dots stretch towards it, the pocket closes.
 5. **Sign वाले दिन बोले, “बेटा, घर की बात है, लिखना क्या?”** (वो line, मामा जी)  
    Time runs back: chairs fly into the truck, night becomes a bright morning. He puts a sweet into her open mouth before she can ask again.
-6. **पाँच सौ कुर्सियाँ लगीं, आलिया के पैसे से।** (वो line)  
-   Row after row of gold chairs lands, on each back a price tag with her name. A small counter in the corner runs up: ₹2,10,000.
-7. **हलवाई अड़ा, तो उसने अपना scooter बेच दिया।** (वो line)  
+6. **पाँच सौ कुर्सियाँ लगीं, planner आलिया के पैसे से।** (वो line)  
+   Row after row of gold chairs lands, on each back a price tag with her name. A small counter in the corner runs up: ₹30,000.
+7. **हलवाई अड़ा, तो आलिया ने scooter बेच दिया।** (वो line)  
    The cook sits with crossed arms on a cold pot. Her red scooter rolls away under a stranger, her helmet stays in her hand.
 8. **सबने वाह कहा। पैसे छह महीने बाद आए, आधे।** (वो line)  
    Fireworks, clapping hands. Behind them the pages of a calendar fall like leaves. One thin envelope lands: ₹4,50,000 of ₹9,00,000.
@@ -44,7 +44,7 @@ Nothing is recorded or drawn yet. **Bold** lines are spoken, the small line belo
    She turns the paper around to him. On it big: ₹4,50,000 today, ₹4,50,000 fifteen days before.
 12. **“बेटा, घर की बात है…” “हाँ मामा जी, इसीलिए लिखकर।”** (मामा जी, आलिया)  
    He lifts the sweet towards her mouth, her hand stops it softly. She smiles. The room is silent, one fly.
-13. **Pen पहली बार जेब से निकली। और मैं, लिखी गई।** (वो line)  
+13. **Pen पहली बार जेब से निकला। और मैं, लिखी गई।** (वो line)  
    The gold pen comes out in slow light, a thread of the pocket hangs on it. Gold ink runs into the gap, the line stretches and opens its eyes.
 14. **A** **इसे कहते हैं, पहले advance, फिर काम।** (वो line)  
    Two piles on a table: his notes slide in front of her chairs, like a wall that protects them.
