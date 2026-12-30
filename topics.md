@@ -1,5 +1,25 @@
 # Topics
 
+## Proposal of 30 December 2026: business mysteries, not AI tools
+**Waits for the owner's yes.** The owner asked which topic can bring millions of views and followers who think like entrepreneurs.
+**How it was checked:** 50 free YouTube searches on this day, 2,111 Shorts of the last 180 days (India, Hindi search), 1,706 channels, then the newest Shorts of the winning channels. Claude read titles, numbers, comments and some covers, and could not watch the videos. YouTube is a clue for Instagram, not proof.
+
+**The model to learn from (never copy its stories, people or pictures):** https://youtube.com/@chaipterstories, drawn Hindi stories about small shops and freelancers. First Short 27 October 2026. 63 Shorts in 65 days, 17.4 million views, 56,300 followers. Middle value of a Short 101,880, 3 of 63 passed a million. Its drawings are simpler than ours.
+- "Bheed hai... par galla khaali?" 2,885,254 https://youtube.com/shorts/9I_KUv7GXWw
+- "Competitor Ko Hataya, Phir Sales Kyun Giri?" 2,041,467 https://youtube.com/shorts/lObtX8VEVvA
+- "Ek Kaam Ke Rate Alag Kyun?" 1,378,538 https://youtube.com/shorts/OLRn3pcoMB0
+
+| Kind of reel | Proof (views of a normal Short) | Followers for 1,000 views | Our mix |
+|---|---|---|---|
+| The right price for service work (cheap customer, free work, "500 में हो जाएगा") | Chaipter, 8 Shorts sorted by Claude from the titles: middle value 552,053 | about 3 | 5 of 10 |
+| Customer mystery (why they come, leave, come back) | Chaipter, 13 Shorts: 122,524 | about 3 | 3 of 10 |
+| A normal person's clever business move | https://youtube.com/@thegullak-tales 132,820 (8 of 46 above a million), https://youtube.com/@chipkutales 44,628 | about 1 | 2 of 10 |
+
+**What did not work as a title:** AI together with business, customer or sales: middle value 146 (65 Shorts). "Sales tips", negotiation, closing: 296 (89). The word psychology: 327 (123). "Claude" alone does better, 17,771 (87), but these are mostly tips for users of the tool. So the lesson stays, the package changes: a strange thing happens in a shop, and the money lesson solves it. AI is the helper in the text and one short shot.
+**Careful:** these are the winners. Of 77 checked channels with drawn or told business stories only 5 have a normal Short above 40,000 views, and most are under 2,000. The channels are of different size, so the title comparison is a clue, not a proof.
+
+**Also checked on this day: `mvanhorn/last30days-skill` (MIT), not installed.** Read, not run. Reddit cannot be opened in this environment. Its Instagram search needs a paid service (ScrapeCreators) after a small free start. It cuts Hindi words into pieces, so its sorting is weak for Hindi. It does not compare a video with the normal of its own channel. It is good for English news and opinions, not for finding Hindi reels that won.
+
 ## New topics, 28 December 2026: how people buy, and how to sell to them
 **Waits for the owner's yes.** The owner wants to train viewers to sell more and grow their business with entertaining stories (their words are in `CLAUDE.md`, "Topic").
 
