@@ -4,6 +4,9 @@
 import json, sys, os, shutil, subprocess, urllib.request, urllib.error, re
 from concurrent.futures import ThreadPoolExecutor
 reel = sys.argv[1].rstrip('/'); V = json.load(open(reel + '/voice.json', encoding='utf-8')); out = 'work/' + os.path.basename(reel) + '/voice'; os.makedirs(out, exist_ok=True)
+# reels 1 to 13 were cleaned up on 30 December 2026: their recordings are in Git, so never pay for them again
+if os.path.exists(reel + '/main.js') and not os.path.isdir(reel + '/voice'):
+    sys.exit(f'STOP, nothing is paid. This reel is finished and its voices are in Git. Bring them back for free:\n  git checkout 16fdf7cfc1f619f4f4b11b3036a001b0c08854e4 -- {reel}/voice {reel}/pages\n(in a new container first: git fetch origin 16fdf7cfc1f619f4f4b11b3036a001b0c08854e4)')
 want = sys.argv[2].split(',') if len(sys.argv) > 2 else [l['id'] for l in V['lines'] if not os.path.exists(f"{out}/{l['id']}.wav")]
 def rec(l):
     kept, raw, wav = f"{reel}/voice/{l['id']}.mp3", f"{out}/{l['id']}.mp3", f"{out}/{l['id']}.wav"

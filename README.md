@@ -1,7 +1,14 @@
 # @vipulsingh_ai reels
 
-Hindi Instagram reels for new and small business owners in India.
+Hindi Instagram reels that train new and small business owners in India to sell more and grow their business, with entertaining stories.
 
-**Fresh start, 25 December 2026.** All earlier scripts, videos and tools were removed because the owner was not happy with the videos. The reels train people to sell more and grow their business with entertaining stories. `CLAUDE.md` has the topic and all rules, `topics.md` the checked topics, `plan-20.md` the plan, `viral/` one folder for each reel. `hero.png` is the approved face of the hero.
+- `CLAUDE.md`: status, topic and all rules, with a table of the other files
+- `making.md`: how a reel is made, ready parts, check list from mistakes
+- `plan-20.md`, `chaipter-study.md`, `characters.md`, `topics.md`: plan, study, cast and topics
+- `viral/`: one folder for each reel (script, texts, scenes, sound)
+- `parts/` and `look-test/`: the shared drawings, places, sounds and the film maker
+- `tools/`: checks and free YouTube numbers
+- `history.md`: older reels and decisions, and how to bring removed files back
+- `hero.png`: the approved face of the hero
 
-The old work can be brought back from Git, commit `76efc3b`.
+Finished videos are not kept here.

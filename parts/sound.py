@@ -54,3 +54,18 @@ def ping(): return put((0, bell(88, .7) * .5), (.09, bell(95, .9) * .45))       
 def slap(): return put((0, click(1500, .06, 60) * 1.1), (0, filt(noise(.12), 'low', 900) * env(.12, .001, 30) * .8))        # a photo or a paper lands
 def stamp(): return put((0, thud(64, .4) * 1.1), (0, clap() * 1.2), (.0, click(700, .09, 40)))
 def flutter(d=.35): t = T(d); return fade(filt(noise(d), 'band', [900, 5200]) * np.abs(np.sin(2 * np.pi * 17 * t)) ** 2 * (1 - t / d) * .35)
+# Written for reels 16 to 18, for every new reel: spring, old telephone, paper, up or down, wind, bite, firework, many people, truck, doorbell, door shuts, thunder, door chain, one step
+def boing(f=240): t = T(.35); return np.sin(2 * np.pi * np.cumsum(f * (1 + .4 * np.sin(2 * np.pi * 11 * t) * np.exp(-6 * t))) / SR) * np.exp(-9 * t) * .5
+def ringg(d=.9): t = T(d); return fade((np.sin(2 * np.pi * 1180 * t) + .7 * np.sin(2 * np.pi * 1480 * t)) * (.5 + .5 * np.sign(np.sin(2 * np.pi * 21 * t))) * .16, .01, .08)
+def paper_(d=.3): return flutter(d) * .9
+def slide(up=1, d=.5): t = T(d); f = 300 + 700 * (t / d if up else 1 - t / d); return fade(np.sin(2 * np.pi * np.cumsum(f) / SR) * .12, .03, .1)
+def wind(d): return fade(filt(noise(d), 'low', 420) * .5, .3, .5)
+def munch(): return put(*[(i * .13, click(900 - 90 * i, .06, 30)) for i in range(3)])
+def boom(): t = T(.9); return fade(np.random.randn(len(t)) * np.exp(-5 * t) * .16, .005, .3)
+def crowd_(d): t = T(d); return fade(filt(np.random.randn(len(t)), 'band', [500, 2400]) * .1 * (1 + .4 * np.sin(2 * np.pi * 3.1 * t)), .15, .5)
+def engine(d): t = T(d); return fade(filt(np.sign(np.sin(2 * np.pi * (46 + 8 * t / d) * t)) * .12 + np.random.randn(len(t)) * .02, 'low', 380), .2, .6)
+def ding(): return put((0, bell(88, 1.0) * .7), (.32, bell(84, 1.3) * .7))
+def slam(): return put((0, thud(62, .4) * 1.1), (0, clap() * .9), (.02, clunk() * .4))
+def thunder(d=1.3): t = T(d); return fade(filt(np.random.randn(len(t)), 'low', 260) * np.exp(-2.6 * t) * 1.1 + filt(np.random.randn(len(t)), 'band', [900, 5000]) * np.exp(-16 * t) * .4, .003, .3)
+def chain(): return put(*[(i * .045, bell(98 + (i * 5) % 7, .25) * .3) for i in range(7)])
+def step(): return click(500, .05, 60) * .6

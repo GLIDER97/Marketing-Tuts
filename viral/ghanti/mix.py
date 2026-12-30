@@ -4,23 +4,9 @@ W = 'work/ghanti'; J = json.load(open(W + '/time.json')); L = J['lines']; end = 
 V, F, M = Track(end), Track(end), Track(end)
 for k, l in L.items(): V.add(l['a'], read(f'{W}/voice/{k}.wav') * {'1': 1.12, '15': 1.12}.get(k, 1))
 s = F.add; B = Band(M, 100)
-def boing(f=240): t = T(.35); return np.sin(2 * np.pi * np.cumsum(f * (1 + .4 * np.sin(2 * np.pi * 11 * t) * np.exp(-6 * t))) / SR) * np.exp(-9 * t) * .5
-def ringg(d=.9): t = T(d); return fade((np.sin(2 * np.pi * 1180 * t) + .7 * np.sin(2 * np.pi * 1480 * t)) * (.5 + .5 * np.sign(np.sin(2 * np.pi * 21 * t))) * .16, .01, .08)
-def paper_(d=.3): return flutter(d) * .9
-def slide(up=1, d=.5): t = T(d); f = 300 + 700 * (t / d if up else 1 - t / d); return fade(np.sin(2 * np.pi * np.cumsum(f) / SR) * .12, .03, .1)
-def wind(d): return fade(filt(noise(d) if 'noise' in globals() else np.random.randn(int(d * SR)) * .3, 'low', 420) * .5, .3, .5)
 def dead(): t = T(.5); return fade(np.sign(np.sin(2 * np.pi * 440 * t)) * .05 * (np.sin(2 * np.pi * 4 * t) > 0), .01, .05)
-def munch(): return put(*[(i * .13, click(900 - 90 * i, .06, 30)) for i in range(3)])
-def boom(): t = T(.9); return fade(np.random.randn(len(t)) * np.exp(-5 * t) * .16, .005, .3)
-def crowd_(d): t = T(d); return fade(filt(np.random.randn(len(t)), 'band', [500, 2400]) * .1 * (1 + .4 * np.sin(2 * np.pi * 3.1 * t)), .15, .5)
 def heart(): return put((0, thud(52, .25)), (.16, thud(46, .3) * .8))
-def engine(d): t = T(d); return fade(filt(np.sign(np.sin(2 * np.pi * (46 + 8 * t / d) * t)) * .12 + np.random.randn(len(t)) * .02, 'low', 380), .2, .6)
 def buzz(d): t = T(d); return fade(np.sin(2 * np.pi * np.cumsum(190 + 30 * np.sin(2 * np.pi * 2.3 * t)) / SR) * .05 * (.6 + .4 * np.sin(2 * np.pi * 5 * t)), .1, .1)
-def ding(): return put((0, bell(88, 1.0) * .7), (.32, bell(84, 1.3) * .7))
-def slam(): return put((0, thud(62, .4) * 1.1), (0, clap() * .9), (.02, clunk() * .4))
-def thunder(d=1.3): t = T(d); return fade(filt(np.random.randn(len(t)), 'low', 260) * np.exp(-2.6 * t) * 1.1 + filt(np.random.randn(len(t)), 'band', [900, 5000]) * np.exp(-16 * t) * .4, .003, .3)
-def chain(): return put(*[(i * .045, bell(98 + (i * 5) % 7, .25) * .3) for i in range(7)])
-def step(): return click(500, .05, 60) * .6
 w = .02; s(w, ding(), .3); s(.7, whoosh(.2, 1800), .18); w = p('1', 1) - .06; s(w + .3, sparkle(90), .2); w = p('1', 2) - .06; [s(w + q, whoosh(.4, 1500), .16) for q in (.05, .38, .7)]; [s(w + q, thud(60, .3), .35) for q in (.55, .88, 1.2)]
 w = a('2') - .1; s(w + .05, slide(1, .25), .25); s(w + 1.2, ding(), .32); s(w + 1.28, slide(0, .2), .25); w = p('2', 1) - .06; s(w + .5, ding(), .35); s(w + .1, stamp(), .25); w = p('2', 1) + 1.12; [s(w + .1 + i * .13, slam(), .5 + .02 * i) for i in range(10)]
 w = a('3') - .1; s(w, buzz(.9), .8); s(w, whoosh(.25, 1500), .3); w = p('3', 1) - .06; s(w + .1, boing(260), .25); w = p('3', 1) + 1.32; [s(w + i * .45, pop(440 + 60 * i), .3) for i in range(3)]; s(w + .3, sparkle(84), .3)
