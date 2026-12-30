@@ -7,7 +7,7 @@ The owner: "i want you to create total 20new reels". **Status: approved by the o
 **Titles are working titles.** Every business, main person and storyteller is new.
 
 ## New plan for reels 17 to 25 (30 December 2026): business mysteries
-**Waits for the owner's yes.** The owner: "Rewrite the plan". It replaces the version of 28 December 2026 (in Git, commit `34529f9`). Why: `topics.md` (first section) and `chaipter-study.md`. Every title is a working title. View counts prove the topic, not our story.
+**Approved by the owner ("Approve the plan", 30 December 2026).** The owner: "Rewrite the plan". It replaces the version of 28 December 2026 (in Git, commit `34529f9`). Why: `topics.md` (first section) and `chaipter-study.md`. Every title is a working title. View counts prove the topic, not our story.
 
 **The mix for 18 to 25:** 4 about the price of service work, 2 customer mysteries, 2 clever business moves. AI is the helper: one short shot, the setup is in the text.
 
@@ -57,7 +57,7 @@ Everything else stays: TRAP, 80 seconds, spoken ending, fresh people, the owner'
 
 **The order:** each reel ends with the question of the next one, so they are posted in this order. Reel 17 already points to the wedding planner.
 **Kept for later, nothing deleted:** gardener ("लेकिन"), solar panels, locksmith, translator who reads the customer (28 December), mehendi artist, voice artist, and the finished scripts `viral/level/` and `viral/jaala/`.
-**After the owner's yes:** write scripts 18 to 21 new and show them. No voice and no drawing before the yes to the scripts.
+**Scripts 18 to 21 are written** (`viral/scripts-18-21.md`, folders `line`, `truck`, `ghadi`, `moza`) and wait for the owner's yes. The first sentences changed a little while writing. In reel 20 the watch runs too fast, it does not stop: that is what a real test with a phone showed. No voice and no drawing before the yes to the scripts.
 
 ## Older version of the plan
 Groups 1 and 2 and reel 16 are made or in work as written here. From reel 17 on the table above is the new proposal.

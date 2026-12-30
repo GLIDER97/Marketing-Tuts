@@ -1,0 +1,176 @@
+{
+ "title": "उसने 40 second के ₹700 क्यों लिए? ⌚",
+ "language": "hi",
+ "label": "40 second के ₹700?",
+ "lead": "Hook 1: the insult every fast worker knows, and the man who said it admits in the same breath that he was wrong.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The customer speaks",
+   "label": "40 second के ₹700?",
+   "say": "“चालीस second के सात सौ?” ये मैंने कहा था। और मैं ग़लत था।"
+  },
+  {
+   "shape": "The confession",
+   "label": "मैंने उसकी दुकान डुबाई",
+   "say": "मैंने एक वाक्य बोला, और उसकी दुकान ख़ाली हो गई।"
+  },
+  {
+   "shape": "The strange object",
+   "label": "घड़ी की दुकान में compass?",
+   "say": "घड़ी ठीक करने वाली ने compass क्यों निकाला?"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "गिरीश जी",
+   "say": "“चालीस second के *सात* *सौ*?” ये मैंने कहा था। मैं *ग़लत* था।",
+   "scene": "A red angry face right at the camera, a phone with a stopwatch in the hand: 00:40. On the counter a card: ₹700. Then the picture freezes, and he looks at himself, ashamed."
+  },
+  {
+   "id": "b2",
+   "who": "गिरीश जी",
+   "say": "पापा की घड़ी *तेज़* भागती थी। रोशनी ने छुई, और *ठीक*।",
+   "scene": "A tiny shop full of clocks. Roshni, a loupe on the forehead, slides the old watch over a small blue machine behind the counter, he cannot see it. Click, done."
+  },
+  {
+   "id": "b3",
+   "who": "गिरीश जी",
+   "say": "मैंने phone पर second *गिने* थे।",
+   "scene": "Seen from his side only: her back, her elbow, and big in front his phone that counts. He sees nothing else."
+  },
+  {
+   "id": "b4",
+   "who": "गिरीश जी",
+   "say": "यही phone, आख़िर में मुझसे *sorry* बुलवाएगा।",
+   "scene": "TEASE. The phone lies on the table, the old watch on top of it. For a blink a thin blue ring of light goes from one to the other."
+  },
+  {
+   "id": "b5",
+   "who": "गिरीश जी",
+   "say": "सौ रखे, और पूरे बाज़ार में बोला, “वो *लूटती* है!”",
+   "scene": "He slaps ₹100 on the counter. His words fly out as black birds and sit down on every shop sign of the street."
+  },
+  {
+   "id": "b6",
+   "who": "गिरीश जी",
+   "say": "पहले दो customer गए, फिर दस, फिर *किराया* रुका।",
+   "scene": "The clocks on her wall stop one after the other. Dust on the bell of the door. A paper on the shutter: किराया बाक़ी."
+  },
+  {
+   "id": "b7",
+   "who": "गिरीश जी",
+   "say": "इधर मेरी घड़ी फिर भागी। दफ़्तर में सब पर चिल्लाया, “*Late* हो!”",
+   "scene": "An empty office, the cleaner still mops. He stands on a chair and shouts at the whole team, who come in with the right time on the wall."
+  },
+  {
+   "id": "b8",
+   "who": "गिरीश जी",
+   "say": "सोचा, *ख़ुद* ठीक कर लूँ। चार घंटे लगे।",
+   "scene": "His kitchen table: kitchen knife, eyebrow tweezers, the stopwatch: 04:00:00. The watch lies open like a tiny city."
+  },
+  {
+   "id": "b9",
+   "who": "गिरीश जी",
+   "say": "फिर एक पेंच उड़ा, सीधा *दाल* में।",
+   "scene": "Slow motion: a screw as small as dust flies in a high arc through the lamp light. Plop. He looks into the bowl."
+  },
+  {
+   "id": "b10",
+   "who": "गिरीश जी",
+   "say": "दाल लेकर उसी के पास गया। उसने *compass* निकाला। क्यों?",
+   "scene": "REHOOK. He stands in her door with the bowl in both hands. She opens a drawer, puts a compass on the counter and turns it to him. Everything holds still."
+  },
+  {
+   "id": "b11",
+   "who": "रोशनी",
+   "say": "“देखिए, सुई घड़ी पर *रुकी*। इसमें *चुंबक* का असर है।”",
+   "scene": "For the first time the whole counter faces him: lamp, lens, watch. The red needle swings, trembles and stops at the watch."
+  },
+  {
+   "id": "b12",
+   "who": "गिरीश जी",
+   "say": "फिर सुई मेरे phone पर घूमी। घड़ी *उसी* पर रखता था।",
+   "scene": "The needle leaves the watch and turns slowly to his hand. The stopwatch still runs. His face falls."
+  },
+  {
+   "id": "b13",
+   "who": "रोशनी",
+   "say": "“थोड़ा और छेड़ते, तो spring *जाती*। दाम, सात सौ।”",
+   "scene": "Under the lens a spring thin as a breath. Her tweezers stop a hair before it. Only now she puts the card down: ₹700."
+  },
+  {
+   "id": "b14",
+   "who": "गिरीश जी",
+   "say": "मैंने *तेरह* सौ दिए। छह सौ, *पुराने* वाले।",
+   "scene": "He counts notes on the counter: 700, and then 600. The black birds come back and become a row of customers."
+  },
+  {
+   "id": "b15",
+   "who": "गिरीश जी",
+   "say": "इस बार पहले *दिखाया*, फिर ख़तरा बताया, *फिर* दाम।",
+   "scene": "ANSWER. Three small signs land on the counter one after the other: 1 क्या ख़राब है, 2 क्या ख़तरा है, 3 दाम."
+  },
+  {
+   "id": "b16",
+   "who": "गिरीश जी",
+   "say": "आपके तीन वाक्य, *Claude* लिख देगा।",
+   "scene": "One shot: the ready text for Claude on her bill block, two lines big enough to read, the rest runs down."
+  },
+  {
+   "id": "b17",
+   "who": "गिरीश जी",
+   "say": "इस बार भी *चालीस* second लगे। मैंने कहा, *sorry*।",
+   "scene": "The stopwatch: 00:40. He turns the phone over, far away from the watch. She pushes the bowl of dal to him, the screw shines on the spoon."
+  },
+  {
+   "id": "b18",
+   "who": "गिरीश जी",
+   "say": "पूरा setup नीचे लिखा है। जिसका काम *जल्दी* होता है, उसे भेजिए।",
+   "scene": "All clocks on the wall run again and show the same time. Name: @vipulsingh_ai."
+  },
+  {
+   "id": "b19",
+   "who": "गिरीश जी",
+   "say": "अगली reel में, उसने दो मोहर *मुफ़्त* क्यों दीं?",
+   "scene": "PUSH. A stamp comes down on his bill, twice, bang bang. Beside it hangs one lonely sock on a clothes peg."
+  },
+  {
+   "id": "b20",
+   "who": "गिरीश जी",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The compass needle swings around and stops at the follow button."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "A watch laid on the back of a phone ran about 75 seconds a day too fast, it did not stop, and a demagnetizer brought it back",
+   "where": "https://cincinnatiwatch.com/blogs/news/what-does-magsafe-charging-mean-for-mechanical-watch-lovers, one watchmaker, search summary, 2026-12-30"
+  },
+  {
+   "claim": "A compass needle points to a magnetized watch; the demagnetizer is a small device",
+   "where": "https://teddybaldassarre.com/blogs/watches/how-to-demagnetize-a-watch, search summary, 2026-12-30"
+  },
+  {
+   "claim": "Showing the work raises the felt value: five experiments with websites, not with craftsmen. Not said in the reel",
+   "where": "https://pubsonline.informs.org/doi/fpi/10.1287/mnsc.1110.1376"
+  },
+  {
+   "claim": "₹700 and 40 seconds",
+   "where": "our example in a made-up story"
+  }
+ ],
+ "cast": [
+  {
+   "name": "गिरीश जी",
+   "look": "new, tells the story and stands against her: about 48, red face, pencil moustache, short sleeves with a tie, phone in a belt pouch, times everything"
+  },
+  {
+   "name": "रोशनी",
+   "look": "new, watch repair: about 25, loupe on the forehead, two long earrings like clock hands, sleeves rolled up, very calm"
+  }
+ ]
+}

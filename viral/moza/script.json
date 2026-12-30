@@ -1,0 +1,170 @@
+{
+ "title": "उसने 2 मोहर मुफ़्त में क्यों दीं? 🤨",
+ "language": "hi",
+ "label": "₹10 सस्ता, फिर भी ख़ाली",
+ "lead": "Hook 1: cheaper and still empty. It goes against what every shop owner believes.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The contradiction",
+   "label": "₹10 सस्ता, फिर भी ख़ाली",
+   "say": "सामने वाली laundry दस रुपये सस्ती। फिर भी line पम्मी जी के यहाँ।"
+  },
+  {
+   "shape": "The object truth",
+   "label": "मेरा दूसरा खो गया",
+   "say": "मैं वो मोज़ा हूँ, जिसका दूसरा खो गया।"
+  },
+  {
+   "shape": "The rival speaks",
+   "label": "दुकान समेट ले!",
+   "say": "“दस रुपये सस्ता! पम्मी, दुकान समेट ले!”"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "मोज़ा",
+   "say": "सामने वाली laundry *दस* रुपये सस्ती। फिर भी line पम्मी जी के यहाँ।",
+   "scene": "A street with two laundries. Left a glittering sign: ₹140, empty, a man yawns. Right an old sign: ₹150, a line around the corner."
+  },
+  {
+   "id": "b2",
+   "who": "मोज़ा",
+   "say": "मैं मोज़ा हूँ। मेरा *दूसरा* खो गया है।",
+   "scene": "On a peg above the counter one striped sock, a button as an eye, a hole as the mouth. Next to it an empty peg."
+  },
+  {
+   "id": "b3",
+   "who": "मोज़ा",
+   "say": "उसे *वही* वापस लाएगा, जो पम्मी जी को हराना चाहता था।",
+   "scene": "TEASE. Across the street, out of the pocket of the yawning man, a striped toe looks out. He pushes it back."
+  },
+  {
+   "id": "b4",
+   "who": "चमकू भाई",
+   "say": "“दस रुपये *सस्ता*! पम्मी, दुकान *समेट* ले!”",
+   "scene": "Time runs back: his opening day, balloons, a loudspeaker, his voice blows her clothes line over."
+  },
+  {
+   "id": "b5",
+   "who": "मोज़ा",
+   "say": "पहले hostel वाले उधर गए, फिर parlour, फिर पूरी *गली*।",
+   "scene": "Three groups cross the street with their bundles, each time more. Her door bell swings slower, then it stops."
+  },
+  {
+   "id": "b6",
+   "who": "मोज़ा",
+   "say": "उस रात, पम्मी जी मुझे *फेंकने* लगीं।",
+   "scene": "One bulb. The iron is cold. She takes the sock from the peg and holds it over the bin."
+  },
+  {
+   "id": "b7",
+   "who": "मोज़ा",
+   "say": "फिर रुकीं। “*अधूरी* जोड़ी छोड़ी नहीं जाती।” और *idea* आ गया।",
+   "scene": "Her hand stops in the air. She looks at the empty peg, then at a stamp on the counter. The bulb grows bright."
+  },
+  {
+   "id": "b8",
+   "who": "मोज़ा",
+   "say": "एक card। दस *मोहर* पर, एक धुलाई free।",
+   "scene": "A card with ten round boxes falls on the counter, big. The iron steams up again like a train."
+  },
+  {
+   "id": "b9",
+   "who": "मोज़ा",
+   "say": "पर दो मोहर पहले ही *मुफ़्त* लगा दीं। *क्यों*?",
+   "scene": "REHOOK. Bang, bang. Two pink stamps on a new card, before anybody has paid. The sock nearly falls from the peg. Everything holds still."
+  },
+  {
+   "id": "b10",
+   "who": "मोज़ा",
+   "say": "चमकू भाई ने भी card निकाला। *आठ* मोहर, शुरुआत *ज़ीरो* से।",
+   "scene": "His card, gold and shining, eight boxes, all empty. Both cards side by side."
+  },
+  {
+   "id": "b11",
+   "who": "मोज़ा",
+   "say": "दोनों में बाक़ी थीं *आठ*। फिर भी लोग यहीं लौटे।",
+   "scene": "A finger counts on both cards at the same time: 8 and 8. The gold cards become paper boats in the rain, the pink ones stand on fridges."
+  },
+  {
+   "id": "b12",
+   "who": "मोज़ा",
+   "say": "क्योंकि उनका card ख़ाली था। हमारा, *शुरू* हो चुका था।",
+   "scene": "ANSWER. Empty card: a road that begins in fog. Her card: the same road, two steps are already walked, footprints shine."
+  },
+  {
+   "id": "b13",
+   "who": "मोज़ा",
+   "say": "आपके card का हिसाब, *Claude* लगा देगा।",
+   "scene": "One shot: the ready text for Claude on a laundry bill, two lines big enough to read. Below: हर बार ₹10 कम = ₹80. Card = ₹60."
+  },
+  {
+   "id": "b14",
+   "who": "मोज़ा",
+   "say": "फिर एक शाम चमकू भाई आए। हाथ में, मेरा *दूसरा*!",
+   "scene": "The door bell. He stands in the rain without the loudspeaker. From his fist hangs the second striped sock. Violins, the button eye fills with water."
+  },
+  {
+   "id": "b15",
+   "who": "चमकू भाई",
+   "say": "“ये लो। वो *दो* मोहर वाली बात, मुझे भी *सिखा* दो।”",
+   "scene": "He puts the sock on the counter and looks at his shoes. She lifts one eyebrow and reaches under the counter."
+  },
+  {
+   "id": "b16",
+   "who": "मोज़ा",
+   "say": "पम्मी जी ने उन्हें card दिया। दो मोहर, *पहले* से लगी थीं।",
+   "scene": "She pushes a card to him with one finger. Two pink stamps. Above them two socks hang close together and swing."
+  },
+  {
+   "id": "b17",
+   "who": "मोज़ा",
+   "say": "पूरा setup नीचे लिखा है। जिसके customer *लौटते* नहीं, उसे भेजिए।",
+   "scene": "Both socks, two pegs, morning sun through the steam. Name: @vipulsingh_ai."
+  },
+  {
+   "id": "b18",
+   "who": "मोज़ा",
+   "say": "अगली reel में, उसकी किताब free में *किसने* लिखी?",
+   "scene": "PUSH. Out of a washing machine comes a wet book. It opens, every page has another handwriting."
+  },
+  {
+   "id": "b19",
+   "who": "मोज़ा",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "A stamp falls on the follow button: it is stamp number three."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "People who got a head start of two stamps finished the card more often, although both groups needed eight more: one field study with 300 cards, no repeat found. No numbers in the reel",
+   "where": "https://ideas.repec.org/a/oup/jconrs/v32y2006i4p504-512.html, read as summary, 2026-12-30"
+  },
+  {
+   "claim": "₹80 against ₹60",
+   "where": "calculated in tool-test.md from our example: price ₹150, own cost ₹60"
+  },
+  {
+   "claim": "₹140, ₹150, ten stamps",
+   "where": "our example in a made-up story"
+  }
+ ],
+ "cast": [
+  {
+   "name": "मोज़ा",
+   "look": "new, tells the story: one striped sock, red and cream, a button as an eye, a hole as the mouth, hangs on a peg"
+  },
+  {
+   "name": "पम्मी जी",
+   "look": "new, laundry: about 45, sleeves rolled up, pegs in the hair like clips, a measuring look over the glasses, pink stamp on a string"
+  },
+  {
+   "name": "चमकू भाई",
+   "look": "new, the one who stands against her: about 35, everything shines, silver shirt, hair gel, small loudspeaker on the belt"
+  }
+ ]
+}

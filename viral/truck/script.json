@@ -1,0 +1,172 @@
+{
+ "title": "ख़ाली truck से उसने पैसे कैसे कमाए? 🚚",
+ "language": "hi",
+ "label": "जाते भरा, लौटते ख़ाली",
+ "lead": "Hook 1: one picture that everybody has seen on the road, and the money in it hurts at once.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The contradiction",
+   "label": "जाते भरा, लौटते ख़ाली",
+   "say": "जाते समय भरा, लौटते समय ख़ाली। और diesel, दोनों बार पूरा।"
+  },
+  {
+   "shape": "The customer speaks",
+   "label": "आधे में चलो, वरना…",
+   "say": "“आधे दाम में चलो, वरना ख़ाली ही लौटोगे!”"
+  },
+  {
+   "shape": "The strange detail",
+   "label": "कबाड़ी tyre गिन रहा था",
+   "say": "एक कबाड़ी मेरे tyre गिन रहा था, और मैं अभी ज़िंदा था।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "truck",
+   "say": "जाते समय भरा, लौटते समय *ख़ाली*। और diesel, दोनों बार *पूरा*।",
+   "scene": "Split picture: above a painted truck packed to the roof, below the same truck empty, one onion rolls through it. Two fuel pumps count the same: ₹4,800, ₹4,800."
+  },
+  {
+   "id": "b2",
+   "who": "truck",
+   "say": "मैं बंटी का truck हूँ। मेरी पीठ पर लिखा है, *फिर* *मिलेंगे*।",
+   "scene": "The headlights blink, the bumper is a grin with a lemon and chillies. Then the camera flies around to the back: fat painted letters."
+  },
+  {
+   "id": "b3",
+   "who": "truck",
+   "say": "यही पीठ, आख़िर में उसे पैसे *कमाकर* देगी।",
+   "scene": "TEASE. Under the words is empty blue paint. For a blink golden letters shine there, too fast to read."
+  },
+  {
+   "id": "b4",
+   "who": "वर्मा जी",
+   "say": "“घर का सामान है, *आधे* में चलो। वरना ख़ाली ही लौटोगे!”",
+   "scene": "A man with a file and a tiny umbrella bends into the window. Bunty's price list: ₹18,000. He holds up nine fingers and laughs."
+  },
+  {
+   "id": "b5",
+   "who": "truck",
+   "say": "बंटी ने मना किया, और सच में *ख़ाली* लौटा।",
+   "scene": "A long night road from above, one pair of small lights. Inside the empty box his whistle has an echo."
+  },
+  {
+   "id": "b6",
+   "who": "truck",
+   "say": "पहले महीने किराया रुका। दूसरे महीने, helper *गया*।",
+   "scene": "A lock on the office door. The seat next to him is empty, on it only a folded towel."
+  },
+  {
+   "id": "b7",
+   "who": "truck",
+   "say": "तीसरे महीने, एक कबाड़ी मेरे tyre *गिन* रहा था।",
+   "scene": "A thin man with chalk writes numbers on the tyres: 1, 2, 3. The headlights look down at him in panic, one drop falls from the radiator."
+  },
+  {
+   "id": "b8",
+   "who": "truck",
+   "say": "फिर एक लड़की मिली, *पलंग* के साथ। वो क्या बोली?",
+   "scene": "REHOOK. Evening road. A girl sits on a bed at the roadside, with a lamp, a bucket and a cat in a basket. The brakes squeak, everything holds still."
+  },
+  {
+   "id": "b9",
+   "who": "सना",
+   "say": "“पैसे कम हैं भैया। पर मुझे कोई *जल्दी* नहीं।”",
+   "scene": "She says it easily and swings her feet from the bed. The cat yawns."
+  },
+  {
+   "id": "b10",
+   "who": "truck",
+   "say": "यानी ये मेरे *लौटने* का इंतज़ार कर सकती है!",
+   "scene": "A light goes on in the cabin. On the windscreen the way back is drawn as a golden line, right past her bed."
+  },
+  {
+   "id": "b11",
+   "who": "truck",
+   "say": "उसने मेरी पीठ पर लिखा, “लौटते समय *आधा* दाम। तारीख़ *मेरी*।”",
+   "scene": "Bunty on a paint bucket with a torch in his mouth, brush in the empty blue paint. Now the golden letters stay. It tickles, the mud flaps wag."
+  },
+  {
+   "id": "b12",
+   "who": "truck",
+   "say": "अब मैं *दोनों* तरफ़ भरा हूँ। इसे कहते हैं, *ख़ाली* *समय* बेचना।",
+   "scene": "ANSWER. Bed, lamp, fridge, a piano, all fly in. Then an empty barber chair, an empty classroom, an empty table, on each lands the same small sign: दोपहर, आधा दाम."
+  },
+  {
+   "id": "b13",
+   "who": "truck",
+   "say": "आपका कौन सा घंटा ख़ाली है? *Claude* से पूछिए।",
+   "scene": "One shot: the ready text for Claude on a road sign, two lines big enough to read, the rest runs down."
+  },
+  {
+   "id": "b14",
+   "who": "वर्मा जी, बंटी",
+   "say": "“अरे, आधे वाला! पर *कल* चाहिए।” “कल चाहिए, तो *पूरा* दाम।”",
+   "scene": "At a red light a small car stops behind the truck, the tiny umbrella comes out. Mirror of the first scene, now Bunty leans relaxed on the door and points to the second line: तारीख़ मेरी."
+  },
+  {
+   "id": "b15",
+   "who": "truck",
+   "say": "और वर्मा जी ने *पूरा* दिया। मेरी पीठ ने कहा था ना, *फिर* *मिलेंगे*!",
+   "scene": "Nine fingers, then nine more. ₹18,000 on the bonnet. The scrap man wipes his chalk numbers off. The painted letters shine in the sun."
+  },
+  {
+   "id": "b16",
+   "who": "truck",
+   "say": "पूरा setup नीचे लिखा है। जिसकी दोपहर *ख़ाली* जाती है, उसे भेजिए।",
+   "scene": "A shop in the afternoon, the owner asleep on the counter, a road sign falls in front of him. Name: @vipulsingh_ai."
+  },
+  {
+   "id": "b17",
+   "who": "truck",
+   "say": "अगली reel में, उसने चालीस second के *सात* *सौ* क्यों लिए?",
+   "scene": "PUSH. On the dashboard a small round clock. The camera dives into it, behind the glass a big eye with a magnifier looks back."
+  },
+  {
+   "id": "b18",
+   "who": "truck",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "He blinks right, turns off, and the follow button swings from the bumper like a lemon."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "A truck that comes back empty still costs money: common in India, exact numbers differ, so none is named",
+   "where": "https://www.clickpost.ai/blog/logistics-cost-statistics-india (secondary)"
+  },
+  {
+   "claim": "Movers give a lower price for a flexible date (one mover blog says 15-20%, not checked)",
+   "where": "https://www.rehousingpackers.in/blog/reduce-luggage-delivery-fees-guide, search summary, 2026-12-30"
+  },
+  {
+   "claim": "₹18,000, half price, ₹4,800 diesel",
+   "where": "our example in a made-up story. The text shows how to find your own lowest price"
+  },
+  {
+   "claim": "Used household goods need no e-way bill, other goods above ₹50,000 normally do. Only for the text, check again before posting",
+   "where": "https://www.taxmann.com/post/blog/e-way-bill-rules, search summary, 2026-12-30"
+  }
+ ],
+ "cast": [
+  {
+   "name": "बंटी का truck",
+   "look": "new, tells the story: old orange and blue truck, headlights as eyes, bumper as mouth, lemon and chillies, black tassels, painted back"
+  },
+  {
+   "name": "बंटी",
+   "look": "new, packers and movers: about 27, strong arms, checked gamcha on the shoulder, tape rolls on the wrist like bangles, always whistles"
+  },
+  {
+   "name": "वर्मा जी",
+   "look": "new, the one who stands against him: about 50, thin, tiny umbrella in every weather, a file under the arm, counts on the fingers"
+  },
+  {
+   "name": "सना",
+   "look": "new, helper: student with short curly hair, sits on her bed at the roadside, a cat in a basket"
+  }
+ ]
+}
