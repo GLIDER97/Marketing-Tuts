@@ -7,19 +7,19 @@ The owner: "i want you to create total 20new reels". **Status: approved by the o
 **Titles are working titles.** Every business, main person and storyteller is new.
 
 ## New plan for reels 17 to 25 (30 December 2026): business mysteries
-**Approved by the owner ("Approve the plan", 30 December 2026).** The owner: "Rewrite the plan". It replaces the version of 28 December 2026 (in Git, commit `34529f9`). Why: `topics.md` (first section) and `chaipter-study.md`. Every title is a working title. View counts prove the topic, not our story.
+**Approved by the owner ("Approve the plan", 30 December 2026).** The owner: "Rewrite the plan". It replaces the version of 28 December 2026 ("Approve the new plan", in Git, commit `9fc79c8`). Why: `topics.md` (first section) and `chaipter-study.md`. Every title is a working title. View counts prove the topic, not our story.
 
 **The mix for 18 to 25:** 4 about the price of service work, 2 customer mysteries, 2 clever business moves. AI is the helper: one short shot, the setup is in the text.
 
 | Reel | Kind | Business, person | Who tells the story | Working title | What people learn to do | Proof of the topic |
 |---|---|---|---|---|---|---|
-| 17 | customer | Insurance, महेश जी | the eye in the door | उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪 | Ask what really happened, name your product last | Chaipter's viewers ask for this work. **Script is ready, no change** |
-| 18 | price | Wedding planner, आलिया | the line that is missing in the contract | शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵 | Take an advance before you spend your own money | 114,764 (13x) https://youtube.com/shorts/zBmwrkZxAA4. A script is there, but **it must be written again:** 6 of its 17 lines explain the tool, and the customer never speaks |
+| 17 | customer | Insurance, महेश जी | the eye in the door | उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪 | Ask what really happened, name your product last | Chaipter's viewers ask for this work. **Script is there, but line 6 must be written again:** Claude gives him the answer, and the hero must find it himself |
+| 18 | price | Wedding planner, आलिया | the line that is missing in the contract | शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵 | Take an advance before you spend your own money | 114,764 (13x) https://youtube.com/shorts/zBmwrkZxAA4. **Made and sent** |
 | 19 | clever move | Packers and movers, बंटी | the old truck | ख़ाली truck से उसने पैसे कैसे कमाए? 🚚 | Sell what is going empty anyway: the way back, the empty hours | 14,213,006 (53x) https://youtube.com/shorts/cMOtk7qyRCc, 1,386,815 (11x) https://youtube.com/shorts/TODqEHXp-BU |
 | 20 | price | Watch repair, रोशनी | **a person:** the angry customer who paid | उसने 40 second के ₹700 क्यों लिए? ⌚ | Show the broken part, the work and the risk before you say the price | 1,378,592 (7x) https://youtube.com/shorts/OLRn3pcoMB0 |
 | 21 | clever move | Laundry, पम्मी जी | a sock that lost its partner | उसने 2 मोहर मुफ़्त में क्यों दीं? 🤨 | A small head start brings the customer back | 269,798 (5x) https://youtube.com/shorts/4CmDBYHvy4c |
 | 22 | price | Translator, मीरा | the book | उसकी किताब free में किसने लिखी? 😳 | A free test is small, everything more is paid | 775,713 (4x) https://youtube.com/shorts/FQ29-YQzr5s |
-| 23 | customer | Property dealer, राजन | the lift | उसने एक ही customer को 47 घर क्यों दिखाए? 😵 | Ask the deciding question first, show three, know when to stop | **Weak:** many choices got only 0.8x at Chaipter. Strong only in life stories |
+| 23 | customer | Property dealer, राजन | the lift | उसने एक ही customer को 47 घर क्यों दिखाए? 😵 | Ask the deciding question first, show three, know when to stop | **Weak:** many choices got only 0.8x at Chaipter. Strong only in life stories. An older script is in `viral/lift/`, it needs the rules of 30 December |
 | 24 | price | Pet groomer, new person | **a person:** the expensive groomer across the street | ₹50 में भी कोई क्यों नहीं आया? 🐶 | A very low price raises doubt: show proof and what is included | 648,924 (3x) https://youtube.com/shorts/ANkgFzeGEVE, 1,452,701 (4x) https://youtube.com/shorts/6-Q5GyHit-U |
 | 25 | customer | Yoga teacher, अमन | **a person:** one of the 60 who only came for free | Free में 60 लोग, फिर ज़ीरो क्यों? 😳 | A small paid start with a clear result, not endless free classes | 114,284 (12x) https://youtube.com/shorts/gYj9tpzpH8M |
 

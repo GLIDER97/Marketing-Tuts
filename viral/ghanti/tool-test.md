@@ -16,6 +16,8 @@
 
 **Do not ask:** "कल को कुछ हो गया तो?" (imagined), "Budget कितना है?" as the first question, "ये तो बहुत महँगा पड़ा होगा ना?" (the answer is already in the question), two questions in one.
 
+**Since 29 December 2026 the selling skill is the hero:** Consultative Selling ("पहले पूछो, फिर बेचो"). This tool is only the helper, with one advice line and one line with its name.
+
 **What the skill really says, and the line in the reel**
 - "Past-specific over hypothetical ... Answers about real events are data; answers about imagined ones are politeness": बीता हुआ सच पूछो
 - "the product enters only after the gap is established": policy का नाम सबसे आख़िर में

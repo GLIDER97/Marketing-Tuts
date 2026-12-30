@@ -1,0 +1,172 @@
+{
+ "title": "उसने एक ही customer को 47 घर क्यों दिखाए? 😵",
+ "language": "hi",
+ "label": "बस एक और दिखा दो…",
+ "lead": "Hook 1: everybody knows a customer who never decides. The number 47 makes you laugh, and he is far too fresh for flat 47: a small clue.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "Instant recognition",
+   "label": "बस एक और दिखा दो…",
+   "say": "सैंतालीसवाँ घर। और साहब बोले, “बस एक और दिखा दो।”"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "वो हाँ भी नहीं, ना भी नहीं",
+   "say": "जो customer कभी हाँ नहीं बोलता, उसे हम छोड़ क्यों नहीं पाते?"
+  },
+  {
+   "shape": "The object truth",
+   "label": "47 बार ऊपर, 47 बार नीचे",
+   "say": "मैं लिफ़्ट हूँ। इन दोनों को मैं सैंतालीस बार ऊपर ले जा चुकी हूँ।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "लिफ़्ट, साहब",
+   "say": "सैंतालीसवाँ घर। और साहब बोले, “बस एक और *दिखा* *दो*।”",
+   "scene": "An empty flat in hard sun. Rajan slides down the wall, his huge ring of keys pulls his trousers down. The customer, fresh as a flower, holds up one finger. We see him only down to the chest, at the lower edge something white shines. A counter jumps to 47."
+  },
+  {
+   "id": "b2",
+   "who": "लिफ़्ट",
+   "say": "मैं *लिफ़्ट* हूँ, आठ महीने से दोनों को ढो रही हूँ।",
+   "scene": "The steel doors open like a tired mouth, the floor numbers above are the eyes. Seen from inside: two heads, first in the summer sun, then in rain, then with scarves, always the same two."
+  },
+  {
+   "id": "b3",
+   "who": "लिफ़्ट",
+   "say": "पर आज एक *सवाल* हम तीनों को आज़ाद करेगा।",
+   "scene": "TEASE. In the dark shaft a single small paper sinks down, glowing, with writing we cannot read. The rope of the lift, thin as a thread, holds for one more second."
+  },
+  {
+   "id": "b4",
+   "who": "लिफ़्ट",
+   "say": "कभी धूप कम। कभी सामने वाला कुत्ता *घूरता* है।",
+   "scene": "Doors open, doors shut, new flat each time. The customer shades his eyes in blazing sun. On the balcony opposite a tiny dog stares without blinking."
+  },
+  {
+   "id": "b5",
+   "who": "लिफ़्ट, राजन",
+   "say": "मैंने पूछा, छोड़ते क्यों नहीं? “आठ महीने दिए हैं, *कैसे* छोड़ूँ?”",
+   "scene": "Rajan leans his head on the mirror of the lift. Eight calendar pages stick to his back like stones, he can hardly stand up."
+  },
+  {
+   "id": "b6",
+   "who": "लिफ़्ट",
+   "say": "इसी बीच तीन असली customer *सीढ़ियों* से निकल गए।",
+   "scene": "The lift is busy again, the doors shut in front of a family with a purse in the hand. They look at their watch and walk down the stairs, out into the light, one, two, three."
+  },
+  {
+   "id": "b7",
+   "who": "लिफ़्ट",
+   "say": "फिर Claude AI की एक free *skill* बोली, अगले क़दम की *तारीख़* ही नहीं है।",
+   "scene": "Night. He sits on the floor of the parked lift, feet in a bucket, the phone lights his face. Messages rush through the lift like wind and stop on an empty calendar. One page, marker on \"its absence is the earliest stall warning\". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b8",
+   "who": "लिफ़्ट",
+   "say": "अब वो सवाल पूछना था, जिससे साहब *भाग* भी सकते थे।",
+   "scene": "REHOOK. The glowing paper from the start lands in his hand. He reads it, swallows. The lift lamp flickers. Next to him stands the customer and hums."
+  },
+  {
+   "id": "b9",
+   "who": "राजन",
+   "say": "“ये घर पसंद आए, तो booking किस *तारीख़* को करेंगे?”",
+   "scene": "Morning, the 48th ride. He says it softly, looks him in the eyes, and closes his mouth. The key ring stops ringing."
+  },
+  {
+   "id": "b10",
+   "who": "लिफ़्ट",
+   "say": "मैं बीच में ही *अटक* गई। सब चुप।",
+   "scene": "The number display shows 5, 6, 5, 6. From above: the small box hangs in the dark, one drop of sweat falls, plop."
+  },
+  {
+   "id": "b11",
+   "who": "साहब",
+   "say": "“Booking? मैं तो *टहलने* आता हूँ। Doctor ने बोला है!”",
+   "scene": "He stretches one leg on the rail of the lift, very happy. Only now the camera shows him from head to foot: tracksuit, white sports shoes, water bottle, a step counter with a huge number."
+  },
+  {
+   "id": "b12",
+   "who": "लिफ़्ट",
+   "say": "नया नियम। तारीख़ नहीं, तो नया घर भी *नहीं*।",
+   "scene": "He takes the giant ring from his belt and hangs it on a nail in the lift. He stands up straight, ten centimetres taller. One single key stays in his hand."
+  },
+  {
+   "id": "b13",
+   "who": "लिफ़्ट",
+   "say": "जो डूब गया, उसके पीछे और *डुबाना*। नाम है, *Sunk* *Cost*।",
+   "scene": "ANSWER. Back for a moment: Rajan stands on the edge of a well and throws key after key after a key that already fell in. The big name stands on the wall of the well. He opens his hand and steps back."
+  },
+  {
+   "id": "b14",
+   "who": "लिफ़्ट",
+   "say": "Helper है, *Deal* *Red* *Flags*, GitHub पर free।",
+   "scene": "Real GitHub page, the black bar goes up like a lift door, big name, yellow marker."
+  },
+  {
+   "id": "b15",
+   "who": "लिफ़्ट",
+   "say": "साहब अब भी आते हैं। राजन उन्हें *सीढ़ियाँ* दिखाता है।",
+   "scene": "The customer runs up the stairs, happy, with his bottle. Next to him the lift goes up, light as a feather, with the family from before, and Rajan holds out one single key."
+  },
+  {
+   "id": "b16",
+   "who": "लिफ़्ट",
+   "say": "पूरा setup नीचे लिखा है। जो ग़लत customer के पीछे *भाग* रहा है, उसे भेजिए।",
+   "scene": "The lift doors close, on them a sign: OUT OF SERVICE, on holiday. Name: @vipulsingh_ai."
+  },
+  {
+   "id": "b17",
+   "who": "लिफ़्ट",
+   "say": "अगली reel में, उसने दो मोहर *मुफ़्त* में क्यों दीं?",
+   "scene": "PUSH. The doors open one hand wide. On the floor of the lift lies one single striped sock. A rubber stamp comes down next to it: thump, thump."
+  },
+  {
+   "id": "b18",
+   "who": "लिफ़्ट",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The button panel of the lift: the button with FOLLOW lights up, a finger presses it, ding."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Sunk cost effect: 98 measured effects together support it (Roth, Robbert and Straus 2014)",
+   "where": "https://link.springer.com/article/10.1007/s40685-014-0014-8 (summary), read 2026-12-28"
+  },
+  {
+   "claim": "\"No agreed next step with a date\": its absence is the earliest stall warning; ask \"What is the next dated step?\"",
+   "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/deal-red-flags/references/red-flag-catalog.md (Process), read 2026-12-28"
+  },
+  {
+   "claim": "For sales to private people the process check is one question: is there an agreed, dated next step?",
+   "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/deal-red-flags/SKILL.md (B2B and B2C), read 2026-12-28"
+  },
+  {
+   "claim": "One named flag decides about letting go, never the number of flags; one silence is no proof",
+   "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/deal-red-flags/SKILL.md (Response order, Failure modes), read 2026-12-28"
+  },
+  {
+   "claim": "MIT licence",
+   "where": "https://github.com/mbfinotti/sales-skills, read 2026-12-28"
+  }
+ ],
+ "cast": [
+  {
+   "name": "लिफ़्ट",
+   "look": "new, tells the story: an old steel lift, the two doors are the mouth, the round floor lamps above are the eyes, the call button a small nose"
+  },
+  {
+   "name": "राजन",
+   "look": "new, property dealer: about 38, tall and thin, wavy hair wet from sweat, sky blue short shirt, a small towel around the neck, a ring with 47 keys at the belt, worn-out sandals"
+  },
+  {
+   "name": "साहब",
+   "look": "new, helper, the customer who never decides: about 65, round belly, red tracksuit, white sports shoes, sun cap, water bottle, always one finger up"
+  }
+ ]
+}

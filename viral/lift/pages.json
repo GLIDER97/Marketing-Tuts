@@ -1,0 +1,29 @@
+{
+ "step": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/deal-red-flags/references/red-flag-catalog.md",
+  "width": 372,
+  "from": "No agreed next step with a date",
+  "to": "what does it accomplish",
+  "mark": [
+   "its absence is the earliest stall warning"
+  ]
+ },
+ "b2c": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/deal-red-flags/SKILL.md",
+  "width": 372,
+  "from": "Procurement, security, and legal review",
+  "to": "agreed, dated next step",
+  "mark": [
+   "is there an agreed, dated next step?"
+  ]
+ },
+ "name": {
+  "url": "https://github.com/mbfinotti/sales-skills/blob/main/skills/deal-red-flags/SKILL.md",
+  "width": 372,
+  "from": "Deal Red Flags",
+  "to": "evidence behind each one",
+  "mark": [
+   "Deal Red Flags"
+  ]
+ }
+}

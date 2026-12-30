@@ -1,0 +1,166 @@
+{
+ "title": "उसने 2 मोहर मुफ़्त में क्यों दीं? 🤨",
+ "language": "hi",
+ "label": "मैं यहीं छूट गया…",
+ "lead": "Hook 1: everybody has lost one sock. It is a small sad love story in one line, and the stamp has not even come yet.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "Instant recognition",
+   "label": "मैं यहीं छूट गया…",
+   "say": "मेरा जोड़ीदार घर चला गया, और मैं laundry में छूट गया।"
+  },
+  {
+   "shape": "The real-life why",
+   "label": "अच्छा काम, फिर भी ग़ायब",
+   "say": "काम अच्छा, दाम ठीक। फिर भी customer दूसरी बार क्यों नहीं आता?"
+  },
+  {
+   "shape": "The number",
+   "label": "8 से 10 किए, फिर भी…",
+   "say": "उन्होंने card में आठ की जगह दस ख़ाने बनाए, और लोग लौटने लगे।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "मोज़ा",
+   "say": "मेरा जोड़ीदार घर चला गया, और मैं laundry में *छूट* गया।",
+   "scene": "Slow, like the last scene at a train station: a blue bag drives away on a scooter, one striped sock waves out of it. On the counter the other one, alone, a button eye full of water."
+  },
+  {
+   "id": "b2",
+   "who": "मोज़ा",
+   "say": "मैं *मोज़ा* हूँ। यहाँ customer एक बार आते हैं, फिर कभी नहीं।",
+   "scene": "He hangs on a line between twenty other lonely socks, like a waiting room. The shop door swings, outside only backs that walk away."
+  },
+  {
+   "id": "b3",
+   "who": "मोज़ा",
+   "say": "पर एक छोटी सी *मोहर*, मेरे मालिक को वापस लाएगी।",
+   "scene": "TEASE. A wooden stamp stands on the shelf in one ray of light, dust dances. It rocks by itself, once. The sock looks up."
+  },
+  {
+   "id": "b4",
+   "who": "मोज़ा",
+   "say": "पम्मी जी ने card भी छपवाया। आठ धुलाई, नौवीं *free*।",
+   "scene": "Pammi ji, clothes pegs in the hair, deals cards like a champion. Close: a card with eight empty circles, white and cold."
+  },
+  {
+   "id": "b5",
+   "who": "मोज़ा",
+   "say": "लोगों ने card लिया, और उससे *दाँत* साफ़ किए।",
+   "scene": "A man cleans his teeth with the corner of the card. One is under a wobbling table leg, one is a paper boat in the gutter."
+  },
+  {
+   "id": "b6",
+   "who": "मोज़ा",
+   "say": "फिर Claude AI की एक free *skill* बोली, मंज़िल *पास* दिखे, तो इंसान तेज़ चलता है।",
+   "scene": "Night, steam, the phone lights her face, the socks lean in to read. In the steam a tired walker sees a warm door close in front of him, his legs start to run. One page, marker on \"People accelerate effort as they approach a goal\". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+  },
+  {
+   "id": "b7",
+   "who": "मोज़ा",
+   "say": "सुबह पम्मी जी ने ख़ाने आठ से *दस* कर दिए! उल्टा क्यों?",
+   "scene": "REHOOK. New cards fly out of the box, ten circles. All socks on the line scream. The line shakes, one faints."
+  },
+  {
+   "id": "b8",
+   "who": "मोज़ा",
+   "say": "फिर उन्होंने दो मोहर ख़ुद लगा दीं। *ठप*, *ठप*।",
+   "scene": "The stamp comes down like a hammer in a hall. Thump, thump. The counter jumps, two round blue marks shine wet. Everything is quiet."
+  },
+  {
+   "id": "b9",
+   "who": "पम्मी जी",
+   "say": "“दो आपकी हो चुकीं। बस *आठ* और।”",
+   "scene": "She pushes the card over the counter with two fingers and winks. The sleepy young customer looks at it, then at her, and puts it in front in his purse, not behind."
+  },
+  {
+   "id": "b10",
+   "who": "मोज़ा",
+   "say": "धुलाई वही आठ, पर अब card *शुरू* हो चुका था।",
+   "scene": "Two cards side by side: left eight empty circles, dead grey. Right ten circles, two of them blue, a small footpath runs through them and has already begun."
+  },
+  {
+   "id": "b11",
+   "who": "मोज़ा",
+   "say": "इस बार card *जेब* में रहा। एक लौटा, फिर दूसरा, फिर वो भी।",
+   "scene": "The shop door swings again, now faces come in. Stamp after stamp. Then two feet in the door: left a brown sock, right a bare ankle. The striped sock stops breathing."
+  },
+  {
+   "id": "b12",
+   "who": "मोज़ा",
+   "say": "मंज़िल पास, तो क़दम तेज़। नाम है, *Goal* *Gradient*।",
+   "scene": "ANSWER. The stamp lands on the whole picture, in its blue print stands the big name."
+  },
+  {
+   "id": "b13",
+   "who": "मोज़ा",
+   "say": "Helper है, *Marketing* *Psychology*, GitHub पर free।",
+   "scene": "Real GitHub page, the black bar is ironed away in one stroke, steam, yellow marker."
+  },
+  {
+   "id": "b14",
+   "who": "मोज़ा",
+   "say": "मैं घर पहुँचा, तो मेरा जोड़ीदार एक *हरे* मोज़े के साथ था।",
+   "scene": "The drawer opens, warm light, slow music. His partner lies there, rolled up tight with a green sock. The green one looks up and says nothing."
+  },
+  {
+   "id": "b15",
+   "who": "मोज़ा",
+   "say": "पूरा setup नीचे लिखा है। जिसके customer *लौटते* नहीं, उसे भेजिए।",
+   "scene": "The sock sits on the edge of the drawer, back to us, writes a letter on a washing label. Name: @vipulsingh_ai."
+  },
+  {
+   "id": "b16",
+   "who": "मोज़ा",
+   "say": "अगली reel में, उसका एक *शब्द* customer को क्यों भगाता था?",
+   "scene": "PUSH. Through the window: a gardener with a straw hat opens his mouth. Something small and red jumps out on two springs."
+  },
+  {
+   "id": "b17",
+   "who": "मोज़ा",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The stamp comes down one last time, its print is the follow button, wet and blue."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Goal-gradient: \"People accelerate effort as they approach a goal\"",
+   "where": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-psychology/SKILL.md (Understanding Buyers), read 2026-12-28"
+  },
+  {
+   "claim": "A card with 10 places and 2 stamps already on it was tried at a car wash with 300 cards, both cards needed 8 paid visits (Nunes and Drèze 2006). Read only as a summary: say no percent numbers",
+   "where": "https://ideas.repec.org/a/oup/jconrs/v32y2006i4p504-512.html, read 2026-12-28"
+  },
+  {
+   "claim": "One free wash after eight paid ones is 1 of 9, about 11 percent less money for each wash",
+   "where": "our own calculation, read 2026-12-28"
+  },
+  {
+   "claim": "MIT licence",
+   "where": "https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE, read 2026-12-28"
+  }
+ ],
+ "cast": [
+  {
+   "name": "मोज़ा",
+   "look": "new, tells the story: a red and cream striped sock, two different buttons as eyes, the opening on top is the mouth, a loose thread like hair"
+  },
+  {
+   "name": "पम्मी जी",
+   "look": "new, laundry owner: about 50, clothes pegs in the short curly hair, violet kurta, sleeves up, a heavy steam iron, strong arms"
+  },
+  {
+   "name": "मालिक",
+   "look": "new, helper, the sleepy customer: about 24, hair flat on one side, big T-shirt, never two equal socks"
+  },
+  {
+   "name": "हरा मोज़ा",
+   "look": "new, one moment only: a green sock with dots, very calm"
+  }
+ ]
+}

@@ -21,7 +21,7 @@
 **Also checked on this day: `mvanhorn/last30days-skill` (MIT), not installed.** Read, not run. Reddit cannot be opened in this environment. Its Instagram search needs a paid service (ScrapeCreators) after a small free start. It cuts Hindi words into pieces, so its sorting is weak for Hindi. It does not compare a video with the normal of its own channel. It is good for English news and opinions, not for finding Hindi reels that won.
 
 ## New topics, 28 December 2026: how people buy, and how to sell to them
-**Waits for the owner's yes.** The owner wants to train viewers to sell more and grow their business with entertaining stories (their words are in `CLAUDE.md`, "Topic").
+**Approved with the new plan (28 December 2026).** The owner wants to train viewers to sell more and grow their business with entertaining stories (their words are in `CLAUDE.md`, "Topic").
 
 **How it was checked:** 50 free YouTube searches on this day, 2,150 new Shorts from the last 180 days (India, Hindi search). "x" is the views against that channel's own normal Short. Claude read titles and numbers, and could not watch the videos. It proves the topic, not our story. A very high x on a small channel is one lucky video.
 

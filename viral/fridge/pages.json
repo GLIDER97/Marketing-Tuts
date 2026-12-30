@@ -1,0 +1,29 @@
+{
+ "arm": {
+  "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/SKILL.md",
+  "width": 372,
+  "from": "Champion internal selling",
+  "to": "sell for you",
+  "mark": [
+   "Arm your champion to sell for you"
+  ]
+ },
+ "boss": {
+  "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/references/one-pager-templates.md",
+  "width": 372,
+  "from": "Written in the champion",
+  "to": "internal momentum",
+  "mark": [
+   "Answers the questions their boss will ask"
+  ]
+ },
+ "name": {
+  "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/SKILL.md",
+  "width": 372,
+  "from": "Sales Enablement",
+  "to": "close deals",
+  "mark": [
+   "Sales Enablement"
+  ]
+ }
+}
