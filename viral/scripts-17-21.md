@@ -4,9 +4,9 @@
 
 Only the pattern is taken. Stories, people, words and pictures are our own.
 
-T = tease, R = rehook, A = answer late, P = push to the next reel. Reel 18 is finished.
+T = tease, R = rehook, A = answer late, P = push to the next reel. Reels 17 and 18 are finished.
 
-Nothing is recorded or drawn yet. **Bold** lines are spoken, the small line below is the picture.
+Reel 17 is recorded and drawn. For 19, 20 and 21 nothing is recorded or drawn yet. **Bold** lines are spoken, the small line below is the picture.
 
 ## Reel 17: उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪
 

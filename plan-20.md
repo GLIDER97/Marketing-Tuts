@@ -13,7 +13,7 @@ The owner: "i want you to create total 20new reels". **Status: approved by the o
 
 | Reel | Kind | Business, person | Who tells the story | Working title | What people learn to do | Proof of the topic |
 |---|---|---|---|---|---|---|
-| 17 | customer | Insurance, महेश जी | a storyteller | उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪 | Ask what really happened, name your product last | Chaipter's viewers ask for this work. Script written again: `viral/ghanti/` |
+| 17 | customer | Insurance, महेश जी | a storyteller | उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪 | Ask what really happened, name your product last | Chaipter's viewers ask for this work. **Made and sent** on 30 December 2026: `viral/ghanti/` |
 | 18 | price | Wedding planner, आलिया | the line that is missing in the contract | शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵 | Take an advance before you spend your own money | 114,764 (13x) https://youtube.com/shorts/zBmwrkZxAA4. **Made and sent** |
 | 19 | clever move | Packers and movers, बंटी | a storyteller | ख़ाली truck से उसने पैसे कैसे कमाए? 🚚 | Sell what is going empty anyway: the way back, the empty hours | 14,213,006 (53x) https://youtube.com/shorts/cMOtk7qyRCc, 1,386,815 (11x) https://youtube.com/shorts/TODqEHXp-BU |
 | 20 | price | Watch repair, रोशनी | **a person:** the angry customer who paid | उसने 40 second के ₹700 क्यों लिए? ⌚ | Show the broken part, the work and the risk before you say the price | 1,378,592 (7x) https://youtube.com/shorts/OLRn3pcoMB0 |
@@ -58,7 +58,7 @@ Everything else stays: TRAP, 80 seconds, spoken ending, fresh people, the owner'
 
 **The order:** each reel ends with the question of the next one, so they are posted in this order. Reel 17 already points to the wedding planner.
 **Kept for later, nothing deleted:** gardener ("लेकिन"), solar panels, locksmith, translator who reads the customer (28 December), mehendi artist, voice artist, and the finished scripts `viral/level/` and `viral/jaala/`.
-**Reel 18 is made. Scripts 17, 19, 20 and 21 are written new** (`viral/scripts-17-21.md`, folders `ghanti`, `truck`, `ghadi`, `mohar`) and wait for the owner's yes. In reel 20 the watch runs too fast, it does not stop: that is what a real test with a phone showed. No voice and no drawing before the yes to the scripts.
+**Reels 17 and 18 are made. Scripts 19, 20 and 21 are written new** (`viral/scripts-17-21.md`, folders `truck`, `ghadi`, `mohar`) and wait for the owner's yes. In reel 20 the watch runs too fast, it does not stop: that is what a real test with a phone showed. No voice and no drawing before the yes to the scripts.
 
 ## Older version of the plan
 Groups 1 and 2 and reel 16 are made or in work as written here. From reel 17 on the table above is the new proposal.

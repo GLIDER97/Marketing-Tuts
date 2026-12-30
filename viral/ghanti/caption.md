@@ -59,4 +59,4 @@ AI से sales और business बढ़ाने के लिए follow क�
 #SmallBusiness #Sales #InsuranceAgent #Freelancer #SalesTips
 
 ## Cover
-घर पर / कोई नहीं
+शशश! बोलो, / कोई नहीं
