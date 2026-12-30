@@ -6,25 +6,45 @@ The owner: "i want you to create total 20new reels". **Status: approved by the o
 **Tools:** Claude read what each tool says it does. **No tool of this plan is tested yet.** Each one is read in full and tested before its script. If it fails, it is changed and the owner is told. No tool is used twice, and none of the five old ones is used again.
 **Titles are working titles.** Every business, main person and storyteller is new.
 
-## Change of 28 December 2026: reels 17 to 25 with the new topics
-**Waits for the owner's yes.** Why: the owner wants to train viewers to sell and grow their business (their words are in `CLAUDE.md`, "Topic"). Facts and view counts are in `topics.md`. Reels 6 to 16 do not change. Every title is a working title.
+## New plan for reels 17 to 25 (30 December 2026): business mysteries
+**Waits for the owner's yes.** The owner: "Rewrite the plan". It replaces the version of 28 December 2026 (in Git, commit `34529f9`). Why: `topics.md` (first section) and `chaipter-study.md`. Every title is a working title. View counts prove the topic, not our story.
 
-| Reel | Field | Business, person | Who tells the story | Working title | What people learn to do | Helper (free, to test before the script) |
+**The mix for 18 to 25:** 4 about the price of service work, 2 customer mysteries, 2 clever business moves. AI is the helper: one short shot, the setup is in the text.
+
+| Reel | Kind | Business, person | Who tells the story | Working title | What people learn to do | Proof of the topic |
 |---|---|---|---|---|---|---|
-| 17 | Consultative Selling | Insurance agent, महेश जी | the eye in the door | उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪 | Ask about what really happened, name your product last | `sales-discovery-questions`, tested. **Script is ready,** only the line about the next reel changes |
-| 18 | Behavioral Economics | Property dealer, राजन | the lift that carries them up every time | उसने एक ही customer को 47 घर क्यों दिखाए? 😵 | A stopping rule: when to ask the deciding question and when to let go | `marketing-psychology` |
-| 19 | Consumer Behavior | Laundry, पम्मी जी | a sock that lost its partner | उसने 2 मोहर मुफ़्त में क्यों दीं? 🤨 | A small head start brings the customer back | Claude makes the card and its words |
-| 20 | Persuasive Communication | Gardener, हरि | the word "लेकिन" that jumps out of his mouth | उसका एक शब्द customer को क्यों भगाता था? 😳 | First say back the customer's worry, then ask, then answer | `influence` |
-| 21 | Sales Enablement | Solar panels, नेहा | the fridge, it hears what the family says after she leaves | उसके जाने के बाद घर में क्या हुआ? 👀 | "घर पर पूछकर बताता हूँ": one page that answers the family's 3 questions | `sales-enablement` |
-| 22 | Consumer Psychology | Locksmith, उस्ताद जी | the lock | ताला 1 मिनट में खुला, फिर झगड़ा क्यों हुआ? 🔒 | Show and tell the work before you say the price (never work slowly on purpose) | `marketing-psychology` or a prompt |
-| 23 | Behavioral Economics | Yoga teacher, अमन | the empty mat | Free में 60 लोग, फिर ज़ीरो क्यों? 😳 | An offer people pay for, not a free class | `offers` |
-| 24 | Consultative Selling | Translator, मीरा | the subtitles, they show what the customer really thinks | उसने customer का सच कैसे पढ़ा? 😲 | Listen: who talks more in your sales call? | `sales-call-review` (ask before recording) |
-| 25 | All fields | Packers and movers, बंटी | the old truck. The people of the other reels come back for a moment | उस truck में सबका सामान क्यों था? 🚚 | Which selling skill for which problem | the pack `coreyhaines31/marketingskills` |
+| 17 | customer | Insurance, महेश जी | the eye in the door | उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪 | Ask what really happened, name your product last | Chaipter's viewers ask for this work. **Script is ready, no change** |
+| 18 | price | Wedding planner, आलिया | the line that is missing in the contract | शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵 | Take an advance before you spend your own money | 114,764 (13x) https://youtube.com/shorts/zBmwrkZxAA4. **Script is ready,** only the line about the next reel changes and the AI part gets shorter |
+| 19 | clever move | Packers and movers, बंटी | the old truck | ख़ाली truck से उसने पैसे कैसे कमाए? 🚚 | Sell what is going empty anyway: the way back, the empty hours | 14,213,006 (53x) https://youtube.com/shorts/cMOtk7qyRCc, 1,386,815 (11x) https://youtube.com/shorts/TODqEHXp-BU |
+| 20 | price | Watch repair, रोशनी | **a person:** the angry customer who paid | उसने 40 second के ₹700 क्यों लिए? ⌚ | Show the broken part, the work and the risk before you say the price | 1,378,592 (7x) https://youtube.com/shorts/OLRn3pcoMB0 |
+| 21 | clever move | Laundry, पम्मी जी | a sock that lost its partner | उसने 2 मोहर मुफ़्त में क्यों दीं? 🤨 | A small head start brings the customer back | 269,798 (5x) https://youtube.com/shorts/4CmDBYHvy4c |
+| 22 | price | Translator, मीरा | the book | उसकी किताब free में किसने लिखी? 😳 | A free test is small, everything more is paid | 775,713 (4x) https://youtube.com/shorts/FQ29-YQzr5s |
+| 23 | customer | Property dealer, राजन | the lift | उसने एक ही customer को 47 घर क्यों दिखाए? 😵 | Ask the deciding question first, show three, know when to stop | **Weak:** many choices got only 0.8x at Chaipter. Strong only in life stories |
+| 24 | price | Pet groomer, new person | **a person:** the expensive groomer across the street | ₹50 में भी कोई क्यों नहीं आया? 🐶 | A very low price raises doubt: show proof and what is included | 648,924 (3x) https://youtube.com/shorts/ANkgFzeGEVE, 1,452,701 (4x) https://youtube.com/shorts/6-Q5GyHit-U |
+| 25 | customer | Yoga teacher, अमन | **a person:** one of the 60 who only came for free | Free में 60 लोग, फिर ज़ीरो क्यों? 😳 | A small paid start with a clear result, not endless free classes | 114,284 (12x) https://youtube.com/shorts/gYj9tpzpH8M |
 
-**The order:** each reel ends with the question of the next one, so they are posted in this order. After 17 the eye in the door looks at the lift, and the lift tells reel 18.
-**Weak points, said openly:** no view proof for reel 21, only distant proof for reel 22. Both are tests.
-**Kept for later, nothing deleted:** the finished scripts `viral/line/` (contract), `viral/level/` (4 levels) and `viral/jaala/` (own profile), and the ideas mehendi artist (referrals) and voice artist (first 30 seconds of a call). They are AI tool reels and can come after reel 25.
-**After the owner's yes:** change the last line of reel 17, then write scripts 18 to 21 and show them. No voice and no drawing before the yes to the scripts.
+**New in every script from 18 on** (from `chaipter-study.md`):
+1. The first sentence and the first picture are a contradiction about money, with the person and the price. The storyteller says who it is only after that.
+2. Wrong way first, then the right way, and the mistake is played back once.
+3. Prices can be read on the screen.
+4. Two sides, so that viewers want to say who is right.
+Everything else stays: TRAP, 80 seconds, spoken ending, fresh people, the owner's cover and title rules.
+
+**A small test inside the plan:** reels 20, 24 and 25 are told by a person, the others by a thing. Later compare how long people watch them.
+
+**Helpers:** reel 18 `contract-review` (tested). Reel 23 `marketing-psychology`, reel 25 `offers` (both `coreyhaines31/marketingskills`). The others: a short text for Claude. **Not tested yet,** tested before each script.
+
+**Careful with the facts:**
+- 19: tell it as earning, never as cheating. Chaipter's story about cheating movers got only 0.3x. No exact number of empty trips, the sources are secondary.
+- 20: never teach working slowly on purpose. Stay far away from Chaipter's phone repair and lock scenes.
+- 21: do not say the numbers 34% and 19% of the old study.
+- 22: translators report free tests that are misused (https://www.proz.com/topic/179980), usual is 200 to 300 words. A whole book split into free tests is only our story, never call it true.
+- 23: do not say "too many choices always hurt", the studies disagree (https://edoc.unibas.ch/48789).
+- 24: price as a sign of quality is weaker for services (https://link.springer.com/doi/10.1007/s11002-007-9013-2). So the lesson is "show proof", not "raise your price".
+
+**The order:** each reel ends with the question of the next one, so they are posted in this order. Reel 17 already points to the wedding planner.
+**Kept for later, nothing deleted:** gardener ("लेकिन"), solar panels, locksmith, translator who reads the customer (28 December), mehendi artist, voice artist, and the finished scripts `viral/level/` and `viral/jaala/`.
+**After the owner's yes:** finish script 18, write 19 to 21 and show them. No voice and no drawing before the yes to the scripts.
 
 ## Older version of the plan
 Groups 1 and 2 and reel 16 are made or in work as written here. From reel 17 on the table above is the new proposal.

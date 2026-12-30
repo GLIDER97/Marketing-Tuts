@@ -1,7 +1,7 @@
 # Topics
 
 ## Proposal of 30 December 2026: business mysteries, not AI tools
-**Waits for the owner's yes.** The owner asked which topic can bring millions of views and followers who think like entrepreneurs.
+**The owner said "Rewrite the plan" (30 December 2026). The new plan is in `plan-20.md`, the closer look at Chaipter in `chaipter-study.md`.** The owner asked which topic can bring millions of views and followers who think like entrepreneurs.
 **How it was checked:** 50 free YouTube searches on this day, 2,111 Shorts of the last 180 days (India, Hindi search), 1,706 channels, then the newest Shorts of the winning channels. Claude read titles, numbers, comments and some covers, and could not watch the videos. YouTube is a clue for Instagram, not proof.
 
 **The model to learn from (never copy its stories, people or pictures):** https://youtube.com/@chaipterstories, drawn Hindi stories about small shops and freelancers. First Short 27 October 2026. 63 Shorts in 65 days, 17.4 million views, 56,300 followers. Middle value of a Short 101,880, 3 of 63 passed a million. Its drawings are simpler than ours.
