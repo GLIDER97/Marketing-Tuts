@@ -29,3 +29,6 @@
 - It can miss something. Read the contract yourself too.
 
 **Changed against the plan:** the plan said the story is told by the last empty chair. Reel 1 is already about an empty stool, so the missing line tells it now. The story still goes back in time.
+
+
+**New story, 30 December 2026** (plan "Rewrite the plan", approved): the hero is now the sentence "आधा आज, बाक़ी शादी से 15 दिन पहले", the skill has one short shot. "Half today" is our example, not from the skill and not legal advice. Screen: ₹30,000 for 500 chairs (₹60 each) and ₹9,00,000 in total are made-up amounts, the text says so.

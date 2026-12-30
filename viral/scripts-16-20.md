@@ -1,6 +1,6 @@
 # Scripts 16 to 20 (older list)
 
-**The new list is `scripts-17-21.md`** (28 December 2026). Reel 16 is made. Below, the scripts of the wedding planner, the accountant and the social media manager are kept for later, they are not reels 18 to 20 any more.
+**The new list is `scripts-18-21.md`** (30 December 2026). Reel 16 is made. Below, the scripts of the wedding planner, the accountant and the social media manager are kept for later, they are not reels 18 to 20 any more.
 
 **New: our story plus TRAP.** T = tease the payoff, R = rehook, A = answer late, P = push to the next reel. The letters stand at the lines.
 

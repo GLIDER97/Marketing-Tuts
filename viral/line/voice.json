@@ -1,0 +1,29 @@
+{
+ "cast": {"line": "sarah", "alia": "matilda", "mama": "adam"},
+ "pitch": {"line": 1.08, "alia": 1.04, "mama": 0.95},
+ "tight": 0.28,
+ "lines": [
+  {"id": "1", "who": "mama", "say": "[big jovial uncle, laughing, waving it away] एडवांस? अरे, शादी के बाद दे देंगे ना!", "cap": "“Advance?|अरे,|शादी के बाद/दे देंगे ना!”", "tight": 0.2, "at": [0, 2.04, 2.6], "gap": 0.15, "speed": 1.08},
+  {"id": "2", "who": "line", "say": "[flat, sudden, serious] और शादी से दो दिन पहले, फ़ोन बंद।", "cap": "और शादी से/दो दिन पहले,|phone बंद।", "gap": 0.25, "speed": 1.08},
+  {"id": "3", "who": "line", "say": "[small voice, a little hurt, storyteller] मैं वो लाइन हूँ, जो कॉन्ट्रैक्ट में लिखी नहीं गई।", "cap": "मैं वो line हूँ,|जो contract में/लिखी नहीं गई।", "gap": 0.4, "speed": 1.08},
+  {"id": "4", "who": "line", "say": "[secretive, promising] पर आख़िर में, मामा जी मुझे सोने के पेन से लिखेंगे।", "cap": "पर आख़िर में,|मामा जी मुझे/सोने के pen से/लिखेंगे।", "gap": 0.35, "speed": 1.08},
+  {"id": "5", "who": "line", "say": "[quick storyteller] साइन वाले दिन बोले,", "cap": "Sign वाले दिन बोले,", "gap": 0.4, "speed": 1.08},
+  {"id": "5b", "who": "mama", "say": "[sweet, fatherly, dismissive] बेटा, घर की बात है। लिखना क्या?", "cap": "“बेटा,|घर की बात है,|लिखना क्या?”", "at": [0, 0.78, 1.9], "gap": 0.12, "speed": 1.08},
+  {"id": "6", "who": "line", "say": "[brisk, building up] पाँच सौ कुर्सियाँ लगीं, प्लानर आलिया के पैसे से।", "cap": "पाँच सौ कुर्सियाँ/लगीं,|planner आलिया के/पैसे से।", "gap": 0.4, "speed": 1.08},
+  {"id": "7", "who": "line", "say": "[worried, then sad] हलवाई अड़ा, तो आलिया ने स्कूटर बेच दिया।", "cap": "हलवाई अड़ा,|तो आलिया ने/scooter/बेच दिया।", "gap": 0.35, "speed": 1.08},
+  {"id": "8", "who": "line", "say": "[ironic, dry] सबने वाह कहा। पैसे छह महीने बाद आए, आधे।", "tight": 0.4, "cap": "सबने वाह कहा।|पैसे छह महीने/बाद आए,|आधे।", "gap": 0.4, "speed": 1.08},
+  {"id": "9", "who": "line", "say": "[quiet, then hopeful] फिर उसने कॉन्ट्रैक्ट दोबारा पढ़ा, और मुझे देखा।", "cap": "फिर उसने contract/दोबारा पढ़ा,|और मुझे देखा।", "gap": 0.45, "speed": 1.06},
+  {"id": "10", "who": "line", "say": "[tense, excited] एक साल बाद, मामा जी फिर आए। अब आलिया क्या करेगी?", "cap": "एक साल बाद,|मामा जी/फिर आए।|अब आलिया/क्या करेगी?", "at": [0, 1.16, 2.47], "gap": 0.5, "speed": 1.08},
+  {"id": "11", "who": "alia", "say": "[calm, confident, friendly young woman] आधा आज। बाक़ी, शादी से पंद्रह दिन पहले।", "cap": "“आधा आज।|बाक़ी, शादी से/15 दिन पहले।”", "gap": 0.45, "speed": 1.06},
+  {"id": "12", "who": "mama", "say": "[hurt, sweet, trying again] बेटा, घर की बात है…", "cap": "“बेटा,|घर की बात है…”", "gap": 0.4, "speed": 1.05},
+  {"id": "12b", "who": "alia", "say": "[warm smile, calm, firm] हाँ मामा जी, इसीलिए लिखकर।", "cap": "“हाँ मामा जी,|इसीलिए/लिखकर।”", "gap": 0.4, "speed": 1.05},
+  {"id": "13", "who": "line", "say": "[amazed, slow, then proud and happy] पेन पहली बार जेब से निकला। और मैं, लिखी गई।", "tight": 0.42, "cap": "Pen पहली बार/जेब से निकला।|और मैं,|लिखी गई।", "gap": 0.5, "speed": 1.05},
+  {"id": "14", "who": "line", "say": "[clear, wise] इसे कहते हैं, पहले एडवांस, फिर काम।", "cap": "इसे कहते हैं,|पहले advance,|फिर काम।", "gap": 0.45, "speed": 1.06},
+  {"id": "15", "who": "line", "say": "[helpful, brisk] क्या नहीं लिखा, ये क्लॉड की फ़्री स्किल बताएगी, कॉन्ट्रैक्ट रिव्यू।", "cap": "क्या नहीं लिखा,|ये Claude की/free skill/बताएगी,|Contract Review।", "gap": 0.45, "speed": 1.08},
+  {"id": "16", "who": "line", "say": "[mysterious, then surprised] शादी से दो दिन पहले, फ़ोन बजा।", "cap": "शादी से/दो दिन पहले,|phone बजा।", "gap": 0.5, "speed": 1.06},
+  {"id": "16b", "who": "mama", "say": "[jovial, eager to help, on the phone] बेटा, और एडवांस भेज दूँ?", "cap": "“बेटा,|और advance/भेज दूँ?”", "gap": 0.35, "speed": 1.05},
+  {"id": "17", "who": "line", "say": "[warm, friendly, brisk] पूरा सेटअप नीचे लिखा है। जो बिना लिखे काम करता है, उसे भेजिए।", "cap": "पूरा setup/नीचे लिखा है।|जो बिना लिखे/काम करता है,|उसे भेजिए।", "gap": 0.6, "speed": 1.08},
+  {"id": "18", "who": "line", "say": "[mysterious, half whispering] अगली रील में, ख़ाली ट्रक से उसने पैसे कैसे कमाए?", "cap": "अगली reel में,|ख़ाली truck से/उसने पैसे/कैसे कमाए?", "gap": 0.4, "speed": 1.05},
+  {"id": "19", "who": "line", "say": "[warm, friendly, brisk] और ए आई से सेल्स और बिज़नेस बढ़ाने के लिए, फ़ॉलो कीजिए।", "cap": "और AI से/sales और business/बढ़ाने के लिए/follow कीजिए।", "gap": 0.3, "speed": 1.08}
+ ]
+}

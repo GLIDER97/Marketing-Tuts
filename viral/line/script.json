@@ -1,16 +1,16 @@
 {
  "title": "शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵",
  "language": "hi",
- "label": "2 दिन बचे, phone बंद",
- "lead": "Hook 1: the worst moment in one sentence. The second surprise follows after five seconds: the one who tells it is a line that does not exist.",
+ "label": "Advance? शादी के बाद!",
+ "lead": "Hook 1: every planner, tailor and photographer has heard this sentence. The customer speaks first, nobody is introduced.",
  "style": {
   "accent": "#FFCF33"
  },
  "hooks": [
   {
-   "shape": "The worst moment",
-   "label": "2 दिन बचे, phone बंद",
-   "say": "शादी में दो दिन हैं, और दूल्हे वालों का phone बंद है।"
+   "shape": "The customer speaks",
+   "label": "Advance? शादी के बाद!",
+   "say": "“Advance? अरे, शादी के बाद दे देंगे ना!”"
   },
   {
    "shape": "The object truth",
@@ -18,149 +18,153 @@
    "say": "मैं वो line हूँ, जो contract में लिखी ही नहीं गई।"
   },
   {
-   "shape": "The real-life why",
-   "label": "3 बार पढ़ा, फिर भी फँसे",
-   "say": "Contract तीन बार पढ़कर भी लोग कहाँ फँसते हैं?"
+   "shape": "The end first",
+   "label": "सबने वाह कहा, पैसे आधे",
+   "say": "शादी में सबने वाह कहा, और planner का scooter बिक गया।"
   }
  ],
  "beats": [
   {
    "id": "b1",
-   "who": "वो line",
-   "say": "शादी में दो दिन हैं, और दूल्हे वालों का phone *बंद* है।",
-   "scene": "A huge wedding hall at night, half built, wind in the cloth. Alia stands alone in the middle, phone at the ear. The lights go out one by one."
+   "who": "मामा जी",
+   "say": "“Advance? अरे, शादी के *बाद* दे देंगे ना!”",
+   "scene": "A big friendly face fills the picture, laughing, a sweet in his cheek. He pushes a hand with a bill for ₹9,00,000 gently away. In his chest pocket shines a gold pen."
   },
   {
    "id": "b2",
    "who": "वो line",
-   "say": "ग़लती मेरी है। मैं वो line हूँ, जो contract में लिखी ही *नहीं* गई।",
-   "scene": "A white contract as big as a wall. Between line 4 and line 5 there is a gap, and in the gap sits a small see-through figure made of dots. It lifts a hand."
+   "say": "और शादी से दो दिन पहले, phone *बंद*।",
+   "scene": "Hard cut: a huge half built wedding hall at night, wind in the cloth. Alia alone in the middle, the phone at her ear goes black."
   },
   {
    "id": "b3",
    "who": "वो line",
-   "say": "पर आख़िर में, मैं ही सारे पैसे *बचाऊँगी*।",
-   "scene": "TEASE. For a blink the dots fill with golden ink, she stands like a hero with a cape. Then she is see-through again and looks at her hands."
+   "say": "मैं वो line हूँ, जो contract में लिखी *नहीं* गई।",
+   "scene": "A contract as big as a wall. Between line 4 and line 5 a gap, in it dots that nearly make a small face."
   },
   {
    "id": "b4",
    "who": "वो line",
-   "say": "आलिया wedding planner है। पाँच सौ कुर्सियाँ लगीं, सब उसके *अपने* पैसे से।",
-   "scene": "The camera flies backwards over endless rows of gold chairs. On every chair lies one of her notes, a wind takes them."
+   "say": "पर आख़िर में, मामा जी मुझे *सोने* के pen से लिखेंगे।",
+   "scene": "TEASE. The gold pen in his pocket glows for a blink. The dots stretch towards it, the pocket closes."
   },
   {
    "id": "b5",
-   "who": "वो line",
-   "say": "चलिए *पीछे*, sign करने वाले दिन पर।",
-   "scene": "Time runs back: chairs fly into the truck, flowers close to buds, the moon goes backwards, night becomes a bright afternoon at a table with sweets."
+   "who": "वो line, मामा जी",
+   "say": "Sign वाले दिन बोले, “बेटा, *घर* की बात है, लिखना क्या?”",
+   "scene": "Time runs back: chairs fly into the truck, night becomes a bright morning. He puts a sweet into her open mouth before she can ask again."
   },
   {
    "id": "b6",
    "who": "वो line",
-   "say": "आलिया ने contract *तीन* बार पढ़ा था। सब ठीक लगा।",
-   "scene": "Her magnifying glass glides over the lines, one, two, three times. Each time it jumps over the gap, the dotted figure waves and shouts without a sound."
+   "say": "पाँच सौ कुर्सियाँ लगीं, planner *आलिया* के पैसे से।",
+   "scene": "Row after row of gold chairs lands, on each back a price tag with her name. A small counter in the corner runs up: ₹30,000."
   },
   {
    "id": "b7",
    "who": "वो line",
-   "say": "जो लिखा है, वो सब पढ़ते हैं। जो *नहीं* लिखा, उसे कौन ढूँढे?",
-   "scene": "REHOOK. All letters on the wall go dark, only the empty gap glows. The camera dives into the gap, black."
+   "say": "हलवाई अड़ा, तो आलिया ने *scooter* बेच दिया।",
+   "scene": "The cook sits with crossed arms on a cold pot. Her red scooter rolls away under a stranger, her helmet stays in her hand."
   },
   {
    "id": "b8",
    "who": "वो line",
-   "say": "अगली बार उसने contract, Claude AI की एक free *skill* को दिया।",
-   "scene": "A new contract, a new table, morning. She drops it into the laptop like into a scanner. The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+   "say": "सबने *वाह* कहा। पैसे छह महीने बाद आए, *आधे*।",
+   "scene": "Fireworks, clapping hands. Behind them the pages of a calendar fall like leaves. One thin envelope lands: ₹4,50,000 of ₹9,00,000."
   },
   {
    "id": "b9",
    "who": "वो line",
-   "say": "पहला सवाल, आप किस *तरफ़* हैं?",
-   "scene": "The table turns like a stage, two chairs, one light swings between them. Real page with marker on \"Reviewing from the wrong side inverts every red flag\"."
+   "say": "फिर उसने contract दोबारा पढ़ा, और *मुझे* देखा।",
+   "scene": "Her torch slides over the lines and for the first time stops at the gap. The dots blink into the light, she sees them."
   },
   {
    "id": "b10",
    "who": "वो line",
-   "say": "हरा, ठीक। पीला, बात करो। *लाल*, पहले बदलो, फिर sign।",
-   "scene": "A traffic light grows out of the paper, lines are coloured under it. Real page with marker on \"push back before signing\"."
+   "say": "एक साल बाद, मामा जी *फिर* आए। अब आलिया क्या करेगी?",
+   "scene": "REHOOK. The same laugh, the same sweet box in the door, this time with a card: his own daughter's wedding. Everything holds still, only the gap in the new contract beats like a heart."
   },
   {
    "id": "b11",
-   "who": "वो line",
-   "say": "और सबसे ऊपर लाल में, *मैं*! Advance कितना, और शादी रुकी तो पैसा किसका?",
-   "scene": "The gap turns red, the dots fill, she is seen for the first time and cries for joy. Real page with marker on \"Flag what's missing, not just what's there\". Small text: ये क़ानूनी सलाह नहीं है।"
+   "who": "आलिया",
+   "say": "“आधा आज। बाक़ी, शादी से *पंद्रह* दिन पहले।”",
+   "scene": "She turns the paper around to him. On it big: ₹4,50,000 today, ₹4,50,000 fifteen days before."
   },
   {
    "id": "b12",
-   "who": "वो line",
-   "say": "और लिखने के *शब्द* भी दिए।",
-   "scene": "A pen writes a clean new line into the gap. She lies down in it like in a soft bed, it fits exactly."
+   "who": "मामा जी, आलिया",
+   "say": "“बेटा, घर की बात है…” “हाँ मामा जी, इसीलिए *लिखकर*।”",
+   "scene": "He lifts the sweet towards her mouth, her hand stops it softly. She smiles. The room is silent, one fly."
   },
   {
    "id": "b13",
    "who": "वो line",
-   "say": "नाम है, *Contract* *Review*, Claude बनाने वाली company का, GitHub पर free है।",
-   "scene": "She pushes the black bar off the page from inside. Real GitHub page, big name, yellow marker."
+   "say": "Pen पहली बार जेब से निकला। और मैं, *लिखी* गई।",
+   "scene": "The gold pen comes out in slow light, a thread of the pocket hangs on it. Gold ink runs into the gap, the line stretches and opens its eyes."
   },
   {
    "id": "b14",
    "who": "वो line",
-   "say": "इस बार फिर phone बंद हुआ। आलिया चाय पीती रही। Advance *आ* चुका था।",
-   "scene": "The same hall, the same night, the phone dies. Alia sips. The door flies open: the father of the groom dances in with a charger in his hand, only the battery was empty."
+   "say": "इसे कहते हैं, पहले *advance*, फिर काम।",
+   "scene": "ANSWER. Two piles on a table: his notes slide in front of her chairs, like a wall that protects them."
   },
   {
    "id": "b15",
    "who": "वो line",
-   "say": "पूरा setup नीचे लिखा है। जो बिना पढ़े *sign* करता है, उसे भेजिए।",
-   "scene": "The line, now in fat golden ink, leans on line 4 with a tiny tea cup. Name: @vipulsingh_ai."
+   "say": "क्या *नहीं* लिखा, ये Claude की free skill बताएगी, *Contract* *Review*।",
+   "scene": "One shot: the real GitHub page, marker on \"Flag what's missing, not just what's there\". Small text: क़ानूनी सलाह नहीं है."
   },
   {
    "id": "b16",
-   "who": "वो line",
-   "say": "अगली reel में, वो level *चार* तक कैसे पहुँचा?",
-   "scene": "PUSH. The paper tears at the corner, behind it big square game lights: LEVEL 1. A coin falls."
+   "who": "वो line, मामा जी",
+   "say": "शादी से दो दिन पहले, phone *बजा*। “बेटा, और *advance* भेज दूँ?”",
+   "scene": "The same hall, the same night, now full of light. The phone rings, his big face on it. Alia drinks tea on her own new scooter."
   },
   {
    "id": "b17",
    "who": "वो line",
+   "say": "पूरा setup नीचे लिखा है। जो *बिना* लिखे काम करता है, उसे भेजिए।",
+   "scene": "The line, now in fat gold ink, leans on line 4 with a tiny tea cup. Name: @vipulsingh_ai."
+  },
+  {
+   "id": "b18",
+   "who": "वो line",
+   "say": "अगली reel में, ख़ाली truck से उसने पैसे *कैसे* कमाए?",
+   "scene": "PUSH. The last chairs are loaded, the doors of a painted truck shut. On its back: फिर मिलेंगे. It drives off, empty, into the dark."
+  },
+  {
+   "id": "b19",
+   "who": "वो line",
    "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
-   "scene": "She underlines the follow button and lies down below it."
+   "scene": "She underlines the follow button in gold and lies down below it."
   }
  ],
  "sources": [
   {
-   "claim": "Works with a pasted text or a file, no connected program needed",
-   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md (Quick start, step 1), read 2026-12-28"
+   "claim": "The skill looks for what is missing: \"Flag what's missing, not just what's there\"",
+   "where": "https://github.com/anthropics/knowledge-work-plugins (small-business/skills/contract-review), read 2026-12-28, tested in tool-test.md"
   },
   {
-   "claim": "Asks which side you are on: \"Reviewing from the wrong side inverts every red flag\"",
-   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md (step 2), read 2026-12-28"
+   "claim": "Not legal advice",
+   "where": "the same skill says it in every answer. Small text on the screen and in the text"
   },
   {
-   "claim": "Red, yellow, green; red = push back before signing; suggests the words",
-   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md (step 4), read 2026-12-28"
-  },
-  {
-   "claim": "Flag what is missing, not just what is there; never legal advice",
-   "where": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md (Approval gates), read 2026-12-28"
-  },
-  {
-   "claim": "Made by Anthropic, Apache License 2.0",
-   "where": "https://github.com/anthropics/knowledge-work-plugins, read 2026-12-28"
+   "claim": "Half today, half fifteen days before, ₹9,00,000",
+   "where": "our example in a made-up story, not a rule. The text says so"
   }
  ],
  "cast": [
   {
    "name": "वो line",
-   "look": "new, tells the story: a small figure made of dots, see-through, big hopeful eyes; when she is written at last, she is fat golden ink"
+   "look": "new, tells the story: a line of dots with a small face, at the end fat gold ink"
   },
   {
    "name": "आलिया",
-   "look": "new, wedding planner: about 32, sharp short haircut, walkie-talkie and tape on the belt, violet suit, safety pins all along the collar, sneakers"
+   "look": "new, wedding planner: about 30, headset, a tape measure like a necklace, a bag full of safety pins, flat shoes with a sari"
   },
   {
-   "name": "दूल्हे के पापा",
-   "look": "new, helper, last picture only: pink turban, always dancing, never charges his phone"
+   "name": "मामा जी",
+   "look": "new, the one who stands against her: about 58, big belly laugh, cream bandhgala, a sweet box always in the hand, a gold pen that never leaves the pocket"
   }
  ]
 }

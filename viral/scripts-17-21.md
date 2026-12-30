@@ -1,4 +1,6 @@
-# Scripts 17 to 21, for your yes
+# Scripts 17 to 21 (older order of 29 December 2026)
+
+**The plan of 30 December 2026 counts now** (`plan-20.md`), its scripts are in `scripts-18-21.md`. Below, only reel 17 is still in the plan, and its line 6 must be written again. The scripts of राजन (`viral/lift/`), हरि (`viral/lekin/`) and नेहा (`viral/fridge/`) are kept for later. The laundry below is the older version (`viral/moza/old/`).
 
 **New topics:** the hero of each story is one selling skill. AI is only the helper. T = tease the payoff, R = rehook, A = answer late, P = push to the next reel.
 

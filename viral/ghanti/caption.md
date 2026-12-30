@@ -34,7 +34,7 @@ Insurance सिर्फ़ licence वाला agent बेचे, और व
 कहानी के लोग काल्पनिक हैं। Skill और web page असली हैं।
 
 AI से sales और business बढ़ाने के लिए follow कीजिए, और ये video उसे भेजिए जो डराकर बेचता है।
-अगली video में: उसने एक ही customer को 47 घर क्यों दिखाए? 😵
+अगली video में: शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵
 
 #ClaudeAI #Sales #InsuranceAgent
 
@@ -57,7 +57,7 @@ AI से sales और business बढ़ाने के लिए follow क�
 ध्यान रहे: Insurance सिर्फ़ licence वाला agent बेचे, और वही बताए जो policy में लिखा है। नाम, बीमारी या report chat में मत डालिए। कहानी के लोग काल्पनिक हैं। Skill और web page असली हैं।
 
 ये उसे भेजिए जो डराकर बेचता है 👇
-अगली reel में: उसने एक ही customer को 47 घर क्यों दिखाए? 😵
+अगली reel में: शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵
 AI से sales और business बढ़ाने के लिए follow कीजिए: @vipulsingh_ai
 
 #ClaudeAI #Sales #InsuranceAgent #SmallBusiness #AIHindi
