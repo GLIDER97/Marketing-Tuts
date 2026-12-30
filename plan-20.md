@@ -14,7 +14,7 @@ The owner: "i want you to create total 20new reels". **Status: approved by the o
 | Reel | Kind | Business, person | Who tells the story | Working title | What people learn to do | Proof of the topic |
 |---|---|---|---|---|---|---|
 | 17 | customer | Insurance, महेश जी | the eye in the door | उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪 | Ask what really happened, name your product last | Chaipter's viewers ask for this work. **Script is ready, no change** |
-| 18 | price | Wedding planner, आलिया | the line that is missing in the contract | शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵 | Take an advance before you spend your own money | 114,764 (13x) https://youtube.com/shorts/zBmwrkZxAA4. **Script is ready,** only the line about the next reel changes and the AI part gets shorter |
+| 18 | price | Wedding planner, आलिया | the line that is missing in the contract | शादी से 2 दिन पहले phone क्यों बंद हुआ? 📵 | Take an advance before you spend your own money | 114,764 (13x) https://youtube.com/shorts/zBmwrkZxAA4. A script is there, but **it must be written again:** 6 of its 17 lines explain the tool, and the customer never speaks |
 | 19 | clever move | Packers and movers, बंटी | the old truck | ख़ाली truck से उसने पैसे कैसे कमाए? 🚚 | Sell what is going empty anyway: the way back, the empty hours | 14,213,006 (53x) https://youtube.com/shorts/cMOtk7qyRCc, 1,386,815 (11x) https://youtube.com/shorts/TODqEHXp-BU |
 | 20 | price | Watch repair, रोशनी | **a person:** the angry customer who paid | उसने 40 second के ₹700 क्यों लिए? ⌚ | Show the broken part, the work and the risk before you say the price | 1,378,592 (7x) https://youtube.com/shorts/OLRn3pcoMB0 |
 | 21 | clever move | Laundry, पम्मी जी | a sock that lost its partner | उसने 2 मोहर मुफ़्त में क्यों दीं? 🤨 | A small head start brings the customer back | 269,798 (5x) https://youtube.com/shorts/4CmDBYHvy4c |
@@ -23,11 +23,24 @@ The owner: "i want you to create total 20new reels". **Status: approved by the o
 | 24 | price | Pet groomer, new person | **a person:** the expensive groomer across the street | ₹50 में भी कोई क्यों नहीं आया? 🐶 | A very low price raises doubt: show proof and what is included | 648,924 (3x) https://youtube.com/shorts/ANkgFzeGEVE, 1,452,701 (4x) https://youtube.com/shorts/6-Q5GyHit-U |
 | 25 | customer | Yoga teacher, अमन | **a person:** one of the 60 who only came for free | Free में 60 लोग, फिर ज़ीरो क्यों? 😳 | A small paid start with a clear result, not endless free classes | 114,284 (12x) https://youtube.com/shorts/gYj9tpzpH8M |
 
-**New in every script from 18 on** (from `chaipter-study.md`):
-1. The first sentence and the first picture are a contradiction about money, with the person and the price. The storyteller says who it is only after that.
-2. Wrong way first, then the right way, and the mistake is played back once.
-3. Prices can be read on the screen.
-4. Two sides, so that viewers want to say who is right.
+**New in every script from 18 on** (from `chaipter-study.md`, read it before every script):
+1. The first 3 seconds are the cheap customer speaking, or a result that sounds impossible. The storyteller says who it is only after that.
+2. The worker is the hero. One person stands against them, speaks early, comes back at the end and accepts the new rule.
+3. The hero finds the answer in the story. The AI helper gets one shot after that.
+4. A small thing at the start solves the end. Prices can be read on the screen.
+
+**First sentences (drafts):**
+| Reel | First sentence |
+|---|---|
+| 18 | "Advance? अरे, शादी के बाद दे देंगे ना!" और शादी से दो दिन पहले, phone बंद। |
+| 19 | जाते समय truck भरा, लौटते समय ख़ाली। Diesel दोनों बार पूरा। |
+| 20 | "चालीस second के सात सौ?" ये मैंने कहा था। और मैं ग़लत था। |
+| 21 | सामने वाली laundry दस रुपये सस्ती थी। फिर भी line पम्मी जी के यहाँ थी। |
+| 22 | "बस एक page, test के लिए।" और उसकी पूरी किताब free में बन गई। |
+| 23 | 47 घर राजन ने दिखाए। घर लिया किसी और से। |
+| 24 | सामने dog को नहलाने के पचास, मेरे यहाँ नौ सौ। फिर भी line मेरे यहाँ थी। |
+| 25 | Free class में साठ लोग। Fees बताई, तो कोई नहीं आया। |
+
 Everything else stays: TRAP, 80 seconds, spoken ending, fresh people, the owner's cover and title rules.
 
 **A small test inside the plan:** reels 20, 24 and 25 are told by a person, the others by a thing. Later compare how long people watch them.
@@ -44,7 +57,7 @@ Everything else stays: TRAP, 80 seconds, spoken ending, fresh people, the owner'
 
 **The order:** each reel ends with the question of the next one, so they are posted in this order. Reel 17 already points to the wedding planner.
 **Kept for later, nothing deleted:** gardener ("लेकिन"), solar panels, locksmith, translator who reads the customer (28 December), mehendi artist, voice artist, and the finished scripts `viral/level/` and `viral/jaala/`.
-**After the owner's yes:** finish script 18, write 19 to 21 and show them. No voice and no drawing before the yes to the scripts.
+**After the owner's yes:** write scripts 18 to 21 new and show them. No voice and no drawing before the yes to the scripts.
 
 ## Older version of the plan
 Groups 1 and 2 and reel 16 are made or in work as written here. From reel 17 on the table above is the new proposal.
