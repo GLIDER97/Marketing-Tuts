@@ -7,6 +7,7 @@ The owner: "now do some cleanup and optimization in this whole project make sure
 - **Removed:** `viral/scripts-17-21.md` (only a copy, every script is in its `script.json`), the 5-second test shot of `look-test/` (`main.js`, `index.html`, `render.mjs`; its drawings `ink.js`, `man.js`, `room.js` are used in every reel and stay), and `webreel` with `tools/record.sh` and both package files in the main folder (screen recordings, which the owner does not want).
 - **Joined:** `plan-20.md` and `topics.md` are one file now, `topics.md`. `CLAUDE.md`, `making.md` and `chaipter-study.md` lost old rules that were against the new ones.
 - **Kept:** all reels with their code, all scripts that were never made, the voices of reels 14 to 19, all skills that are used.
+- **Branches:** the four working branches (`lucid-goldberg`, `nice-planck`, `tender-bohr`, `zen-faraday`) have nothing that `main` does not have. Deleting them from a session was refused (403), so the owner deletes them on GitHub, after making `main` the default.
 - **Checked:** pictures of reels 17 and 19 and the sound of reel 19 are exactly the same before and after.
 - **Bring anything back:** `git show 0e693a8:<file>` shows the old text, `git checkout 0e693a8 -- <file>` brings it back. In a new container first: `git fetch origin 0e693a8884c0233066993bef0a1d11e3a74f0bad`.
 - **Names in the old texts below** (`plan-20.md`, `scripts-17-21.md`, `webreel`) mean these removed files.

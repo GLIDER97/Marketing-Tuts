@@ -127,7 +127,7 @@ The owner: "find out all the pattern or analyses that made those videos perform 
 - Never write a key in a file, a command or the chat. On error 401 or 403, ask with the secure form.
 - The GitHub repository is public for now, so no private details in it. Do not commit MP4s.
 
-**Git: everything goes to `main`** (the owner: "put everything to main branch"). Always fetch first, other sessions work here too. After every commit `git push origin HEAD:main`, never by force: if `main` has something newer, fetch and merge first. On 1 January 2027 the owner had the old working branches deleted. Only the owner can change the default branch (GitHub settings, a session gets 403).
+**Git: everything goes to `main`** (the owner: "put everything to main branch"). Always fetch first, other sessions work here too. After every commit `git push origin HEAD:main`, never by force: if `main` has something newer, fetch and merge first. The owner wants no working branches left (1 January 2027). A session cannot delete branches or change the default branch (403), so the owner does both on GitHub. **Open:** the default branch is still `claude/tender-bohr-81fh5e`, which is old, so a new session must first check that it has the newest `main`: `git fetch origin main && git checkout -B main origin/main`.
 
 ## Tools and skills
 - **`viral-script`** (changed here): use it for every reel script, with 3 openings and a picture for every line. It reads `voice.md`, which does not exist yet: it needs 3 or 4 lines typed by the owner the way they talk to a friend, without private details. Its `lint_script.py` checks Hindi and Hinglish.
