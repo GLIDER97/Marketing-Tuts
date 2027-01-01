@@ -24,12 +24,12 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 | 11 to 16 | `gulab`, `cockroach`, `gullak`, `deewar`, `speaker`, `gola` | sent |
 | 17 | `ghanti`, महेश जी the insurance agent | sent: **"i am really impressed with this 17th reel, its really good"** |
 | 18 | `line`, आलिया the wedding planner | sent: **"its good"** |
-| next | `helmet` | first script by the new rules, **waits for the owner's yes** |
-| 19, 20, 21 | `truck`, `ghadi`, `mohar` | written by the old rules, never approved. Write them again by the new rules, or drop them: `truck` is the strongest, the stamps of `mohar` are too small to see |
-| 22 to 25 | in `plan-20.md` | no scripts. Each topic must pass the test of rule A first. Weak there: 22 (a book, paper) and 23 (saying no cannot be seen) |
+| 19 | `helmet`, जीतू the helmet seller | sent on 1 January 2027, the first one by the new rules. **Open:** the owner's word on it |
+| later | `truck`, `ghadi`, `mohar` | written by the old rules, never approved. Write them again by the new rules, or drop them: `truck` is the strongest, the stamps of `mohar` are too small to see |
+| later | topics 22 to 25 in `plan-20.md` | no scripts. Each topic must pass the test of rule A first. Weak there: 22 (a book, paper) and 23 (saying no cannot be seen) |
 
 - **New since 1 January 2027:** the owner dropped the old story rules for "these new once that actually worked" (see "The winning pattern"). Study: `growth-study.md`.
-- **First script by the new rules: `viral/helmet/`** (जीतू hits his own new helmets with a hammer, easy to read: `viral/helmet/script.md`, second version after the six videos). **It waits for the owner's yes to the script and its characters.** No voice and no drawing before.
+- **First reel by the new rules: `viral/helmet/`** (reel 19, 110 seconds, जीतू hits his own new helmets with a hammer). Copy its folder for the next reel: it is the example for the new order of the story, reel 17 stays the example for the voice.
 - **Recommended, not answered yet:** post reel 17 next, before 11 to 16, because it is the only finished one told in the new way.
 - **Never change a finished reel without asking** (story, look, voices, ending).
 - **Reel 17 is the example for the way of telling:** a person tells the story and the people speak themselves (the owner: "i really like this type of storytelling"). Read its `script.json` before writing a new script. Always a new story, never a second version of this one.

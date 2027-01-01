@@ -13,7 +13,7 @@ with ThreadPoolExecutor(4) as p:
     p.submit(run, 'ffmpeg', '-y', '-v', 'error', '-i', V, '-vf', 'fps=2,scale=160:-1,tile=16x10', '-frames:v', '1', W + '/all.jpg'); rules = p.submit(run, sys.executable, 'tools/check_rules.py', r)
     d = run('ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,width,height,duration', '-of', 'default=nw=1', V); loud, pics, rules = loud.result(), pics.result(), rules.result()
 w, h = [int(re.search(k + r'=(\d+)', d).group(1)) for k in ('width', 'height')]; T = [float(x) for x in re.findall(r'duration=([\d.]+)', d)]
-say((w, h) == (1080, 1920), f'size {w}x{h}'); say(max(T) <= 80, f'length {max(T):.1f} seconds (80 at most)'); say(len(T) == 2 and abs(T[0] - T[1]) < .2, 'picture and sound have the same length')
+say((w, h) == (1080, 1920), f'size {w}x{h}'); say(max(T) <= 120, f'length {max(T):.1f} seconds (120 at most)'); say(len(T) == 2 and abs(T[0] - T[1]) < .2, 'picture and sound have the same length')
 i = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', loud)[-1]); say(-15.5 < i < -12.5, f'loudness {i} LUFS (about -14)')
 g = re.findall(r'black_start:([\d.]+)', pics); say(not g, f'black pictures at {g}' if g else 'no black pictures'); g = re.findall(r'freeze_start: ([\d.]+)', pics); say(not g, f'picture stands still at {g}' if g else 'the picture never stands still')
 c = W + '/cover.jpg'

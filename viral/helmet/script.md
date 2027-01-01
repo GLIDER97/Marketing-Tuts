@@ -1,7 +1,7 @@
 # Script by the new rules, second version: वो अपने ही नए helmet पर हथौड़ा क्यों मारता था? 🔨
 
 - **Business:** helmet shop on a street. **People learn:** do not praise your product, show it, and show it on the customer's own thing.
-- **Length:** about 117 seconds, told as quickly as reel 17. Nothing is recorded or drawn yet.
+- **Length:** about 117 seconds, told as quickly as reel 17. Approved by the owner ("Approve helmet script") and made as reel 19 on 1 January 2027, 110 seconds.
 - **People, all new:** जीतू (new, the hero, sells helmets: about 24, thin, big ears, a helmet strap like a necklace, blue shirt with rolled sleeves, hammer with a red handle); लकी भाई (new, the rival: about 38, round belly, gold sunglasses, shiny orange shirt, always chews); बच्ची (new, about 6, two small braids, a tooth is missing) and her पापा (new, small part, about 35, moustache, office bag); मकान मालिक (new, small part, with a lock as big as a plate).
 - **The story is made up.** The only two similar Shorts found are about washing helmets and a puncture shop.
 - **New after six videos were watched and heard** (`growth-study.md`, round 3): the storyteller says the act in one full sentence, the insult comes second, a clue is hidden at 47 seconds, the score board comes twice and turns around, the rival himself asks for the secret, the last line turns a sentence from the start around, and the question to the viewer moved to the first comment.
