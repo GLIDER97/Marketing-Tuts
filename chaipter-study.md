@@ -63,16 +63,7 @@ Not everything can be explained: the stories about a missing 5,000 and a candle 
 - **Likes do not show a winner:** the best 20 have 37 likes for 1,000 views, the weakest 20 have 50.
 - Their only story told by a thing (a sweet, for a festival) got 0.2x. One example, not proof.
 
-## 6. What we change (Claude's recommendation)
-1. **First 3 seconds:** the cheap customer speaks, or the impossible result. The storyteller says who it is only after that.
-2. **The worker is the hero, and one person stands against them,** speaks early, comes back at the end and accepts the new rule.
-3. **The hero finds the answer in the story.** The AI helper gets one shot after that, never six lines in the middle.
-4. **A small thing at the start solves the end.**
-5. One lesson, after the story. Chaipter teaches three, but we have 80 seconds, half of their time.
-6. No festival-only stories, no parts, no office or career stories.
-7. One reel a day at a fixed time, if enough finished reels are there.
-
-**What we keep:** 80 seconds, our speed, better drawings, a lesson with a setup to use the same day, honest numbers, fresh people.
+(Part 6, our old changes from this study, was replaced on 1 January 2027 by "The winning pattern" in `CLAUDE.md`. Where this file and that differ, `CLAUDE.md` counts: the storyteller says the act first, and the length is 95 to 120 seconds.)
 
 ## 7. Read again on 30 December 2026, for the scripts
 The owner: "topics selection, hook, storytelling, etc. ... Chaipter ke top performing videos ke jese chahiye". The spoken words of 7 winners (2x or more) were read again from start to end.
@@ -84,4 +75,4 @@ The owner: "topics selection, hook, storytelling, etc. ... Chaipter ke top perfo
 6. **The insult of the start comes back at the end,** turned around: "वरना ख़ाली ही लौटोगे" becomes his empty pocket.
 
 **Topics, counted again with 65 Shorts:** the ones above 2x are price stories (repair, design, editor, photographer, juice), a rival, one big client, a partner, a shop that changed. No AI in any of them. The one Short about AI got 0.5x, too many choices 0.8x.
-**What we cannot take over:** their winners run about 170 seconds, ours 80 at most (the owner's rule). So one lesson, one helper, one place less. Views are a clue, never a promise.
+Views are a clue, never a promise.

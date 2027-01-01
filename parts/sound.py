@@ -69,3 +69,11 @@ def slam(): return put((0, thud(62, .4) * 1.1), (0, clap() * .9), (.02, clunk() 
 def thunder(d=1.3): t = T(d); return fade(filt(np.random.randn(len(t)), 'low', 260) * np.exp(-2.6 * t) * 1.1 + filt(np.random.randn(len(t)), 'band', [900, 5000]) * np.exp(-16 * t) * .4, .003, .3)
 def chain(): return put(*[(i * .045, bell(98 + (i * 5) % 7, .25) * .3) for i in range(7)])
 def step(): return click(500, .05, 60) * .6
+# from reel 19
+def bonk(): t = T(.5); return put((0, thud(70, .45) * 1.3), (0, click(950, .08, 45) * 1.1), (0, np.sin(2 * np.pi * 410 * t) * np.exp(-t * 20) * .5), (.004, bell(76, .5) * .22))      # the hammer on the strong helmet
+def shatter(): return put((0, thud(58, .8) * 1.3), (0, filt(noise(.5), 'high', 1800) * env(.5, .001, 9) * 1.0), (0, clap() * 1.4), (.02, rip(.3) * .8), *[(.12 + .9 * rng.random() ** 1.4, click(rng.uniform(1800, 5200), .05, 80) * rng.uniform(.25, .8)) for _ in range(34)])  # something hard breaks into pieces
+def deep(): t = T(.22); return put((0, np.sin(2 * np.pi * 210 * t) * np.exp(-t * 26) * .9), (0, click(700, .05, 70) * .7))           # knocking on a good helmet
+def hollow(): t = T(.16); return put((0, np.sin(2 * np.pi * 560 * t) * np.exp(-t * 34) * .8), (0, click(1700, .04, 90) * .8))       # knocking on a thin one
+def rattle(d): t = T(d); return fade(filt(noise(d), 'band', [300, 3200]) * (.35 + .65 * (np.sin(2 * np.pi * 26 * t) > 0)) * .5, .02, .03)  # a shutter that goes up or down
+def whistle(): t = T(.5); return fade(np.sin(2 * np.pi * np.cumsum(2350 + 130 * np.sign(np.sin(2 * np.pi * 27 * t))) / SR) * .16 * ((t < .17) | (t > .24)), .01, .05)  # a police whistle
+def water(d): return fade(filt(noise(d), 'band', [700, 3600]) * .22, .05, .1)  # a tap that runs

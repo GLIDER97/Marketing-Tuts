@@ -20,7 +20,5 @@ Customer 'सोचकर बताता हूँ' बोलता है? �
 1 reel = 1 कहानी + 1 sales skill
 Freelancers, coaches और छोटे business के लिए
 
-**Last line of every reel:** "Sales और business बढ़ाना सीखने के लिए follow कीजिए।" in place of "AI से sales और business बढ़ाने के लिए follow कीजिए।"
-
 ## Rule
 No promises or numbers (like "10x sales" or follower counts) until there are real results.
