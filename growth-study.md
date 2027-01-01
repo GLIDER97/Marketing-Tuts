@@ -5,7 +5,7 @@ The owner asked for it: find faceless channels that got millions of views and ma
 ## What was studied, and what was not
 - 39 searches, 1,271 channels saved, **26 fast-growing channels read in full (453 videos)**. Then 16 more searches to test the findings.
 - Read: dates, lengths, views, titles, the story texts under the videos, top comments, 3 still pictures from each of 24 winning videos.
-- **Not seen: the moving videos and the sound.** YouTube asks for a sign-in here. So cut speed, voice and music are not in this study.
+- **Not seen: the moving videos and the sound.** YouTube asks for a sign-in here. So cut speed, voice and music are not in this study. For one channel of this kind, cut speed and spoken words are in `chaipter-study.md`.
 - **Instagram could not be checked.** Two profiles opened (the names of Zelva and Paise Ka Pench, both with 0 posts, maybe not even theirs), then Instagram asked for a login. All facts are from YouTube Shorts. It is a clue for Instagram, not proof.
 - A Shorts view is counted at every start, even without watching: https://techcrunch.com/2025/03/26/youtube-is-changing-how-youtube-shorts-views-are-counted
 
@@ -104,39 +104,39 @@ Money tails shows it best. About 30 of its stories use the same steps and stayed
 
 **A danger:** YouTube stops earnings for channels with near-identical mass-made videos, and for AI persons who talk about health and finance: https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/ Our stories are different each time, so keep it like that.
 
-## What we do differently today
-| Winners | Our reels |
-|---|---|
-| A person does something that looks wrong | A person has a problem |
-| A rival next door | No rival |
-| People laugh at the hero, later they are wrong | Rare |
-| Told simply about a person | Told by an object (stool, phone, sock). None of the 29 winners does this as far as the texts show |
-| Dhaba, golgappa, puncture shop | Video editor, web developer, logo designer |
-| The secret is about people | The secret is a skill or a tool |
-| 100 seconds and more | 80 at most |
-| No setup, one question | Setup, next reel, follow |
+## How our reels compare
+On 1 January 2027, 8 of our 17 finished reels are on YouTube, with 7 to 1,509 views. All 8 belong to the older way of telling (mostly told by a thing, the secret is a tool). **Reel 17, the first one told in the new way, is not posted yet, so no viewer has tested it.** (Reel 18 is half new: a strong story, but still told by a thing.)
 
-Our look, the captions, the fast pictures and the strong last line already fit.
+| The winners | Our guidelines since 30 December | Still missing |
+|---|---|---|
+| A person tells it, people speak | Yes | |
+| Somebody insults or laughs at the hero | Yes, in the first line | |
+| It gets worse, numbers move | Yes | |
+| The secret is about people, AI is outside | Yes | |
+| The last line turns it around | Yes | |
+| A strange act, clear in the first picture | Often only in the title | **Show it in second 1** |
+| A rival does it the normal way, side by side | Only in reel 21 | **Use it more often** |
+| One question to argue about | No | **Add it, at least in the first comment** |
+| 100 seconds and more | 80 at most | **Test once** |
 
-## Recommendation: a test of 5 reels
-1. **The eight steps** above for every test reel. The selling skill is the secret (step 6), its name comes in one short line after it. The AI helper goes into the text below the video, not into the reel.
-2. **Service people that everybody knows from the street.** It keeps the rule "a different service business every time".
-3. **95 to 120 seconds.** This needs the owner's yes, because the limit is 80.
-4. **Told simply by a storyteller,** not by an object.
-5. **A short end:** the question of the story, then "ऐसी ही कहानी के लिए follow कीजिए". Setup in the text.
-6. **One reel a day for 5 days,** on Instagram and YouTube.
-7. **Judge after 7 days** by the share of people who keep watching, sends and new followers. The one that wins gets a second story of the same kind at once.
+**This fits `chaipter-study.md`:** price, rival, insult, things getting worse, one short sentence. Two differences, said openly: there "क्यों" in the title helped (1.6x), here a question made no difference. There winners and weak ones were equally long (172 seconds), so length alone does not make a winner.
 
-**Five own stories (ideas only, no copies, science to check before the script):**
-| Hero | The act that looks wrong | The rival | The secret (selling skill) |
+**The waiting scripts against the eight steps:**
+| Reel | Strange act | Rival | What to add |
 |---|---|---|---|
-| Car mechanic | He drinks chai and asks questions, he does not open the bonnet | Opens the whole engine, bill ₹8,000 | Ask first, sell later. The fault costs ₹10 |
-| Puncture man | He hangs every nail he pulls out on a board | A shiny machine for ₹2 lakh | Show the work, and people trust the price |
-| Mehndi artist | She takes ₹200 for one finger as a trial | Free trial, the whole street comes and nobody books | A small paid step shows who is serious |
-| Plumber | His sign says "शहर का सबसे महँगा plumber" | "सबसे सस्ता" | Say the objection yourself, before the customer does |
-| Tailor | He sends customers to the shop opposite | Takes every job and is late with all | Say no honestly, and people trust your yes |
+| 19, truck | Half price, but he chooses the date | none, the cheap customer stands against him | the question: "आप आधा दाम लेते?" |
+| 20, watch | ₹700 for 40 seconds | none, the angry customer stands against her | the question: "40 second के ₹700, सही या ग़लत?" |
+| 21, laundry | Two free stamps before the customer paid | **yes, ₹10 cheaper across the street** | closest to the winners, so the best one for a longer test |
 
-**Start with the mechanic:** the act is clear in one picture, the rival is funny, and the secret is our main skill.
+## Recommendation
+1. **Keep the approved plan and scripts 19 to 21.** They already follow most of this pattern. No new plan.
+2. **Add the three missing things** to every script from now on: act in the first picture, rival if the story allows it, one question.
+3. **Make reel 21 longer, 95 to 110 seconds,** as one test. This needs the owner's yes, because the limit is 80.
+4. **Post reel 17 next,** before 11 to 16, to see if viewers like the new way of telling. Then 18, because 17 ends with its question. Reels 11 to 15 do not point to a next reel, so they can come later. Only reel 16 loses its link to 17.
+5. **One reel a day, same time.** Judge each one after 7 days by the share of people who keep watching, sends and new followers.
+6. **When one reel clearly beats the others, make the next three of the same kind at once,** with new people and a new business.
+
+**One idea for after reel 25** (not a script, the science is not checked): a plumber whose sign says "शहर का सबसे महँगा plumber", next to one with "सबसे सस्ता". The secret: say the customer's doubt yourself, before he does.
 
 ## Next step for a deeper look
 To see cut speed, first seconds and sound, Claude needs the video files. The best five: [Ulta board](https://youtube.com/shorts/ak5hLCKYbxk), [Jhooth se kamaai](https://youtube.com/shorts/tnQMM8_lKb4), [Chachi ka dhaba](https://youtube.com/shorts/1YvOD8tMtMQ), [15 feet gaddha](https://youtube.com/shorts/hCL6dNw7C_I), [The samosa seller](https://youtube.com/shorts/D44iexgd6rQ). The tool for it is ready: `python3 tools/yt.py watch <file.mp4> --every 1 --lang hi`. Only for learning, never to use their pictures, sound or words.

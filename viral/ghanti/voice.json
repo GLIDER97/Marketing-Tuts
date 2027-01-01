@@ -1,0 +1,27 @@
+{
+ "cast": {"story": "brian", "mahesh": "eric", "sharma": "callum"},
+ "pitch": {"mahesh": 0.93, "sharma": 1.04},
+ "tight": 0.28,
+ "lines": [
+  {"id": "1", "who": "sharma", "say": "[panicked loud whisper, hiding from a visitor] शशश! इंश्योरेंस वाला है। बोलो, घर पर कोई नहीं!", "cap": "“शशश!|Insurance वाला है।|बोलो,/घर पर/कोई नहीं!”", "gap": 0.12, "speed": 1.08},
+  {"id": "2", "who": "story", "say": "[amused storyteller, brisk] पूरा घर सोफ़े के पीछे। महेश जी के साथ, रोज़ यही होता।", "cap": "पूरा घर/sofa के पीछे।|महेश जी के साथ/रोज़ यही होता।", "gap": 0.2, "speed": 1.08},
+  {"id": "3", "who": "story", "say": "[secretive, promising] पर आख़िर में, यही शर्मा जी उन्हें ख़ुद फ़ोन करके बुलाएँगे।", "cap": "पर आख़िर में,|यही शर्मा जी/उन्हें ख़ुद/phone करके/बुलाएँगे।", "gap": 0.35, "speed": 1.08},
+  {"id": "4", "who": "story", "say": "[quick storyteller] वो सबसे कहते,", "cap": "वो सबसे कहते,", "gap": 0.35, "speed": 1.08},
+  {"id": "4b", "who": "mahesh", "say": "[ominous, leaning in, frightening] कल को आपको कुछ हो गया, तो?", "cap": "“कल को आपको/कुछ हो गया,|तो?”", "gap": 0.12, "speed": 1.05},
+  {"id": "5", "who": "sharma", "say": "[angry, shouting at the door] डराकर पैसे माँगते हो? कोई और काम देखो!", "cap": "“डराकर पैसे/माँगते हो?|कोई और काम/देखो!”", "gap": 0.3, "speed": 1.08},
+  {"id": "6", "who": "story", "say": "[storyteller, sinking, sad] पहले महीने चार पॉलिसी बिकीं, फिर एक, फिर ज़ीरो।", "tight": 0.4, "cap": "पहले महीने/चार policy बिकीं,|फिर एक,|फिर ज़ीरो।", "gap": 0.4, "speed": 1.08},
+  {"id": "7", "who": "story", "say": "[suspense, curious] फिर एक दिन अस्पताल में, बिल भरते शर्मा जी दिखे। महेश जी क्या बोले?", "cap": "फिर एक दिन/अस्पताल में,|bill भरते/शर्मा जी दिखे।|महेश जी/क्या बोले?", "gap": 0.45, "speed": 1.08},
+  {"id": "8", "who": "story", "say": "[surprised, soft] पॉलिसी का नाम तक नहीं। बस पूछा,", "cap": "Policy का नाम/तक नहीं।|बस पूछा,", "gap": 0.5, "speed": 1.08},
+  {"id": "8b", "who": "mahesh", "say": "[gentle, warm, honestly caring] बेटे का हाथ कैसा है?", "cap": "“बेटे का हाथ/कैसा है?”", "gap": 0.15, "speed": 1.02},
+  {"id": "9", "who": "story", "say": "[amazed storyteller] और शर्मा जी, जो दो मिनट नहीं रुकते थे, बीस मिनट बोले।", "cap": "और शर्मा जी,|जो दो मिनट/नहीं रुकते थे,|बीस मिनट बोले।", "gap": 0.45, "speed": 1.08},
+  {"id": "10", "who": "story", "say": "[wise, clear, a discovery] महेश जी समझ गए। डर दिखाओ, तो लोग भागते हैं। हाल पूछो, तो बताते हैं।", "cap": "महेश जी/समझ गए।|डर दिखाओ,/तो लोग भागते हैं।|हाल पूछो,/तो बताते हैं।", "gap": 0.4, "speed": 1.06},
+  {"id": "11", "who": "story", "say": "[brisk, hopeful] अब हर दरवाज़े पर, एक ही सवाल,", "cap": "अब हर दरवाज़े पर/एक ही सवाल,", "gap": 0.4, "speed": 1.08},
+  {"id": "11b", "who": "mahesh", "say": "[friendly, calm, curious] अस्पताल का बिल, आख़िरी बार कब भरा?", "cap": "“अस्पताल का bill/आख़िरी बार/कब भरा?”", "gap": 0.12, "speed": 1.05},
+  {"id": "12", "who": "story", "say": "[clear, wise, memorable] पहले पूछो, फिर बेचो। पॉलिसी का नाम, सबसे आख़िर में।", "tight": 0.36, "cap": "पहले पूछो,|फिर बेचो।|Policy का नाम/सबसे आख़िर में।", "gap": 0.5, "speed": 1.05},
+  {"id": "13", "who": "story", "say": "[excited storyteller] हफ़्ते बाद फ़ोन बजा।", "cap": "हफ़्ते बाद/phone बजा।", "gap": 0.45, "speed": 1.06},
+  {"id": "13b", "who": "sharma", "say": "[warm, proud, a little shy, laughing] महेश जी, घर आइए। आज हम सोफ़े पर बैठे हैं, पीछे नहीं!", "cap": "“महेश जी,/घर आइए।|आज हम sofa पर/बैठे हैं,|पीछे नहीं!”", "gap": 0.3, "speed": 1.06},
+  {"id": "14", "who": "story", "say": "[warm, friendly, brisk] पूरा सेटअप नीचे लिखा है। जो डराकर बेचता है, उसे भेजिए।", "cap": "पूरा setup/नीचे लिखा है।|जो डराकर/बेचता है,|उसे भेजिए।", "gap": 0.6, "speed": 1.08},
+  {"id": "15", "who": "story", "say": "[mysterious, half whispering] अगली रील में, शादी से दो दिन पहले, फ़ोन क्यों बंद हुआ?", "cap": "अगली reel में,|शादी से/दो दिन पहले|phone क्यों/बंद हुआ?", "gap": 0.4, "speed": 1.06},
+  {"id": "16", "who": "story", "say": "[warm, friendly, brisk] और ए आई से सेल्स और बिज़नेस बढ़ाने के लिए, फ़ॉलो कीजिए।", "cap": "और AI से/sales और business/बढ़ाने के लिए/follow कीजिए।", "gap": 0.35, "speed": 1.08}
+ ]
+}

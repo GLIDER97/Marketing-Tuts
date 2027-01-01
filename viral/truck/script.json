@@ -1,0 +1,156 @@
+{
+ "title": "ख़ाली truck से उसने पैसे कैसे कमाए? 🚚",
+ "language": "hi",
+ "label": "नौ में चलो, वरना ख़ाली!",
+ "lead": "Hook 1: the cheap customer says a price and an insult in one breath. Everybody who works with a price knows this sentence.",
+ "style": {
+  "accent": "#FFCF33"
+ },
+ "hooks": [
+  {
+   "shape": "The customer speaks",
+   "label": "नौ में चलो, वरना ख़ाली!",
+   "say": "“अठारह हज़ार? नौ में चलो, वरना ख़ाली ही लौटोगे!”"
+  },
+  {
+   "shape": "The end first",
+   "label": "आधे दाम से बचा truck",
+   "say": "उसने आधा दाम लिया, और उसी से उसका truck बिकने से बच गया।"
+  },
+  {
+   "shape": "The contradiction",
+   "label": "भरा गया, ख़ाली लौटा",
+   "say": "जाते समय truck भरा, लौटते समय ख़ाली। Diesel दोनों बार पूरा।"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b1",
+   "who": "वर्मा जी",
+   "say": "“अठारह *हज़ार*? नौ में चलो, वरना *ख़ाली* ही लौटोगे!”",
+   "scene": "Verma ji, thin, a tiny umbrella in the sun and a file under the arm, bends into the window of a painted truck and holds up nine fingers. On the price card: ₹18,000."
+  },
+  {
+   "id": "b2",
+   "who": "कहानीकार",
+   "say": "बंटी घर shift करता था। *मना* किया, तो truck सच में ख़ाली लौटा।",
+   "scene": "Bunty, gamcha on the shoulder, tape rolls on the wrist like bangles, folds his arms. Cut: the open back of the truck, empty, one onion rolls through it."
+  },
+  {
+   "id": "b3",
+   "who": "कहानीकार",
+   "say": "पर एक दिन, यही वर्मा जी *पूरे* अठारह हज़ार गिनकर देंगे।",
+   "scene": "TEASE. In the mirror of the truck Verma ji stands with the umbrella and laughs. His wallet opens a tiny gap and shuts at once."
+  },
+  {
+   "id": "b4",
+   "who": "कहानीकार",
+   "say": "हर बार यही होता। जाते समय भरा, लौटते समय ख़ाली, diesel *दोनों* बार पूरा।",
+   "scene": "The road from above, two ways side by side: up a truck packed to the roof, down the same truck empty. Two fuel pumps count the same: ₹4,800, ₹4,800."
+  },
+  {
+   "id": "b5",
+   "who": "कहानीकार",
+   "say": "पहले महीने किराया रुका, दूसरे में helper गया, तीसरे में truck *बिकने* वाला था।",
+   "scene": "Three pictures: a lock on the office, an empty seat with a folded towel, a man with chalk who writes a price on the tyre: बिकाऊ है."
+  },
+  {
+   "id": "b6",
+   "who": "कहानीकार",
+   "say": "तभी सड़क पर एक लड़की दिखी, अपने *पलंग* पर बैठी। क्यों?",
+   "scene": "REHOOK. Evening road, warm low sun. A girl sits on a bed at the roadside, with a lamp, a bucket and a cat in a basket. The brakes squeak, everything holds still."
+  },
+  {
+   "id": "b7",
+   "who": "सना",
+   "say": "“भैया, पैसे कम हैं, पर *जल्दी* भी नहीं। जब ख़ाली लौटो, तब ले जाना।”",
+   "scene": "She says it easily and swings her feet from the bed. The cat yawns. Bunty's eyebrow goes up."
+  },
+  {
+   "id": "b8",
+   "who": "कहानीकार",
+   "say": "बंटी समझ गया। जिसे जल्दी है, वो *पूरा* दाम देगा। जिसे सस्ता चाहिए, वो *इंतज़ार* करेगा।",
+   "scene": "In the cabin his tape makes two boxes on the windscreen: left a man with a running watch and ₹18,000, right the girl with the cat and ₹9,000."
+  },
+  {
+   "id": "b9",
+   "who": "कहानीकार",
+   "say": "उसने truck के पीछे लिखवाया, “लौटते समय आधा दाम। तारीख़ *मेरी*।”",
+   "scene": "Bunty on a paint bucket, torch in the mouth, brush in the hand. Golden letters under the old words फिर मिलेंगे."
+  },
+  {
+   "id": "b10",
+   "who": "कहानीकार",
+   "say": "अगले महीने truck *दोनों* तरफ़ भरकर चला।",
+   "scene": "The road from above again, now both ways full: bed, lamp, fridge, a piano, the cat on top. The man with the chalk wipes his price off."
+  },
+  {
+   "id": "b11",
+   "who": "कहानीकार",
+   "say": "इसे कहते हैं, *ख़ाली* *समय* बेचना।",
+   "scene": "ANSWER. An empty barber chair, an empty classroom, an empty table. On each lands the same small sign: दोपहर, आधा दाम. Big words: ख़ाली समय बेचो, शर्त अपनी रखो."
+  },
+  {
+   "id": "b12",
+   "who": "कहानीकार, वर्मा जी, बंटी",
+   "say": "फिर वर्मा जी आए। “अरे, आधे वाला! *कल* चाहिए।” “कल चाहिए, तो *पूरा* दाम।”",
+   "scene": "The same window, the same tiny umbrella, nine fingers. Bunty leans out relaxed and points with the thumb to the back: तारीख़ मेरी."
+  },
+  {
+   "id": "b13",
+   "who": "कहानीकार",
+   "say": "पूरे पैसे मिले। इस बार ख़ाली लौटी, तो वर्मा जी की *जेब*।",
+   "scene": "₹18,000 on the bonnet. Verma ji pulls his trouser pocket inside out, the onion from the beginning rolls out of it."
+  },
+  {
+   "id": "b14",
+   "who": "कहानीकार",
+   "say": "पूरा setup नीचे लिखा है। जिसकी दोपहर *ख़ाली* जाती है, उसे भेजिए।",
+   "scene": "A shop in the afternoon, the owner asleep on the counter, a small sign falls in front of him. Name: @vipulsingh_ai."
+  },
+  {
+   "id": "b15",
+   "who": "कहानीकार",
+   "say": "अगली reel में, उसने चालीस second के *सात* *सौ* क्यों लिए?",
+   "scene": "PUSH. On the dashboard a small round watch. The camera dives into it, behind the glass a big eye with a loupe looks back."
+  },
+  {
+   "id": "b16",
+   "who": "कहानीकार",
+   "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
+   "scene": "The truck drives away, on its back now stands the follow button."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "A truck that comes back empty still costs money: common in India, exact numbers differ, so none is named",
+   "where": "https://www.clickpost.ai/blog/logistics-cost-statistics-india (secondary)"
+  },
+  {
+   "claim": "Movers give a lower price for a flexible date (one mover blog says 15-20%, not checked)",
+   "where": "https://www.rehousingpackers.in/blog/reduce-luggage-delivery-fees-guide, search summary, 2026-12-30"
+  },
+  {
+   "claim": "₹18,000, half price, ₹4,800 diesel",
+   "where": "our example in a made-up story. The text shows how to find your own lowest price"
+  },
+  {
+   "claim": "Used household goods need no e-way bill, other goods above ₹50,000 normally do. Only for the text, check again before posting",
+   "where": "https://www.taxmann.com/post/blog/e-way-bill-rules, search summary, 2026-12-30"
+  }
+ ],
+ "cast": [
+  {
+   "name": "बंटी",
+   "look": "new, the hero, packers and movers: about 27, strong arms, checked gamcha on the shoulder, tape rolls on the wrist like bangles, always whistles"
+  },
+  {
+   "name": "वर्मा जी",
+   "look": "new, the one who stands against him: about 50, thin, tiny umbrella in every weather, a file under the arm, counts on the fingers"
+  },
+  {
+   "name": "सना",
+   "look": "new, helper: student with short curly hair, sits on her bed at the roadside, a cat in a basket"
+  }
+ ]
+}

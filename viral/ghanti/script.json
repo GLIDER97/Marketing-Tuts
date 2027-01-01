@@ -1,136 +1,124 @@
 {
  "title": "उसे देखकर सब दरवाज़ा क्यों बंद करते थे? 🚪",
  "language": "hi",
- "label": "शशश… कोई साँस मत लेना",
- "lead": "Hook 1: everybody has hidden at home from a visitor. One picture, and the viewer already laughs and takes a side.",
+ "label": "शशश! Insurance वाला है",
+ "lead": "Hook 1: everybody has hidden at home from a visitor. The customer speaks first, and nobody is introduced.",
  "style": {
   "accent": "#FFCF33"
  },
  "hooks": [
   {
-   "shape": "Instant recognition",
-   "label": "शशश… कोई साँस मत लेना",
-   "say": "महेश जी की घंटी बजी, और पूरा घर sofa के पीछे छुप गया।"
+   "shape": "The customer speaks",
+   "label": "शशश! Insurance वाला है",
+   "say": "“शशश! Insurance वाला है। बोलो, घर पर कोई नहीं!”"
   },
   {
-   "shape": "The real-life why",
-   "label": "कल का डर कोई नहीं ख़रीदता",
-   "say": "“कल को आपको कुछ हो गया तो?” सुनते ही दरवाज़ा बंद क्यों होता है?"
+   "shape": "The insult",
+   "label": "डराकर पैसे माँगते हो?",
+   "say": "“लोगों को डराकर पैसे माँगते हो? कोई और काम देखो!”"
   },
   {
-   "shape": "The object truth",
-   "label": "मैंने सब देखा है",
-   "say": "मैं दरवाज़े की आँख हूँ, मुझे पता है अंदर कौन छुपा है।"
+   "shape": "The end first",
+   "label": "जिसने भगाया, उसी ने बुलाया",
+   "say": "जिस घर ने उसे सबसे ज़्यादा भगाया, उसी घर ने ख़ुद phone किया।"
   }
  ],
  "beats": [
   {
    "id": "b1",
-   "who": "दरवाज़े की आँख",
-   "say": "महेश जी की घंटी बजी, और पूरा घर sofa के पीछे *छुप* गया।",
-   "scene": "A living room in the evening. Ding dong. In one second father, mother, grandmother and a boy with a plaster arm dive behind the sofa. Four pairs of eyes, one dog tail."
+   "who": "शर्मा जी",
+   "say": "“शशश! Insurance वाला है। बोलो, घर पर कोई *नहीं*!”",
+   "scene": "A living room in the evening, the bell rings. Sharma ji, finger on the lips, eyes wide, right in front of the camera. Behind him his wife and the boy are already in the air on the way behind the sofa."
   },
   {
    "id": "b2",
-   "who": "दरवाज़े की आँख",
-   "say": "मैं दरवाज़े की *आँख* हूँ। बाहर insurance agent, अंदर चार लोग, साँस रोके।",
-   "scene": "The round brass eye in a green door looks out, then turns inside. Seen through it, bent like a fish bowl: Mahesh ji with a huge smile and a bag full of files."
+   "who": "कहानीकार",
+   "say": "पूरा घर sofa के पीछे। महेश जी के साथ रोज़ यही *होता*।",
+   "scene": "Four pairs of eyes over the edge of the sofa. Outside the door Mahesh ji with a tie too short and a bag that never closes, he smiles at the shut door and waits."
   },
   {
    "id": "b3",
-   "who": "दरवाज़े की आँख",
-   "say": "पर आज यही घर उन्हें ख़ुद चाय पर *बुलाएगा*।",
-   "scene": "TEASE. On the kitchen shelf a fifth cup without an owner. It moves by itself to the front and steams, the eye winks."
+   "who": "कहानीकार",
+   "say": "पर आख़िर में, यही शर्मा जी उन्हें ख़ुद phone करके *बुलाएँगे*।",
+   "scene": "TEASE. The phone on the little table next to the sofa lights up for a blink. Sharma ji looks at it and shakes his head: never."
   },
   {
    "id": "b4",
-   "who": "दरवाज़े की आँख, महेश जी",
-   "say": "महेश जी हर दरवाज़े पर कहते, “कल को आपको कुछ *हो* *गया*, तो?”",
-   "scene": "A long corridor of doors. He leans forward, the light turns blue, thunder, the plant next to him lets its leaves fall."
+   "who": "कहानीकार, महेश जी",
+   "say": "वो सबसे कहते, “कल को आपको कुछ *हो* *गया*, तो?”",
+   "scene": "A long corridor of doors. He leans forward, the light turns blue, thunder, the plant next to him lets its leaves fall. Bang: the door is shut."
   },
   {
    "id": "b5",
-   "who": "दरवाज़े की आँख",
-   "say": "और हो जाता था। दरवाज़ा *बंद*।",
-   "scene": "Bang, bang, bang: the doors shut one after the other like dominoes, down the whole stairs. His tie is caught in the last one."
+   "who": "शर्मा जी",
+   "say": "“*डराकर* पैसे माँगते हो? कोई और काम देखो!”",
+   "scene": "Sharma ji through the small gap of the door, red face, the chain still on. Mahesh ji from behind, small, the bag slips from his hand."
   },
   {
    "id": "b6",
-   "who": "दरवाज़े की आँख",
-   "say": "फिर Claude AI की एक free *skill* बोली, कल का डर नहीं, बीता हुआ *सच* पूछो।",
-   "scene": "He sits alone on the stairs, shoes next to him, the phone lights his face, and he throws a cardboard thunder cloud down the stairs. One page, marker on \"Answers about real events are data\". The name of the skill is under a black bar. Small text: skill = AI को काम सिखाने वाली file."
+   "who": "कहानीकार",
+   "say": "पहले महीने चार policy बिकीं, फिर एक, फिर *ज़ीरो*।",
+   "scene": "A wall calendar, three pages fall: 4, 1, 0. On the last one he fills in a paper by the light of the stairs: नौकरी के लिए आवेदन."
   },
   {
    "id": "b7",
-   "who": "दरवाज़े की आँख",
-   "say": "अगले दिन फिर घंटी। पर सवाल *नया* था। कौन सा?",
-   "scene": "REHOOK. The family is already in the air on the way to the sofa and freezes. Outside he stands without the bag. He opens his mouth, no sound, the eye comes closer and closer."
+   "who": "कहानीकार",
+   "say": "फिर एक दिन अस्पताल में, bill भरते शर्मा जी दिखे। महेश जी क्या *बोले*?",
+   "scene": "REHOOK. A cash window, a long line. In front Sharma ji counts notes twice, beside him his boy with a fresh plaster arm. Mahesh ji stands behind them with a small bag of medicine. He opens his mouth, everything holds still."
   },
   {
    "id": "b8",
-   "who": "महेश जी",
-   "say": "“अस्पताल का bill आख़िरी बार *कब* भरा था?”",
-   "scene": "He says it softly, hands behind his back. Behind the sofa everybody slowly looks at the plaster arm of the boy."
+   "who": "कहानीकार, महेश जी",
+   "say": "Policy का नाम तक नहीं। बस पूछा, “बेटे का हाथ *कैसा* है?”",
+   "scene": "He pushes the insurance bag behind his back with the foot and bends down to the boy. The boy lifts the plaster, it is full of drawings."
   },
   {
    "id": "b9",
-   "who": "दरवाज़े की आँख, पापा",
-   "say": "अंदर से आवाज़, “पिछले महीने। बेटे का हाथ *टूटा* था।”",
-   "scene": "The father comes up from behind the sofa, first the hair, then the eyes. The boy lifts the plaster, it is full of drawings."
+   "who": "कहानीकार",
+   "say": "और शर्मा जी, जो दो मिनट नहीं रुकते थे, बीस मिनट *बोले*।",
+   "scene": "A bench in the corridor. Sharma ji talks with both hands, the clock above him runs from 5:10 to 5:30. Mahesh ji only nods."
   },
   {
    "id": "b10",
-   "who": "दरवाज़े की आँख",
-   "say": "फिर तीन छोटे सवाल। क्या हुआ, कितना लगा, किसका काम *रुका*?",
-   "scene": "Three small steps down into a deep, warm room, one light goes on at each step."
+   "who": "कहानीकार",
+   "say": "महेश जी समझ गए। डर दिखाओ, तो लोग *भागते* हैं। हाल पूछो, तो *बताते* हैं।",
+   "scene": "Split picture: left the corridor with all doors shut, right the same doors, one after the other a warm gap of light. He tears the job paper in two."
   },
   {
    "id": "b11",
-   "who": "दरवाज़े की आँख",
-   "say": "रक़म customer ने *ख़ुद* बोली। और मैं ख़ुद खुल गई।",
-   "scene": "The father speaks a number, it falls on the mat like a key. Chain, bolt and lock open by themselves, the whole door swings."
+   "who": "कहानीकार, महेश जी",
+   "say": "अब हर दरवाज़े पर एक ही सवाल, “अस्पताल का bill आख़िरी बार *कब* भरा?”",
+   "scene": "A new door. No bag, hands behind the back, he asks softly and then says nothing. The chain on the door goes down by itself."
   },
   {
    "id": "b12",
-   "who": "दरवाज़े की आँख",
-   "say": "चाय आई। Policy का नाम, सबसे *आख़िर* में।",
-   "scene": "The fifth cup from the start moves to him and steams. Only when it is empty he pulls one thin paper out of the bag. The thick files stay outside on the mat."
+   "who": "कहानीकार",
+   "say": "पहले पूछो, *फिर* बेचो। Policy का नाम, सबसे आख़िर में।",
+   "scene": "ANSWER. On a table: first a cup of tea, then a notebook with three answers, and only at the end, from the bag, one thin paper. Big words: पहले पूछो, फिर बेचो."
   },
   {
    "id": "b13",
-   "who": "दरवाज़े की आँख",
-   "say": "पहले पूछो, फिर बेचो। नाम है, *Consultative* *Selling*।",
-   "scene": "ANSWER. The eye turns like a lens, in it two pictures: left he talks and the door is shut, right he listens and the door is open. The big name stands on the door plate."
+   "who": "कहानीकार, शर्मा जी",
+   "say": "हफ़्ते बाद phone बजा। “महेश जी, घर आइए। आज हम sofa पर *बैठे* हैं, पीछे नहीं!”",
+   "scene": "The phone from the beginning lights up. The same living room, now the whole family sits on the sofa, stiff and proud, five cups on the table, one is free."
   },
   {
    "id": "b14",
-   "who": "दरवाज़े की आँख",
-   "say": "Helper है, *Discovery* *Questions*, GitHub पर free।",
-   "scene": "Real GitHub page, short. The black bar slides away like a bolt, yellow marker."
+   "who": "कहानीकार",
+   "say": "पूरा setup नीचे लिखा है। जो *डराकर* बेचता है, उसे भेजिए।",
+   "scene": "The boy draws a door on his plaster, it stands open. Name: @vipulsingh_ai."
   },
   {
    "id": "b15",
-   "who": "दरवाज़े की आँख",
-   "say": "फिर दूसरा agent आया। अब sofa के पीछे, महेश जी *भी* थे।",
-   "scene": "Ding dong. The same picture as at the start: father, mother, grandmother, boy, dog tail, and in the middle Mahesh ji with a tea cup and a biscuit in the mouth."
+   "who": "कहानीकार",
+   "say": "अगली reel में, शादी से दो दिन पहले phone क्यों *बंद* हुआ?",
+   "scene": "PUSH. The camera goes through the drawn door into the dark: a single gold wedding chair, on it a phone that goes black."
   },
   {
    "id": "b16",
-   "who": "दरवाज़े की आँख",
-   "say": "पूरा setup नीचे लिखा है। जो *डराकर* बेचता है, उसे भेजिए।",
-   "scene": "From behind the sofa a hand puts a small sign on top. Name: @vipulsingh_ai."
-  },
-  {
-   "id": "b17",
-   "who": "दरवाज़े की आँख",
-   "say": "अगली reel में, उसने एक customer को *सैंतालीस* घर क्यों दिखाए?",
-   "scene": "PUSH. The eye looks out into the dark corridor. At its end an old lift opens, its lamp shows 47. A thin man with a giant ring of keys falls out."
-  },
-  {
-   "id": "b18",
-   "who": "दरवाज़े की आँख",
+   "who": "कहानीकार",
    "say": "और AI से sales और business बढ़ाने के लिए *follow* कीजिए।",
-   "scene": "The brass eye blinks at the viewer, its lid falls like a shop shutter, on it the follow button."
+   "scene": "Mahesh ji rings at the follow button as if it was a door bell. It opens."
   }
  ],
  "sources": [
@@ -139,34 +127,26 @@
    "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-discovery-questions/SKILL.md (Sequencing rules), read 2026-12-28"
   },
   {
-   "claim": "The product enters only after the gap is established",
-   "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-discovery-questions/SKILL.md (Sequencing rules), read 2026-12-28"
+   "claim": "Asking follow-up questions makes people like you more, too many questions can do harm",
+   "where": "https://www.hks.harvard.edu/centers/cpl/publications/it-doesnt-hurt-ask-question-asking-increases-liking, read as summary"
   },
   {
-   "claim": "Every meaningful answer earns 2-3 follow-ups; let the prospect say the number",
-   "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-discovery-questions/SKILL.md (Sequencing rules), read 2026-12-28"
-  },
-  {
-   "claim": "Financial advice is a regulated area, so the skill says: flag it, do not guess the rules",
-   "where": "https://github.com/mbfinotti/sales-skills/blob/main/skills/sales-discovery-questions/SKILL.md (B2B and B2C), read 2026-12-28"
-  },
-  {
-   "claim": "MIT licence",
-   "where": "https://github.com/mbfinotti/sales-skills, read 2026-12-28"
+   "claim": "4, 1, 0 policies, 20 minutes",
+   "where": "our example in a made-up story"
   }
  ],
  "cast": [
   {
-   "name": "दरवाज़े की आँख",
-   "look": "new, tells the story: a round brass eye with a lid in a green door, the letter slot below is the mouth, the door chain an earring"
-  },
-  {
    "name": "महेश जी",
-   "look": "new, insurance agent: about 45, tie too short, side parting, one gold tooth, a black bag that never closes, sandals with socks"
+   "look": "new, the hero, insurance agent: about 45, tie too short, side parting, one gold tooth, a black bag that never closes, sandals with socks"
   },
   {
-   "name": "पापा and his family",
-   "look": "new, helpers: father in a sleeveless vest and a towel on the shoulder, mother, grandmother with thick glasses, a boy with a plaster arm full of drawings, a dog of which we only see the tail"
+   "name": "शर्मा जी",
+   "look": "new, the one who stands against him: about 40, vest and a towel on the shoulder at home, a shirt buttoned wrong in the hospital, big eyebrows"
+  },
+  {
+   "name": "Wife and boy",
+   "look": "new, small parts: wife with a braid and glasses, boy of 8 with a plaster arm full of drawings"
   }
  ]
 }
