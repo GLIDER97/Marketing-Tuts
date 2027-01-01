@@ -186,3 +186,12 @@ The owner saw the test shot and said: "its a really good insight you can save it
 **After every reel:** save new parts, one line for every mistake, the real minutes, and the owner's words (`making.md`, last section).
 
 **Also dropped:** the limit of 80 seconds, the ending with the line "पूरा setup नीचे लिखा है", titles of 5 to 8 words, and service businesses only.
+
+## First version of the winning pattern, for some hours on 1 January 2027
+Changed the same evening, after six videos were watched and heard (`growth-study.md`, third round):
+- The reel began with the insult of the rival. Now the storyteller says the act first.
+- The video ended with a question to the viewer, then the follow line. Now the question is in the first comment.
+- People had to speak in at least 4 lines. Now the insult and the turn are enough.
+- The secret came at about 70%, before the turn. Now the rival comes back and asks, then the secret comes.
+- New: the score board twice, the hidden clue, 1 to 2 seconds without words at the proof, 0.39 instead of 0.43 seconds a word.
+- The first helmet script was written by that version: commit `6455478`.

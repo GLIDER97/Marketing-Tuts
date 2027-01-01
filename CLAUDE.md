@@ -29,7 +29,7 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 | 22 to 25 | in `plan-20.md` | no scripts. Each topic must pass the test of rule A first. Weak there: 22 (a book, paper) and 23 (saying no cannot be seen) |
 
 - **New since 1 January 2027:** the owner dropped the old story rules for "these new once that actually worked" (see "The winning pattern"). Study: `growth-study.md`.
-- **First script by the new rules: `viral/helmet/`** (जीतू hits his own new helmets with a hammer, easy to read: `viral/helmet/script.md`). **It waits for the owner's yes to the script and its characters.** No voice and no drawing before.
+- **First script by the new rules: `viral/helmet/`** (जीतू hits his own new helmets with a hammer, easy to read: `viral/helmet/script.md`, second version after the six videos). **It waits for the owner's yes to the script and its characters.** No voice and no drawing before.
 - **Recommended, not answered yet:** post reel 17 next, before 11 to 16, because it is the only finished one told in the new way.
 - **Never change a finished reel without asking** (story, look, voices, ending).
 - **Reel 17 is the example for the way of telling:** a person tells the story and the people speak themselves (the owner: "i really like this type of storytelling"). Read its `script.json` before writing a new script. Always a new story, never a second version of this one.
@@ -50,7 +50,8 @@ Hindi Instagram reels for **@vipulsingh_ai**. Write to the owner in simple Engli
 - Careful with scrapers: many sites forbid them and can block accounts, and India has privacy rules. Check the tool's rules and the law before each such reel. Never teach bulk spam or collecting private people's data.
 
 ## The winning pattern: rules for every reel (since 1 January 2027)
-The owner: "find out all the pattern or analyses that made those videos perform great, then we will replicate that thing by in our videos by dropping our old rules and guidelines and implementing these new once that actually worked". So these rules **replace** the guidelines of 30 December 2026, TRAP and the 80 second limit (the old text: `history.md`). Proof and numbers: `growth-study.md`. Take the pattern only, never others' stories, people, words or pictures. No rule promises views: only 2.9% of such Shorts reach 1 million.
+The owner: "find out all the pattern or analyses that made those videos perform great, then we will replicate that thing by in our videos by dropping our old rules and guidelines and implementing these new once that actually worked". So these rules **replace** the guidelines of 30 December 2026, TRAP and the 80 second limit (the old text: `history.md`). Proof and numbers: `growth-study.md`. **Improved the same day** after five winners and one weak video were watched and heard second by second: the weak one had the same cuts, speed, voice, loudness and drawing style as the winner of its channel. **Only the story was different, so the time goes into the story first.** Take the pattern only, never others' stories, people, words or pictures. No rule promises views: only 2.9% of such Shorts reach 1 million.
+- **How sure:** A, D and G are tested on many videos (74 to 238), so they are strong. B, C, E and F come from six watched videos: likely, not proven. Our own numbers decide in the end (rule I).
 
 **A. Choose the story. This decides the most.**
 1. **An act that looks wrong or impossible,** done by a person with the hands, clear in one picture without words. Stories with it won 66%, without it 31%.
@@ -61,28 +62,33 @@ The owner: "find out all the pattern or analyses that made those videos perform 
 - **The test:** say the act in one sentence. If nobody would ask "क्यों?", take another story.
 
 **B. Tell it in this order** (the capital word starts the picture text in `script.json`)
-1. **ACT,** second 0 to 3: the act happens, and somebody laughs or insults. Nobody is introduced before.
-2. A rival does it the normal, cheap or expensive way, side by side. Two shops, two prices.
+1. **ACT,** second 0 to 4: the storyteller says it in **one full sentence of 9 to 17 words: a kind of person without a name, and the act.** "एक helmet वाला हर सुबह, अपने ही नए helmet पर हथौड़ा मारता था।" No reason, no question, no result that already answers it. The picture shows it at second 0.
+2. **INSULT,** right after it, in the rival's own words. Then the rival's normal way: two shops, two prices.
 3. **STAKE,** before second 35: what is lost, and when.
-4. It goes wrong first, day by day, with numbers that move. **LOW** is in the middle: something is given up.
-5. Somebody says the deciding sentence without knowing it. The hero finds the answer there, never from AI or a teacher.
-6. **PROOF:** one big event that everybody sees.
-7. **SECRET,** at about 70%: it is about how people behave. This is our selling skill, one short sentence in simple Hindi.
-8. **TURN:** the one who laughed comes back, and the first insult is turned around.
-9. **QUESTION:** one real choice to argue about. Then the follow line.
+4. It goes wrong first. **SCORE,** first time: one board with two numbers, the rival is far ahead.
+5. **CLUE:** something small and strange that nobody explains, at least 15 seconds before the secret.
+6. **LOW,** in the middle: something is given up. Then somebody says the deciding sentence without knowing it. Never AI or a teacher.
+7. **PROOF:** one big event that everybody sees, with 1 to 2 seconds without words. **SCORE,** second time: the same board, turned around.
+8. **TURN:** the one who laughed comes back and asks what the viewer asks: why did it work?
+9. **SECRET,** at 65 to 92%: the answer, how people behave. This is our selling skill, one short sentence in simple Hindi.
+10. **LAST:** a contrast that turns a sentence or number from the start around. Then the follow line.
+- **Never:** a hero who knows everything from the beginning, where nobody is against him and all works at once. That was the weak video.
 
 **C. How it sounds**
-- A person tells it, never a thing. The people speak themselves in at least 4 lines. Every line follows from the line before. Who hears it once, without the picture, understands it.
+- A person tells it, never a thing. **The insult and the turn are always in the people's own words,** more only if the story needs it. Every line follows from the line before ("पर", "फिर", "तो"). Who hears it once, without the picture, understands it.
+- **Speed as in reel 17 (0.39 seconds a word) or a little faster, never slower.** A small stop of 0.3 to 0.5 seconds before the number that shocks. The last line is slow.
+- Effects sit exactly on the word of the event. No more are needed, music may be simple.
+- The winners use one voice for everybody. Our different voices stay, the owner loves them.
 - Reel 17 (`ghanti`) is still the example for the voice of the storyteller, the owner loves it.
 - **Every sum must be right.** Viewers check the plan and the numbers, and the best comments argue about them.
 - Simple words, prices that can be true, no lesson that only works because people are afraid or lied to.
 - Check the science of the skill before the script: was the study repeated? Famous but weak ones are not taught.
 
-**D. Length: 95 to 120 seconds.** In 14 of 18 channels the longer half of the videos did better. Business stories under 100 seconds reached 1 million in 13%, with 100 to 119 in 26%. Never fill: if the story is over after 80, it ends.
+**D. Length: 95 to 120 seconds, 244 to 307 words with the ending.** In 14 of 18 channels the longer half of the videos did better. Business stories under 100 seconds reached 1 million in 13%, with 100 to 119 in 26%. Never fill: if the story is over after 80, it ends.
 
-**E. Picture:** our animation as in reels 17 and 18 stays (black ink people in deep places, the owner: "jese animation hai reels me me usse satisfied hu", no 3D people). New: bright day as the normal light, a big head, one clear object, a shop sign with a Hindi name, a price that can be read, captions of 1 to 3 words. A new picture every 2 to 3 seconds: more cuts bring nothing.
+**E. Picture:** our animation as in reels 17 and 18 stays (black ink people in deep places, the owner: "jese animation hai reels me me usse satisfied hu", no 3D people). New: bright day as the normal light, a big head, one clear object, a shop sign with a Hindi name, a price that can be read, captions of 1 to 3 words. A new picture about every 2 seconds, and something always moves: more cuts bring nothing. **One or two places are enough** (two of the three biggest play in one street and on one piece of ground), so spend the time on faces and the one big event.
 
-**F. Ending, 10 seconds at most:** the last line of the story, the question, then "और AI से sales और business बढ़ाने के लिए follow कीजिए।" (the owner about this line: "no its good"). **Dropped from the video:** the teaser "पर आख़िर में", the look at the next reel, the setup line. So every reel stands alone and can be posted in any order.
+**F. Ending:** the last line of the story, then at once "और AI से sales और business बढ़ाने के लिए follow कीजिए।" (the owner about this line: "no its good"). **The question to argue about goes into the first comment,** pinned, and into both texts (`"comment"` in `script.json`): none of 5 watched winners asks in the video, 3 stop right on the last line of the story. **Dropped from the video:** the teaser "पर आख़िर में", the look at the next reel, the setup line. So every reel stands alone and can be posted in any order.
 
 **G. Title:** a full sentence with the person and the act, and "क्यों" or "कैसे". Titles with an act reached 1 million in 39%, others 13%. Never only a topic ("Muft Kitchen"). Then one emoji and the 2 hashtags.
 
@@ -109,12 +115,12 @@ The owner: "find out all the pattern or analyses that made those videos perform 
   - Guides from late 2026 say every verified channel can upload its own cover for a Short in YouTube Studio (Content, the Short, Edit, Thumbnail). YouTube's own help page was not seen.
 - **Every reel needs a fresh and unique story with its own characters** (the owner, 26 December 2026: "I want everytime a fresh and unique story with character", "multiple characters that i will use in our videos as per the requirement, but don't create it right now create those characters when it will be required in a reel than save that character"). So: a new main person, work and place in every story, never a second version of an old story. Never draw characters in advance. The cast and the steps are in `characters.md`: read it before every script, and add every new character after the reel.
 - **A different business and its people every time** (the owner, 26 December 2026). Never the same business two times in a row. Since 1 January 2027 also small shops and stalls, not only services. The list of used businesses is in `characters.md`.
-- **Every reel ends with a spoken CTA, also on the screen:** the question and the follow line (rule F above).
+- **Every reel ends with a spoken CTA, also on the screen:** the follow line (rule F above).
   - **Never ask for a direct message** (the owner: "i dont want Direct message"), also not "comment a word and I will send it". Asking for an opinion is fine.
   - The complete practice and setup are in both texts, Instagram and YouTube.
 - **Every reel must be entertaining. It does not have to be funny.** World-class content that really helps, with a unique POV and a whole story.
 - **Present a recommendation first. Do not just start creating.** Show each script before recording.
-- **OpenRouter is for the voiceover only.** No AI video, no AI pictures, no other paid service, and do not suggest them. Tell the owner the voice cost before each batch.
+- **OpenRouter is for the voiceover, and since 1 January 2027 also for listening to videos we study** (`tools/listen.py`, about $0.07 each; the owner: "you can find any capable ai model there which can help you in that"). No AI video, no AI pictures, no other paid service, and do not suggest them. Tell the owner the voice cost before each batch.
 - **Time and tokens matter.** One reel must not take long to make.
 - **No flat 2D cartoon style.** Ink people in a deep 3D place with real light are fine: the owner saw the test shot and likes it.
 - The hero's face is final: `hero.png`. Do not ask for photos. Never commit photos of the owner.
@@ -139,9 +145,9 @@ The owner: "find out all the pattern or analyses that made those videos perform 
 - `viral-script` (from `hadi-a-azeez/viral-agent`, MIT, installed after the owner said yes): writes the script, with 3 openings and a picture for every line. **Use this one for every reel script.** Only this skill of its pack is installed, not the other four (their free voice is not for us: the voice is ElevenLabs through OpenRouter).
   - Changed here: it reads `voice.md` in this project, uses lakh and crore, and `lint_script.py` also checks Hindi and Hinglish. So never run `skills update` on it, that would remove the changes.
   - `voice.md` does not exist yet. It needs 3 or 4 lines typed by the owner the way they talk to a friend. The repository is public, so no private details in it.
-  - Its length in seconds now uses our own speed, measured on reels 1 and 2: 0.41 seconds for one Hindi word, pauses included (within 2 seconds for both). Reel 18 measured 0.43. So 95 to 120 seconds are 221 to 279 words with the ending. Check it before showing a script.
+  - Its length in seconds now uses our own speed, measured on reels 1 and 2: 0.41 seconds for one Hindi word, pauses included (within 2 seconds for both). Reel 18 measured 0.43. Reel 17 measured 0.39, this is the speed now. So 95 to 120 seconds are 244 to 307 words with the ending. Check it before showing a script.
 - `video-breakdown` (from `mohcen56/ytb-research-skills`, MIT, installed on 1 January 2027, the owner: "you can install the required skill or repo to break down the videos"): takes a video file apart (pictures, cuts, words): `python3 tools/yt.py watch <file.mp4> --every 1 --lang hi`. YouTube's sign-in question stops downloads, so the owner sends the file. Changed here, do not run `skills update` on it.
-  - `tools/rise.py collect|list|study` finds channels with few videos and many followers.
+  - `tools/rise.py collect|list|study` finds channels with few videos and many followers. `tools/listen.py <file.mp4>` gives the exact words, the speed, pauses and shots. Its head says what the listening model gets wrong.
 - The owner's plugin `social-media-skills` (106 skills) is turned off in this project only, because the owner said "Turn off the plugin" (`.claude/settings.json`). It is still on their account for other projects. To bring it back: `claude plugin enable social-media-skills@synced --scope project`, only if the owner says yes.
 - `webreel` (screen recordings) is installed but not used, because of the rule "no screen recordings". Details: `making.md`.
 - The skills we read that search Instagram itself all need a paid service (Apify, ScrapeCreators, Treg), so do not suggest them.

@@ -11,7 +11,7 @@ import re
 import sys
 import unicodedata
 
-WORDS_PER_SEC = {"ml": 2.6, "en": 2.8, "hi": 2.42}  # hi: measured on reels 1 and 2 (54.1 s for 130 words, 56.2 s for 137), pauses included
+WORDS_PER_SEC = {"ml": 2.6, "en": 2.8, "hi": 2.56}  # hi: measured on reel 17 (72.85 s for 186 words), pauses included
 NEG = r"(?:\S*(?:ഇല്ല|ില്ല|വേണ്ട|േണ്ട|അല്ല|ല്ല)|no|not|never|नहीं|नही|मत|nahi|nahin|nahii|mat)"
 SLOP = ["delve", "leverage", "seamless", "robust", "game-changer", "game changer", "unlock", "supercharge", "in today's", "let that sink in",
         "here's the thing", "the truth is", "imagine a world", "at the end of the day", "moreover", "furthermore", "tapestry", "testament"]

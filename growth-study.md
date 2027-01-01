@@ -5,7 +5,7 @@ The owner asked for it: find faceless channels that got millions of views and ma
 ## What was studied, and what was not
 - 39 searches, 1,271 channels saved, **26 fast-growing channels read in full (453 videos)**. Then 16 more searches to test the findings.
 - Read: dates, lengths, views, titles, the story texts under the videos, top comments, 3 still pictures from each of 24 winning videos.
-- **Not seen: the moving videos and the sound.** YouTube asks for a sign-in here. So cut speed, voice and music are not in this study. For one channel of this kind, cut speed and spoken words are in `chaipter-study.md`.
+- **The moving videos and the sound:** YouTube asks for a sign-in here, so Claude cannot download them. The owner sent six files. They are in the third round below. For one more channel, cut speed and spoken words are in `chaipter-study.md`.
 - **Instagram could not be checked.** Two profiles opened (the names of Zelva and Paise Ka Pench, both with 0 posts, maybe not even theirs), then Instagram asked for a login. All facts are from YouTube Shorts. It is a clue for Instagram, not proof.
 - A Shorts view is counted at every start, even without watching: https://techcrunch.com/2025/03/26/youtube-is-changing-how-youtube-shorts-views-are-counted
 
@@ -137,22 +137,74 @@ Money tails shows it best. About 30 of its stories use the same steps and stayed
 
 **A danger:** YouTube stops earnings for channels with near-identical mass-made videos, and for AI persons who talk about health and finance: https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/ Our stories are different each time, so keep it like that.
 
+## Third round: six videos watched and heard, second by second (the same day)
+The owner downloaded five winners and one weak video and sent the files. The weak one is from the same channel and the same day as winner 2. Claude looked at every second, measured shots, speed, pauses, light and loudness, and let two models on OpenRouter listen ($0.86 together, the owner said yes). The files, pictures and words are not in Git.
+
+| | 1 Board (1.63 crore) | 2 Dust (53 lakh) | 4 Plate (61 lakh) | 5 Pit (1.76 crore) | 6 Lies (1.58 crore) | **3 Loan (81 thousand, weak)** |
+|---|---|---|---|---|---|---|
+| First sentence | the act, 4 s | the act, 3 s | the act, 4 s | danger tonight, 4 s | the act, 6 s | **the result, 5 s** |
+| Who is named there | "a dhaba owner" | "this boy" | "a farmer" | "two houses" | "a golgappa seller" | **a bank and a loan** |
+| Somebody mocks the hero | 7 s | 23 s | 32 s ("they will call you poor") | 21 s | 10 s | **never** |
+| What can be lost | the only contract | his savings | his house | the house, tonight | his place | **nothing** |
+| He fails first | 41 s | 36 s | 54 s | 39 s | 38 s | **never, all works at once** |
+| The same score twice, turned around | 25:4, then 15:90 | no rival | no rival | roof against pit, then rubble against house | ₹1,800:900, then 900:3,900 | **no** |
+| The secret | 76 s (76%) | 43 and 55 s | 93 s (67%) | 62 s (83%) | 102 s (86%) | 62 s, as a lesson |
+| Last words | contrast with the start | the insult turned around | moral, "save and send" | speaks to the viewer | contrast | a nice picture |
+
+**1. What does NOT decide. Winner 2 and weak 3 are the same here:**
+| | Winner 2 | Weak 3 |
+|---|---|---|
+| A new picture every | 2.1 s | 2.0 s |
+| Words in a minute | 240 | 225 |
+| Loudness | -13.1 LUFS | -13.1 LUFS |
+| Voice, captions, drawing style | same kind | same kind |
+| Light and colour | darker | **brighter, more colour** |
+
+So faster cuts, a faster voice, more colour or better drawing would not have saved it. Number 4 got 61 lakh with **no captions, no clear effects, one piece of music in a loop** and a picture that stays up to 10 seconds.
+
+**2. What all five winners have and the weak one does not:** the first sentence is an act that nobody understands; somebody mocks; something can be lost; the hero fails first; the end turns the start around. In number 3 the father knows the answer from the beginning, nobody is against him, and about 24 of 91 seconds are loan terms. It even has a good mystery (a bundle with three knots). So a mystery alone is not enough.
+
+**3. The first sentence is always built the same way:** the storyteller, a **kind** of person without a name, and the act. 11 to 17 words, one full sentence, no reason. Names come later. Nobody starts with a shout or a question.
+
+**4. The three biggest show the same score twice.** First the rival is ahead, at the end it is turned around. It is easy to understand without sound.
+
+**5. A clue is hidden before the secret.** Number 1: every morning he bends down and looks at the road (45 s), why comes at 76 s. Number 6: the neighbour shouts "six already!" (57 s), why it matters comes at 98 s. In both the **rival himself** asks or searches, and so the viewer finds it with him.
+
+**6. None of the five asks for an opinion in the video, and none says "follow".** Three stop right on the last line of the story. Number 5 closes with a thought for the viewer, number 4 with a moral and "save and send". The questions stand in their texts below the video.
+
+**7. Few places are enough.** Number 5 is one piece of ground, number 6 one street. Only the camera and the people move, and it never stands still.
+
+**8. Voice.** One voice plays everybody in all six (measured: the voice colour of the people lies as near as the storyteller's own lines; in our reel 17 the real other voices lie 3 times further away). The feeling changes, not the voice: mocking, tired, whispering, slow for the last line. Before a number that shocks there is a small stop of 0.3 to 0.5 seconds ("और गोपी ... नब्बे!").
+
+**9. Speed.** The three biggest speak 159, 166 and 174 words a minute, our reel 17 has 156 and our reel 18 less. Number 2 speaks 240, but so does the weak one. So not faster than about 170, only without slow places.
+
+**10. Sound effects sit exactly on the word of the event:** coins on "पाँच लाख", brakes on "एक ट्रक रुका", a thud on "डूब गए". The biggest moment of number 5, the fall of the house, has about 2 seconds without any words.
+
+**Only clues, too few videos:** the three biggest write Hindi captions with English letters. Winners join sentences more often with "पर", "फिर", "तो" (21 to 48%, weak 10%, ours 22%).
+
+**How sure is this?** Five winners and one weak video show what can be copied, they do not prove it. Proven better: the act, the danger and things you can touch, because 74 and 22 videos showed them before. No view count in the files can say when people swiped away, only the owner of a channel sees that.
+
+**The listening models were tested on our reel 17, where every sound is known.** Good: exact words, times, feeling. Bad: they heard one human in three AI voices and 4 of more than 90 effects, and in an empty track one of them invented 36 effects. So their lists of effects were thrown away. Only what both heard at the same second was used. The tool: `python3 tools/listen.py <file.mp4>` (about $0.07 for each video).
+
 ## What we do with it
 On 1 January 2027 the owner dropped the old story rules for these patterns. The new rules are in `CLAUDE.md`, "The winning pattern". The old ones are in `history.md`.
 | Dropped | New | Why |
 |---|---|---|
 | 80 seconds at most | 95 to 120 | 14 of 18 channels |
-| First line: a cheap customer or a result | The strange act itself, with the insult on top | 66% against 31% |
+| First line: a cheap customer or a result | The strange act itself | 66% against 31% |
 | A problem that grows | Something to lose by a fixed day | 82% against 33% |
 | Any selling skill, also with contracts and papers | Only what can be seen and touched | 21.7 lakh against 87 thousand |
-| Teaser at 10 seconds, look at the next reel, setup line | One question to argue about, then follow | The comments. The teaser itself was never tested, it costs about 12 seconds |
+| Teaser at 10 seconds, look at the next reel, setup line | The last line of the story, then follow. The question goes into the first comment | None of 5 watched winners asks for an opinion in the video, 3 stop on the last line of the story. The teaser itself was never tested, it costs about 12 seconds |
+| First line: somebody shouts an insult | The storyteller says the act in one sentence, the insult is second | 5 of 5 watched winners |
+| People speak in at least 4 lines | The insult and the turn are spoken, more only if the story needs it | The two biggest have one spoken line |
 | Title of 5 to 8 words | A sentence with the act | 39% against 13% |
 | Never the same kind twice | After a winner three more of the same kind, new people | The same idea won twice |
 
 **Stays, because nothing speaks against it or because it is honest:** our animation, the covers, a person tells it, people speak themselves, AI outside the story, fresh people, no copies, no invented facts.
 **Our reels so far:** 8 of 17 are on YouTube, with 7 to 1,509 views. All were made by older rules. Reel 17, the first one told by a person, is not posted yet.
 
-## Next step for a deeper look
-To see cut speed, first seconds and sound, Claude needs the video files. The best five: [Ulta board](https://youtube.com/shorts/ak5hLCKYbxk), [Jhooth se kamaai](https://youtube.com/shorts/tnQMM8_lKb4), [Chachi ka dhaba](https://youtube.com/shorts/1YvOD8tMtMQ), [15 feet gaddha](https://youtube.com/shorts/hCL6dNw7C_I), [The samosa seller](https://youtube.com/shorts/D44iexgd6rQ). The tool for it is ready: `python3 tools/yt.py watch <file.mp4> --every 1 --lang hi`. Only for learning, never to use their pictures, sound or words.
+## Next step
+The files of the third round: [1 Board](https://youtube.com/shorts/ak5hLCKYbxk), [2 Dust](https://youtube.com/shorts/JmpW8cIRJPA), [3 Loan](https://youtube.com/shorts/BwqsH78Fe9o), [4 Plate](https://youtube.com/shorts/gN7GkOEtreY), [5 Pit](https://youtube.com/shorts/hCL6dNw7C_I), [6 Lies](https://youtube.com/shorts/tnQMM8_lKb4). More files of others teach less now than our own numbers: after the first reel by these rules is posted, look at the curve of people who stay (YouTube Studio), and change the second where they leave.
+For a new file: `python3 tools/listen.py <file.mp4>` (words, speed, shots) and `python3 tools/yt.py watch <file.mp4> --every 1 --lang hi` (pictures). Only for learning, never to use their pictures, sound or words.
 
 **Numbers again later:** `python3 tools/rise.py study @name` (few units), `collect` and `list` find new channels.

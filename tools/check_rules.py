@@ -4,7 +4,7 @@ Checks a script and its texts against "The winning pattern" in CLAUDE.md. Run it
 It cannot see if a story is good, only if a rule is broken. FIX = must be changed (exit code 1). LOOK = read it yourself.
 Only for scripts since 1 January 2027. Reels 1 to 21 follow older rules (the old version of this file is in Git, commit 5c7a3f5)."""
 import json, os, re, sys
-CTA = 'और AI से sales और business बढ़ाने के लिए follow कीजिए।'; SEC = .43  # seconds for one Hindi word with its pauses, measured on reel 18 (185 words, 79.8 s)
+CTA = 'और AI से sales और business बढ़ाने के लिए follow कीजिए।'; SEC = .39  # seconds for one Hindi word with its pauses, as in reel 17 (186 words, 72.85 s). Reel 18 was slower, 0.43. The watched winners need 0.25 to 0.38
 AI = r'Claude|\bAI\b|Helper|GitHub|\bskill|\bprompt'
 PAPER = r'loan|\bEMI\b|insurance|contract|cheque|policy|registry|\bGST\b|\btax\b|लोन|चेक|टैक्स|रजिस्ट्री|बीमा|काग़ज़'
 bad = 0
@@ -16,22 +16,31 @@ for r in sys.argv[1:]:
     # the steps of the story, in their order
     if find('ACT') != 0: E.append('the first picture must be the ACT')
     last = -1
-    for k, a, b in (('STAKE', 8, 35), ('LOW', .33 * T, .6 * T), ('PROOF', .45 * T, .8 * T), ('SECRET', .55 * T, .85 * T), ('TURN', .75 * T, T), ('QUESTION', .85 * T, T)):
+    for k, a, b in (('INSULT', 2, 25), ('STAKE', 8, 35), ('CLUE', .2 * T, .6 * T), ('LOW', .33 * T, .6 * T), ('PROOF', .45 * T, .8 * T), ('SECRET', .65 * T, .92 * T), ('LAST', .85 * T, T)):
         i = find(k)
         if i is None: E.append(f'{k} is missing'); continue
         if not a <= at(i) <= b: E.append(f'{k} at {at(i):.0f} s, it should be between {a:.0f} and {b:.0f} s')
         if i < last: E.append(f'{k} comes too early in the order')
         last = max(last, i)
-    if find('QUESTION') != len(L) - 2 or '?' not in L[-2][0]: E.append('QUESTION must be the line before the last one')
+    if find('TURN') is None: E.append('TURN is missing: the one who laughed comes back')
+    if find('LAST') != len(L) - 2: E.append('LAST, the turned-around contrast, must be the line before the follow line')
+    if find('QUESTION') is not None: E.append('the question to the viewer belongs in the first comment, not in the video')
+    if not J.get('comment', '').strip().endswith('?'): E.append('"comment" is missing: the question for the first comment')
+    score = [i + 1 for i, (_, p) in enumerate(L) if p.startswith('SCORE.')]
+    if len(score) != 2: E.append(f'SCORE must come twice, first the rival is ahead, then the hero. Now: lines {score}')
+    # the first sentence: a kind of person and the act, told by the storyteller
+    f = re.split('[।?!]', L[0][0])[0]; c = len(f.split())
+    if '“' in f or not 9 <= c <= 17: E.append(f'the first sentence must be told by the storyteller in 9 to 17 words, now {c}')
+    K.append(f'does the first sentence name only the kind of person, and give no reason and no result? {f}')
     if L[-1][0] != CTA: E.append('the last line is not the fixed one')
-    if not 95 <= T <= 120: E.append(f'{sum(n)} words, about {T:.0f} s. It should be 95 to 120 s (221 to 279 words)')
+    if not 95 <= T <= 120: E.append(f'{sum(n)} words, about {T:.0f} s. It should be 95 to 120 s (244 to 307 words)')
     if not any(p.startswith('Rival.') or 'rival' in p.lower() for _, p in L): K.append('no rival in the pictures. Is there really none who does it the normal way?')
     K += [f'is this act strange without any words? {L[0][1][:110]}', f'does everybody know the place in one second, and can they touch the thing?', 'count every sum again: ' + ', '.join(dict.fromkeys(re.findall(r'₹\d[\d,]*\d', ' '.join(p for _, p in L))))]
     text = ' '.join(s for s, _ in L[:-1])
     if re.search(PAPER, J['title'] + ' ' + text, re.I): K.append('papers, loans or contracts are in it. No such story reached 1 million in the study')
     # told by a person, and the people speak themselves
     talk = [i + 1 for i, (s, _) in enumerate(L) if '“' in s]
-    if len(talk) < 4: E.append(f'people speak only in lines {talk}, at least 4 lines with their own words')
+    if len(talk) < 2: E.append(f'people speak only in lines {talk}, at least the insult and the turn with their own words')
     who = [b.get('who', '') for b in J['beats']]; K.append(f'is this a person, never a thing: {max(set(who), key=who.count)}')
     if re.search(r'अगली reel|पर आख़िर में|पूरा setup', text): E.append('the teaser, the look at the next reel and the setup line are dropped')
     ai = [i + 1 for i, (s, p) in enumerate(L[:-1]) if re.search(AI, s) or re.search(r'real GitHub page|^One page', p)]
@@ -48,6 +57,7 @@ for r in sys.argv[1:]:
         c = open(p, encoding='utf-8').read()
         if re.search('[<>]', c): E.append('forbidden sign in caption.md')
         if re.search(r'\bDM\b|direct message', c, re.I): E.append('the texts ask for a direct message')
+        if 'पहला comment' not in c and 'First comment' not in c: E.append('the question for the first comment is missing in caption.md')
         part = lambda a: (re.search(rf'## {a}[^\n]*\n(.*?)(?=\n## |\Z)', c, re.S) or [0, ''])[1].strip()
         for name, want in (('YouTube title', 2), ('YouTube description', 3)):
             if len(re.findall(r'#\w+', part(name))) != want: E.append(f'{name}: {want} hashtags')
