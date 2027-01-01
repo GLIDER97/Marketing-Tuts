@@ -7,7 +7,8 @@ description: Analyze a reference YouTube video or Short (why it went viral, its 
 
 **In this project (changed here, do not run `skills update` on it):**
 - The YouTube key comes from the cloud environment, never from `tools/.env`.
-- YouTube asks for a sign-in here ("confirm you're not a bot"), so `watch` and `transcript` with a link do not work. Never try to get around it. Ask the owner for the video file, then: `python3 tools/yt.py watch <file.mp4> --every 1 --lang hi`. It gives pictures of every second, the times of all picture changes and the spoken words.
+- YouTube asks for a sign-in here ("confirm you're not a bot"), so `watch` and `transcript` with a link do not work. Never try to get around it. Ask the owner for the video file, then: `python3 tools/yt.py watch <file.mp4> --every 1 --lang hi`. It gives pictures of every second, the times of all picture changes and the spoken words. New container: `pip install faster-whisper` first. The Hindi words come out rough, so read them together with the captions in the pictures.
+- Instagram profiles open without login only for one or two pages, then it asks for a login. Stop there.
 - Without the file: numbers, text and comments (`video`, `comments`, `tools/rise.py study`), and stills from `https://i.ytimg.com/vi/<id>/oar1.jpg`, `oar2.jpg`, `oar3.jpg` (three moments of a Short).
 - There is no `brand/` folder. Findings go to `growth-study.md`, lasting rules to `CLAUDE.md` after the owner's yes.
 

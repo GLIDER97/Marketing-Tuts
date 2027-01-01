@@ -6,7 +6,7 @@ The owner asked for it: find faceless channels that got millions of views and ma
 - 39 searches, 1,271 channels saved, **26 fast-growing channels read in full (453 videos)**. Then 16 more searches to test the findings.
 - Read: dates, lengths, views, titles, the story texts under the videos, top comments, 3 still pictures from each of 24 winning videos.
 - **Not seen: the moving videos and the sound.** YouTube asks for a sign-in here. So cut speed, voice and music are not in this study.
-- **Instagram shows no numbers here.** All facts are from YouTube Shorts. It is a clue for Instagram, not proof.
+- **Instagram could not be checked.** Two profiles opened (the names of Zelva and Paise Ka Pench, both with 0 posts, maybe not even theirs), then Instagram asked for a login. All facts are from YouTube Shorts. It is a clue for Instagram, not proof.
 - A Shorts view is counted at every start, even without watching: https://techcrunch.com/2025/03/26/youtube-is-changing-how-youtube-shorts-views-are-counted
 
 ## Who exploded (numbers of 1 January 2027)

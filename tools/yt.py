@@ -12,6 +12,7 @@
 # Add --json to video/channel/comments/search for raw JSON. Output files land in research/<id>/.
 import json, os, re, statistics, subprocess, sys, glob, threading, urllib.error, urllib.parse, urllib.request
 os.environ.setdefault('HF_HUB_DISABLE_SYMLINKS_WARNING', '1')
+os.environ.setdefault('HF_HUB_DISABLE_XET', '1')   # the other download way is blocked here
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
