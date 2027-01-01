@@ -7,7 +7,8 @@
 #   python tools/yt.py comments <url|id> [--max 40] [--order relevance|time]
 #   python tools/yt.py search "<query>" [--days 30] [--max 25] [--region IN] [--hl hi] [--shorts]   recent videos for a query, with views/subs ratio
 #   python tools/yt.py transcript <url|id> [--lang en]       captions as timestamped text (whisper fallback)
-#   python tools/yt.py watch <url|id> [--every 2] [--lang en]  download <=480p, frames every N s + contact sheets + transcript
+#   python tools/yt.py watch <file.mp4> [--every 1] [--lang hi]  a video file: frames every N s, contact sheets, times of all picture changes, spoken words.
+#       With a link it must download first, and YouTube stops that here with its robot check. Never try to trick the check, ask the owner for the file.
 # Add --json to video/channel/comments/search for raw JSON. Output files land in research/<id>/.
 import json, os, re, statistics, subprocess, sys, glob, threading, urllib.error, urllib.parse, urllib.request
 os.environ.setdefault('HF_HUB_DISABLE_SYMLINKS_WARNING', '1')
@@ -173,13 +174,14 @@ def transcript(v, lang='en'):
     d = os.path.join(REFS, v); os.makedirs(d, exist_ok=True)
     out = os.path.join(d, f'transcript_{lang}.txt')
     if os.path.exists(out): return open(out, encoding='utf-8').read()
-    ytdlp('--skip-download', '--write-subs', '--write-auto-subs', '--sub-langs', f'{lang}-orig,{lang}', '--sub-format', 'vtt',
+    have = os.path.exists(os.path.join(d, 'audio.mp3'))
+    if not have: ytdlp('--skip-download', '--write-subs', '--write-auto-subs', '--sub-langs', f'{lang}-orig,{lang}', '--sub-format', 'vtt',
           '-o', os.path.join(d, 'subs.%(ext)s'), f'https://www.youtube.com/watch?v={v}')
     vtts = sorted(glob.glob(os.path.join(d, 'subs*.vtt')), key=lambda p: ('orig' not in p, len(p)))
     if vtts: text = parse_vtt(vtts[0])
     else:
         print('No captions; transcribing audio with faster-whisper (slower)...', file=sys.stderr)
-        ytdlp('-f', 'bestaudio', '-x', '--audio-format', 'mp3', '-o', os.path.join(d, 'audio.%(ext)s'), f'https://www.youtube.com/watch?v={v}')
+        if not have: ytdlp('-f', 'bestaudio', '-x', '--audio-format', 'mp3', '-o', os.path.join(d, 'audio.%(ext)s'), f'https://www.youtube.com/watch?v={v}')
         from faster_whisper import WhisperModel
         import numpy as np   # decode with ffmpeg: newer PyAV breaks faster-whisper's own decoder
         pcm = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join(d, 'audio.mp3'), '-ac', '1', '-ar', '16000',
@@ -193,10 +195,14 @@ def cmd_transcript(args):
     lang = opt(args, '--lang', 'en'); print(transcript(vid_id(args[0]), lang))
 
 def cmd_watch(args):
-    every = opt(args, '--every', 2, float); lang = opt(args, '--lang', 'en'); v = vid_id(args[0])
+    every = opt(args, '--every', 2, float); lang = opt(args, '--lang', 'en'); own = os.path.isfile(args[0])   # a video file the owner sent
+    v = re.sub(r'\W+', '-', os.path.splitext(os.path.basename(args[0]))[0]) if own else vid_id(args[0])
     d = os.path.join(REFS, v); fr = os.path.join(d, 'frames'); sh = os.path.join(d, 'sheets')
     os.makedirs(fr, exist_ok=True); os.makedirs(sh, exist_ok=True)
     mp4 = os.path.join(d, 'video.mp4')
+    if own:
+        mp4 = os.path.abspath(args[0])
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mp4, '-vn', '-q:a', '4', os.path.join(d, 'audio.mp3')])
     if not os.path.exists(mp4):
         r = ytdlp('-f', 'bv*[height<=480]+ba/b[height<=480]/b', '--merge-output-format', 'mp4', '-o', mp4, f'https://www.youtube.com/watch?v={v}')
         if not os.path.exists(mp4): sys.exit('Download failed:\n' + r.stderr[-800:])
@@ -204,6 +210,9 @@ def cmd_watch(args):
     subprocess.run(['ffmpeg', '-v', 'error', '-i', mp4, '-vf', f'fps=1/{every},scale=480:-2', '-q:v', '4', os.path.join(fr, '%04d.jpg')], check=True)
     # contact sheets: 4x3 frames each, so one image = 12 frames
     subprocess.run(['ffmpeg', '-v', 'error', '-i', mp4, '-vf', f'fps=1/{every},scale=320:-2,tile=4x3:padding=4:margin=4', '-q:v', '4', os.path.join(sh, 'sheet_%03d.jpg')], check=True)
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', mp4, '-vf', "select='gt(scene,0.25)',showinfo", '-an', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    cuts = [round(float(x), 1) for x in re.findall(r'pts_time:([\d.]+)', r)]
+    print(f'Picture changes: {len(cuts)} at seconds {cuts}')
     n = len(glob.glob(os.path.join(fr, '*.jpg'))); sheets = sorted(glob.glob(os.path.join(sh, '*.jpg')))
     per = 12 * every
     print(f'Video: {mp4}\nFrames: {n} (every {every}s) in {fr}  -> frame k is at (k-1)*{every}s')

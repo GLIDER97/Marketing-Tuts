@@ -16,6 +16,14 @@
       "source": "mohcen56/ytb-research-skills",
       "sourceType": "github"
     },
+    "video-breakdown": {
+      "commit": "e5a33b69b413492245bdb39dd8df05b587f79c2e",
+      "computedHash": "47407995e309d63e68feb206d2e040b4aa3ecf74a8cf29de1783197eb7f2ccee",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/video-breakdown/SKILL.md",
+      "source": "mohcen56/ytb-research-skills",
+      "sourceType": "github"
+    },
     "viral-script": {
       "commit": "2e550e60607dfb9f01e29ec3a389c18948ef4cd0",
       "computedHash": "97fbecce4571f380ad3a4652ef4cc02569de024096068c2d92a3a9182c59a245",
