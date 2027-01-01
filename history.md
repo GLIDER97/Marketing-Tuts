@@ -132,3 +132,57 @@ Groups 1 and 2 and reel 16 are made or in work as written here. From reel 17 on 
 - Reels 6, 9, 13, 18: made for connected programs, but the texts say an uploaded file or pasted text is enough. Test exactly this way.
 - Reels 7 and 8: written for the USA. Test with an Indian shop and WhatsApp.
 - Reel 24: India's rules for unwanted sales calls.
+
+## The story rules until 1 January 2027 (dropped by the owner)
+The owner dropped them for the patterns in `growth-study.md`. Kept here word for word. Do not use them for new reels.
+
+### The guidelines for every reel (the owner made them binding on 30 December 2026)
+The owner asked about reel 18: "you told me that we should present AI as a tool only but you created this reel based on AI why?" Then: "make sure from now onwards you have to follow your own instructions and guidelines that we discussed in this conversation for all our reel". So these are rules, not ideas. On the same day, about the animation and the stories: "jo topics selection, hook, storytelling,...etc baaki ye saari chize hai wo Story channel Chaipter ke top performing videos ke jese chahiye taaki hum bhi unke jese jaldi jaldi grow kare. or abse jitne bhi videos bne wese hi". So the pattern of Chaipter's best videos is the model for every reel, the animation is ours. Take the pattern only, never their stories, people, words or pictures. Go through all of them before a script is shown, and again before a reel is sent.
+
+**The topic**
+0. Choose it by proof: price of service work first (2.3x at Chaipter), then why customers come, leave and come back (1.5x), then a clever move. The title is a strange act or number of a person, with "क्यों" or "कैसे". No AI in the title.
+
+**The story** (from `chaipter-study.md`)
+1. The first 3 seconds are the cheap customer speaking, or a result that sounds impossible. Nobody is introduced before that.
+2. The hero is the skilled worker whom nobody respects. One person stands against them, speaks early, comes back at the end and accepts the new rule.
+3. It gets worse step by step, the lowest point is in the middle.
+4. **The hero finds the answer in the story,** from something seen or from a sentence of a customer. Never from AI and never from a teacher.
+5. A small thing from the start solves the end. The last line turns the story around.
+6. **A person tells the story, never a thing** (no truck, sock, door or line any more). The people in it speak themselves, in at least 4 lines: the cheap customer, the hero, the one who gives the answer without knowing it.
+6a. **Clear before clever.** Every line follows from the line before ("फिर", "तभी", "उस रात", "अगले महीने"). Somebody who hears it once, without the picture, must understand it.
+6b. One short sentence that people want to repeat, in simple words. The insult of the start comes back at the end, turned around.
+6c. TRAP, the spoken ending, 80 seconds at most, a fresh person, work and place. The teaser is worded differently in every reel. No festival stories, no stories in parts, no office stories.
+
+**What it teaches**
+7. The hero of the reel is one selling skill, not a tool. It is named only after the story has shown it (about 70%), in simple Hindi first.
+8. One thing to practise: one sentence or one step to use today, shown wrong first, then right.
+9. No difficult words in titles. Of 27 Shorts with "loss aversion" in the title none reached 5,000 views, of 49 with "peak-end" one, of 45 with "anchoring" one. The winners begin with a strange act or number ("7 इंच की छोटी प्लेट क्यों चुनी?", 8 lakh views).
+10. Check the science before each script: was the study repeated? Famous but weak ones are not taught. Example: "you are free to say no" showed no clear effect in the careful studies (https://open.lnu.se/index.php/metapsychology/article/view/2640).
+11. Only honest persuasion: no fake hurry, no fake reviews, no fear, no tricks that the customer would hate if they knew. Prices on the screen must be believable, and the text says when they are made up.
+
+**AI is only a tool**
+12. Ask first: does the viewer's step work without AI? **Then leave AI out of the story and out of the shots.** Do not keep a tool because an older script had it: that was the mistake in reel 18.
+13. If AI saves real work: one line and one short shot, after the lesson. The storyteller, the title, its hashtags, the cover and the turning point never come from the tool. In reels 17, 19, 20 and 21 AI is only in the text.
+14. In both texts "आज का अभ्यास" stands first, the AI setup after it as extra help.
+15. The last spoken line stays "और AI से sales और business बढ़ाने के लिए follow कीजिए।" Claude offered to take AI out of it, and the owner said "no its good".
+
+**The check:** run `python3 tools/check_rules.py <reel>` before showing a script and before sending a reel. Fix every FIX, read every LOOK, and tell the owner honestly if a rule is not kept. Never say a rule is kept without this check.
+
+### Rules for every video (approved by the owner on 25 December 2026)
+The owner saw the test shot and said: "its a really good insight you can save it as rule for video generation, and the video that you created is really nice i like it". They also asked for it to be made faster.
+1. **Story:** it starts in the middle of the worst moment, and the last line turns the story around.
+2. **Speed:** a new picture every 2 to 3 seconds. The camera holds, makes one fast move, then holds again.
+3. **TRAP, added to our story from reel 16 on** (the owner named the formula on 27 December 2026: "T= tease the payoff R= Rehook A= Answer Late P= Push to next". To the recommendation "our story plus TRAP" they said: "Yes I really like your recommendation").
+   - **T,** at about 10 seconds: one line that says which good thing will come ("पर आख़िर में यही घर उन्हें ख़ुद चाय पर बुलाएगा।"). It never says how.
+   - **R,** at 25 to 40 seconds: a new question or a surprise in the middle of the rules of the tool ("पर skill बोली, अभी मत भेजो। क्यों?").
+   - **A,** at about 70%: the name of the tool, as in all reels before.
+   - **P,** between the setup line and the follow line: "अगली reel में, ...?" with the question of the next reel and a short look at its story. So the reels must be posted in this order.
+   - In `script.json` the pictures of these lines start with TEASE, REHOOK and PUSH. The whole reel stays inside 80 seconds.
+   - It is a test, not proof: compare how long people watch reels 16 to 20 with reels 11 to 15.
+4. **Look:** people drawn with black ink lines, inside deep places with strong light and shadow, with yellow captions. This is the look of `look-test/`.
+
+**The style** (the owner, 25 December 2026: "ZelvaStudio/shorts style"): people in 2D with black ink lines, flat colours and strong faces, in deep places with real light, shadow and blur. One strong light, warm against blue. Yellow captions of 1 to 4 words. The speed and the way of telling only, everything else is ours.
+
+**After every reel:** save new parts, one line for every mistake, the real minutes, and the owner's words (`making.md`, last section).
+
+**Also dropped:** the limit of 80 seconds, the ending with the line "पूरा setup नीचे लिखा है", titles of 5 to 8 words, and service businesses only.

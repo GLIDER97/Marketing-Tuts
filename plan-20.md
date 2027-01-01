@@ -2,6 +2,9 @@
 
 The owner: "i want you to create total 20new reels". **Status: approved by the owner ("Approve the plan", 27 December 2026).**
 
+## Since 1 January 2027: every topic must pass the new test first
+The owner dropped the old story rules ("The winning pattern" in `CLAUDE.md`). Claude's recommendation, not answered yet: first the new reel `viral/helmet/`, then `truck` written again. Of the topics below, 19 (empty truck), 20 (watch), 24 (dog groomer) and 25 (60 people, then zero) can be seen in one picture. 21 (stamps) is too small, 22 (a book) and 23 (saying no) are hard to see: find another act for them or drop them. TRAP, the 80 seconds and the fixed order below no longer count.
+
 ## New plan for reels 17 to 25 (30 December 2026): business mysteries
 **Approved by the owner ("Approve the plan", 30 December 2026).** The owner: "Rewrite the plan". It replaces the version of 28 December 2026 ("Approve the new plan", in Git, commit `9fc79c8`). Why: `topics.md` (first section) and `chaipter-study.md`. Every title is a working title. View counts prove the topic, not our story.
 

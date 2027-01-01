@@ -85,6 +85,38 @@ CrazyCuriousClips got about 31,000 views with 53 to 88 seconds, then 2.7 million
 
 **8. One hit lifts the next ones.** Middle views before and after the first million: CrazyCuriousClips 31,000 to 2.7 million, Sticky dude 5,900 to 1.2 million, Paise Ka Pench 97,000 to 888,000. Money tails did not rise (7,000 to 14,000). So after a hit, post the same kind again the next day.
 
+## Second round, deeper (the same day)
+The owner: "study hard and find out each and everything on multiple short videos that performed exponentially great". New: the texts of 132 Shorts with 1 million views or more, 7,839 comments under them, and a fair test.
+
+**The fair test.** Winners (1 million and more) and weak videos (under 1.2 lakh) from the same channels were mixed, the views hidden. Claude judged every story only from title and text, then the views were opened. 74 Shorts, 33 winners. 11 that Claude already knew were left out.
+| The story has | Won with it | Won without it |
+|---|---|---|
+| **A person in danger or about to lose something, now** | **14 of 17 (82%)** | 19 of 57 (33%) |
+| **Something impossible or wrong-looking** | **19 of 29 (66%)** | 14 of 45 (31%) |
+| The same, only inside channels with both kinds | 13 of 16 (81%) | 8 of 28 (29%) |
+| A feeling in a family | 9 of 13 (69%) | 24 of 61 (39%) |
+| Explanation, news or advice | 3 of 17 (18%) | 30 of 57 (53%) |
+| Business sums or how-to, without a strange act | 1 of 12 (8%) | 32 of 62 (52%) |
+| Business with a strange act, but nobody loses anything | 1 of 6 (17%) | small group, only a clue |
+
+So for our topic a clever trick alone is not enough. **The trick needs a person who can lose everything this week.**
+
+**The cleanest proof: one channel, the same drawings, 9 days.** All 22 videos of Paise Ka Pench:
+| The story is about | Videos | Middle views | 1 million or more |
+|---|---|---|---|
+| A thing you can see and touch: gold dust, plot, stairs, price board, plate | 11 | **21.7 lakh** | 6 |
+| Papers: loan, cheque, tax, registry, cash receipt | 11 | 87 thousand | 0 |
+
+The pictures look the same in both groups. So the drawing does not decide, the story does. In all business channels together: 0 of 10 titles about loans, banks or tax reached 1 million.
+
+**The title is a sentence with the act.** "पापा ने 7 इंच की छोटी प्लेट क्यों चुनी?" against "Muft Kitchen". In ten business and idea channels: with an act in the title 39% reached 1 million (49 videos), others 13% (189). Higher in 5 of 6 channels.
+
+**Longer did better in 14 of 18 channels** (longer half against shorter half of each channel).
+
+**What people write:** the most liked comments argue with the plan or the sum ("isse acha dono taraf laga lo", "500-400-80 = only 20 profit"), pick a side ("Red wala"), or make a joke. 26% show a feeling. Almost nobody asks for part 2. Under 1% talk about voice or music.
+
+**A warning about the big numbers.** Other Shorts with 1 million views from the same searches (571) have about 6 comments for 1 lakh views. The business trick winners have only about 1. So many people only let them run, and bought views cannot be ruled out. Zelva has 28, As Sabiqeen 51, OneSmartGuy 54.
+
 ## Views are not followers
 | Kind | New followers for 1,000 views |
 |---|---|
@@ -93,7 +125,8 @@ CrazyCuriousClips got about 31,000 views with 53 to 88 seconds, then 2.7 million
 | One clever hero in every video (OneSmartGuy) | 1.7 |
 | Business tricks (most channels) | 0.5 to 0.9 |
 
-A business trick brings views, but people forget who told it. 10,000 followers need about 14 million views at 0.7. Stories with a feeling and the same hero again bring more.
+A business trick brings views, but people forget who told it. 10,000 followers need about 14 million views at 0.7. In 24 channels, those with more comments and likes for their views also got more followers (rank link 0.62 and 0.66). So a story must touch people or make them argue.
+**Corrected:** the first version said that the same hero in every video brings followers. That is not proven: OneSmartGuy has 1.7, but Sticky dude with the same Raghu again and again only 0.5.
 
 Instagram's head named watch time, likes and sends as the top signals, and sends matter more for reaching strangers: https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-for-2025/738034/
 
@@ -104,39 +137,20 @@ Money tails shows it best. About 30 of its stories use the same steps and stayed
 
 **A danger:** YouTube stops earnings for channels with near-identical mass-made videos, and for AI persons who talk about health and finance: https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/ Our stories are different each time, so keep it like that.
 
-## How our reels compare
-On 1 January 2027, 8 of our 17 finished reels are on YouTube, with 7 to 1,509 views. All 8 belong to the older way of telling (mostly told by a thing, the secret is a tool). **Reel 17, the first one told in the new way, is not posted yet, so no viewer has tested it.** (Reel 18 is half new: a strong story, but still told by a thing.)
-
-| The winners | Our guidelines since 30 December | Still missing |
+## What we do with it
+On 1 January 2027 the owner dropped the old story rules for these patterns. The new rules are in `CLAUDE.md`, "The winning pattern". The old ones are in `history.md`.
+| Dropped | New | Why |
 |---|---|---|
-| A person tells it, people speak | Yes | |
-| Somebody insults or laughs at the hero | Yes, in the first line | |
-| It gets worse, numbers move | Yes | |
-| The secret is about people, AI is outside | Yes | |
-| The last line turns it around | Yes | |
-| A strange act, clear in the first picture | Often only in the title | **Show it in second 1** |
-| A rival does it the normal way, side by side | Only in reel 21 | **Use it more often** |
-| One question to argue about | No | **Add it, at least in the first comment** |
-| 100 seconds and more | 80 at most | **Test once** |
+| 80 seconds at most | 95 to 120 | 14 of 18 channels |
+| First line: a cheap customer or a result | The strange act itself, with the insult on top | 66% against 31% |
+| A problem that grows | Something to lose by a fixed day | 82% against 33% |
+| Any selling skill, also with contracts and papers | Only what can be seen and touched | 21.7 lakh against 87 thousand |
+| Teaser at 10 seconds, look at the next reel, setup line | One question to argue about, then follow | The comments. The teaser itself was never tested, it costs about 12 seconds |
+| Title of 5 to 8 words | A sentence with the act | 39% against 13% |
+| Never the same kind twice | After a winner three more of the same kind, new people | The same idea won twice |
 
-**This fits `chaipter-study.md`:** price, rival, insult, things getting worse, one short sentence. Two differences, said openly: there "क्यों" in the title helped (1.6x), here a question made no difference. There winners and weak ones were equally long (172 seconds), so length alone does not make a winner.
-
-**The waiting scripts against the eight steps:**
-| Reel | Strange act | Rival | What to add |
-|---|---|---|---|
-| 19, truck | Half price, but he chooses the date | none, the cheap customer stands against him | the question: "आप आधा दाम लेते?" |
-| 20, watch | ₹700 for 40 seconds | none, the angry customer stands against her | the question: "40 second के ₹700, सही या ग़लत?" |
-| 21, laundry | Two free stamps before the customer paid | **yes, ₹10 cheaper across the street** | closest to the winners, so the best one for a longer test |
-
-## Recommendation
-1. **Keep the approved plan and scripts 19 to 21.** They already follow most of this pattern. No new plan.
-2. **Add the three missing things** to every script from now on: act in the first picture, rival if the story allows it, one question.
-3. **Make reel 21 longer, 95 to 110 seconds,** as one test. This needs the owner's yes, because the limit is 80.
-4. **Post reel 17 next,** before 11 to 16, to see if viewers like the new way of telling. Then 18, because 17 ends with its question. Reels 11 to 15 do not point to a next reel, so they can come later. Only reel 16 loses its link to 17.
-5. **One reel a day, same time.** Judge each one after 7 days by the share of people who keep watching, sends and new followers.
-6. **When one reel clearly beats the others, make the next three of the same kind at once,** with new people and a new business.
-
-**One idea for after reel 25** (not a script, the science is not checked): a plumber whose sign says "शहर का सबसे महँगा plumber", next to one with "सबसे सस्ता". The secret: say the customer's doubt yourself, before he does.
+**Stays, because nothing speaks against it or because it is honest:** our animation, the covers, a person tells it, people speak themselves, AI outside the story, fresh people, no copies, no invented facts.
+**Our reels so far:** 8 of 17 are on YouTube, with 7 to 1,509 views. All were made by older rules. Reel 17, the first one told by a person, is not posted yet.
 
 ## Next step for a deeper look
 To see cut speed, first seconds and sound, Claude needs the video files. The best five: [Ulta board](https://youtube.com/shorts/ak5hLCKYbxk), [Jhooth se kamaai](https://youtube.com/shorts/tnQMM8_lKb4), [Chachi ka dhaba](https://youtube.com/shorts/1YvOD8tMtMQ), [15 feet gaddha](https://youtube.com/shorts/hCL6dNw7C_I), [The samosa seller](https://youtube.com/shorts/D44iexgd6rQ). The tool for it is ready: `python3 tools/yt.py watch <file.mp4> --every 1 --lang hi`. Only for learning, never to use their pictures, sound or words.
